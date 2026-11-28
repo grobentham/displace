@@ -1,20 +1,6 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-28",
  "events": [
-  {
-   "id": "20261117-earn-nvda",
-   "date": "2026-11-17",
-   "time": "16:20",
-   "title": "NVIDIA (NVDA) earnings · Q3 FY27",
-   "cur": "USD",
-   "impact": "earnings",
-   "src": "Company announcement",
-   "tier": "mega",
-   "status": "confirmed",
-   "session": "AMC",
-   "note": "Results scheduled after the U.S. stock market closes. Date confirmed by the company.",
-   "url": "https://investor.nvidia.com"
-  },
   {
    "id": "20261119-earn-wmt",
    "date": "2026-11-19",

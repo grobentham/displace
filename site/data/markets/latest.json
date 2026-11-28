@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-27",
+ "asof": "2026-11-28",
  "tiles": {
   "y2": {
    "label": "2-year Treasury",
@@ -503,7 +503,8 @@
     122.61,
     123.525,
     123.598
-   ]
+   ],
+   "stale": true
   },
   "oil": {
    "label": "WTI crude oil",
