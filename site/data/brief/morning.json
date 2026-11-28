@@ -2,9 +2,9 @@
  "version": 2,
  "editions": [
   {
-   "date": "2026-11-28",
-   "opensAt": "2026-11-28T07:00+08:00",
-   "generatedAt": "2026-11-28T06:44:57+08:00",
+   "date": "2026-11-29",
+   "opensAt": "2026-11-29T07:00+08:00",
+   "generatedAt": "2026-11-29T06:45:34+08:00",
    "updates": [],
    "upcoming": [],
    "moreReleases": [],
@@ -35,9 +35,9 @@
    "feedIssues": false
   },
   {
-   "date": "2026-11-27",
-   "opensAt": "2026-11-27T07:00+08:00",
-   "generatedAt": "2026-11-27T06:40:21+08:00",
+   "date": "2026-11-28",
+   "opensAt": "2026-11-28T07:00+08:00",
+   "generatedAt": "2026-11-28T06:44:57+08:00",
    "updates": [],
    "upcoming": [],
    "moreReleases": [],
@@ -47,20 +47,14 @@
     "At the Tue Nov 24 close, WTI crude $82.24 (up 1.0%)."
    ],
    "treasury": {
-    "date": "2026-11-25",
-    "yield": 4.61,
-    "changeBp": -2
+    "date": "2026-11-27",
+    "yield": 4.69,
+    "changeBp": 8
    },
    "outlook": {
-    "label": "Neutral",
-    "reason": "The 2-year yield moved by less than 3 bp. A tilt requires both yields to reach that threshold.",
-    "rates": {
-     "date": "2026-11-25",
-     "twoYearBp": -2,
-     "tenYearBp": -6,
-     "twoYearYield": 4.61,
-     "tenYearYield": 4.85
-    },
+    "label": "No U.S. session",
+    "reason": "U.S. cash equities are closed during this edition’s window.",
+    "rates": null,
     "thresholdBp": 3
    },
    "earnings": {
