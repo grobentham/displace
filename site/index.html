@@ -2126,6 +2126,7 @@ svg.cd line.wick{animation:fadein .5s ease-out both}
             <div class="cf"><label for="t-ins">Instrument</label><select id="t-ins"><option value="NQ">NQ · $20/pt</option><option value="MNQ" selected>MNQ · $2/pt</option><option value="ES">ES · $50/pt</option><option value="MES">MES · $5/pt</option><option value="GC">GC · $100/$1</option><option value="MGC">MGC · $10/$1</option><option value="EURUSD">EURUSD · lots</option><option value="GBPUSD">GBPUSD · lots</option></select></div>
             <div class="cf"><label for="t-acct">Account ($)</label><input id="t-acct" type="number" min="0" step="100" inputmode="decimal"></div>
             <div class="cf"><label for="t-risk">Risk per trade (%)</label><input id="t-risk" type="number" min="0" max="100" step="0.1" inputmode="decimal"></div>
+            <div class="cf"><label for="t-cost">Round-trip cost ($ per contract or lot)</label><input id="t-cost" type="number" min="0" step="0.01" inputmode="decimal" aria-describedby="t-cost-source"><small id="t-cost-source" class="muted"></small></div>
             <div class="cf"><label for="t-entry">Entry</label><input id="t-entry" type="number" step="any" inputmode="decimal"></div>
             <div class="cf"><label for="t-stop">Stop loss</label><input id="t-stop" type="number" step="any" inputmode="decimal"></div>
             <div class="cf"><label for="t-tgt">Target</label><input id="t-tgt" type="number" step="any" inputmode="decimal"></div>
@@ -2134,8 +2135,8 @@ svg.cd line.wick{animation:fadein .5s ease-out both}
         </div>
         <div class="cout c4">
           <div><small>Position size</small><b id="t-size" class="grad">–</b></div>
-          <div class="neg"><small>Risk</small><b id="t-r">–</b><em id="t-rd"></em></div>
-          <div class="pos"><small>Reward</small><b id="t-w">–</b><em id="t-wd"></em></div>
+          <div class="neg"><small>Modeled risk</small><b id="t-r">–</b><em id="t-rd"></em></div>
+          <div class="pos"><small>Modeled reward</small><b id="t-w">–</b><em id="t-wd"></em></div>
           <div><small>Reward : risk</small><b id="t-rr">–</b><em id="t-be"></em></div>
         </div>
         <p class="pstat" id="t-note"></p>
@@ -2354,8 +2355,8 @@ svg.cd line.wick{animation:fadein .5s ease-out both}
       <section class="bias" id="bias-day" aria-labelledby="bias-title" hidden></section>
       <section class="dk-card bias-board" id="bias-board" hidden></section>
       <section class="dk-card bias-live" id="bias-live" hidden></section>
-      <section class="dk-card macro-snap" id="macro-snap" aria-labelledby="macro-snap-title" hidden><div class="ms-head"><h3 id="macro-snap-title">Macro backdrop</h3><a href="macro.html">Macro details ›</a></div><div class="ms-grid" id="ms-grid"></div><p class="ms-note" id="ms-note"></p></section>
-      <a class="dk-card ib-link" href="/iron-brain/"><span class="kick">Intraday · Iron Brain</span><b>Where price can still go today ›</b><span>Live touch odds from the current price to the 17:00 close, the chance of a new high or low, and today’s pace, for NQ and gold. Same testing standard.</span></a>
+      <section class="dk-card macro-snap" id="macro-snap" aria-labelledby="macro-snap-title" hidden><div class="ms-head"><h3 id="macro-snap-title">Macro backdrop</h3><a href="macro.html">Macro details ›</a></div><div class="ms-grid" id="macro-snap-grid"></div><p class="ms-note" id="ms-note"></p></section>
+      <a class="dk-card ib-link" href="/iron-brain/"><span class="kick">Intraday · Iron Brain</span><b>NQ touch odds and session pace ›</b><span>Estimates for NQ through the model’s 16:00 New York cutoff. The fitted account is flat by 16:10.</span></a>
     </div>
   </div>
 </section>
@@ -2513,7 +2514,8 @@ svg.cd line.wick{animation:fadein .5s ease-out both}
   </div>
 </footer>
 
-<script src="assets/outlook.js?v=20261126a"></script>
+<script src="assets/outlook.js?v=20261129"></script>
+<script src="assets/trade-risk.js?v=1"></script>
 <script>
 /* Static mode (GitHub Pages): when the page isn't running on Claude, read the same documents from data/*.json. */
 (function(){if(window.claude)return;
@@ -2853,7 +2855,7 @@ function run(){
   $("q-dd").textContent=money(ddRoom);
   $("q-ddbar").style.width=Math.max(0,Math.min(100,(1-ddRoom/dd)*100))+"%";
   $("q-today").textContent=room===Infinity?"–":money(room);
-  var trades=risk>0?Math.floor(room/risk):NaN;$("q-trades").textContent=isFinite(trades)?trades:"–";
+  var trades=risk>0&&window.DisplaceTradeRisk?DisplaceTradeRisk.maxUnits(risk,room):NaN;$("q-trades").textContent=isFinite(trades)?trades:"–";
   var cls="pstat",msg;
   if(ddRoom<=0){cls+=" red";msg="Drawdown limit reached. On most firms' rules this account would be breached.";}
   else if(daily>0&&today<=-daily){cls+=" red";msg="Daily loss limit reached. Stop trading for today.";}
@@ -2932,43 +2934,63 @@ live();setInterval(live,30000);
   setTimeout(function(){if(window.ECON)ECON.on(function(){var nh=ECON.nextHigh(),el=$("lb-news");if(!el)return;el.textContent=nh?nh.title.split(" · ")[0].replace(/ \(.*\)$/,"")+" · "+ECON.until(ECON.instant(nh.date,nh.time)-Date.now()):"None scheduled";});},0);
 
 /* trade planner */
-var INS={NQ:{v:20,u:"pt",tick:.25},MNQ:{v:2,u:"pt",tick:.25},ES:{v:50,u:"pt",tick:.25},MES:{v:5,u:"pt",tick:.25},GC:{v:100,u:"$",tick:.1},MGC:{v:10,u:"$",tick:.1},EURUSD:{v:10,u:"pip",pip:.0001,fx:1},GBPUSD:{v:10,u:"pip",pip:.0001,fx:1}};
+var INS={NQ:{v:20,u:"pt",tick:.25,cost:15},MNQ:{v:2,u:"pt",tick:.25,cost:2.5},ES:{v:50,u:"pt",tick:.25},MES:{v:5,u:"pt",tick:.25},GC:{v:100,u:"$",tick:.1},MGC:{v:10,u:"$",tick:.1},EURUSD:{v:10,u:"pip",tick:.00001,pip:.0001,fx:1},GBPUSD:{v:10,u:"pip",tick:.00001,pip:.0001,fx:1}};
 var DEF={NQ:[21000,20980,21060],MNQ:[21000,20980,21060],ES:[6000,5995,6015],MES:[6000,5995,6015],GC:[2650,2645,2665],MGC:[2650,2645,2665],EURUSD:[1.085,1.0835,1.0895],GBPUSD:[1.27,1.2682,1.2754]};
 var tsv=LS.get("displace-planner")||{ins:"MNQ",acct:10000,risk:1,dir:"long",e:21000,s:20980,t:21060};
+var userCosts=tsv.costs||{};
+var usdRisk=new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2});
+function showCost(){
+  var symbol=$("t-ins").value, spec=INS[symbol], saved=Object.prototype.hasOwnProperty.call(userCosts,symbol);
+  $("t-cost").value=saved?userCosts[symbol]:spec.cost??"";
+  $("t-cost-source").textContent=saved?"Your cost estimate.":spec.cost!=null?"Iron Brain’s modeled commission and slippage.":"Enter your cost estimate. Use 0 for a gross calculation.";
+}
 var dir=seg("t-dir",function(v){var e=+$("t-entry").value,sl=+$("t-stop").value,t=+$("t-tgt").value;if(e&&sl&&t&&((v==="long")!==(sl<e))){$("t-stop").value=+(2*e-sl).toFixed(5);$("t-tgt").value=+(2*e-t).toFixed(5);}plan();});
-$("t-ins").value=tsv.ins;$("t-acct").value=tsv.acct;$("t-risk").value=tsv.risk;$("t-entry").value=tsv.e;$("t-stop").value=tsv.s;$("t-tgt").value=tsv.t;dir.set(tsv.dir);
-$("t-ins").addEventListener("change",function(){var d=DEF[this.value],sh=dir.get()==="short";$("t-entry").value=d[0];$("t-stop").value=sh?+(2*d[0]-d[1]).toFixed(5):d[1];$("t-tgt").value=sh?+(2*d[0]-d[2]).toFixed(5):d[2];plan();});
+$("t-ins").value=INS[tsv.ins]?tsv.ins:"MNQ";$("t-acct").value=tsv.acct;$("t-risk").value=tsv.risk;$("t-entry").value=tsv.e;$("t-stop").value=tsv.s;$("t-tgt").value=tsv.t;dir.set(tsv.dir);showCost();
+$("t-ins").addEventListener("change",function(){var d=DEF[this.value],sh=dir.get()==="short";$("t-entry").value=d[0];$("t-stop").value=sh?+(2*d[0]-d[1]).toFixed(5):d[1];$("t-tgt").value=sh?+(2*d[0]-d[2]).toFixed(5):d[2];showCost();plan();});
+$("t-cost").addEventListener("input",function(){userCosts[$("t-ins").value]=this.value;$("t-cost-source").textContent="Your cost estimate.";plan();});
 ["t-acct","t-risk","t-entry","t-stop","t-tgt"].forEach(function(id){$(id).addEventListener("input",plan);});
+fetch("/iron-brain/data/trade-contracts.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null;}).then(function(data){
+  ["NQ","MNQ"].forEach(function(symbol){
+    var spec=data?.contracts?.[symbol];
+    if(spec&&[spec.tick,spec.pointValue,spec.roundTripUsd].every(Number.isFinite)&&spec.tick>0&&spec.pointValue>0&&spec.roundTripUsd>=0){
+      Object.assign(INS[symbol],{v:spec.pointValue,tick:spec.tick,cost:spec.roundTripUsd});
+      $("t-ins").querySelector('option[value="'+symbol+'"]').textContent=symbol+" · $"+spec.pointValue+"/pt";
+    }
+  });
+  showCost();plan();
+}).catch(function(){});
 function viz(ok,long,e,sl,t,dp,r$,w$){var el=$("t-viz");if(!ok){el.innerHTML="";return;}
   var hi=Math.max(e,sl,t),lo=Math.min(e,sl,t),pad=(hi-lo)*.14,H=300,W=240,y=function(v){return 16+(hi+pad-v)/((hi-lo)+2*pad)*(H-32);};
   var ye=y(e),ys=y(sl),yt=y(t),rr=Math.abs(t-e)/Math.abs(e-sl),g='<defs><linearGradient id="gW" x1="0" y1="'+(long?1:0)+'" x2="0" y2="'+(long?0:1)+'"><stop offset="0" stop-color="#30d158" stop-opacity=".08"/><stop offset="1" stop-color="#30d158" stop-opacity=".42"/></linearGradient><linearGradient id="gL" x1="0" y1="'+(long?0:1)+'" x2="0" y2="'+(long?1:0)+'"><stop offset="0" stop-color="#ff453a" stop-opacity=".1"/><stop offset="1" stop-color="#ff453a" stop-opacity=".45"/></linearGradient></defs>';
   var sv='<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none">'+g+'<rect x="16" y="'+Math.min(ye,yt)+'" width="'+(W-32)+'" height="'+Math.abs(yt-ye)+'" rx="6" fill="url(#gW)"/><rect x="16" y="'+Math.min(ye,ys)+'" width="'+(W-32)+'" height="'+Math.abs(ys-ye)+'" rx="6" fill="url(#gL)"/>';
-  for(var k=1;k<rr;k++){var yk=y(e+(t-e)*k/rr);sv+='<line x1="16" x2="'+(W-16)+'" y1="'+yk+'" y2="'+yk+'" stroke="#30d158" stroke-opacity=".45" stroke-dasharray="3 4"/><text x="22" y="'+(yk-4)+'" fill="#30d158" fill-opacity=".8" font-size="10" font-weight="600">'+k+'R</text>';}
+  for(var step=Math.max(1,Math.ceil(rr/6)),k=step;k<rr;k+=step){var yk=y(e+(t-e)*k/rr);sv+='<line x1="16" x2="'+(W-16)+'" y1="'+yk+'" y2="'+yk+'" stroke="#30d158" stroke-opacity=".45" stroke-dasharray="3 4"/><text x="22" y="'+(yk-4)+'" fill="#30d158" fill-opacity=".8" font-size="10" font-weight="600">'+k+'R</text>';}
   sv+='<line x1="16" x2="'+(W-16)+'" y1="'+ye+'" y2="'+ye+'" stroke="#f5f5f7" stroke-width="2"/></svg>';
   function tag(yv,c,txt,sub,bg){return '<span class="vl" style="top:'+(yv/H*100)+'%;--tc:'+c+';--tb:'+bg+'">'+txt+(sub?'<b>'+sub+'</b>':'')+'</span>';}
-  el.innerHTML=sv+tag(yt,"#30d158","Target "+fmt2(t,dp),"+"+money(w$),"rgba(48,209,88,.16)")+tag(ye,"#f5f5f7","Entry "+fmt2(e,dp),"","rgba(255,255,255,.1)")+tag(ys,"#ff453a","Stop "+fmt2(sl,dp),"−"+money(r$),"rgba(255,69,58,.16)")+'';}
+  el.innerHTML=sv+tag(yt,"#30d158","Target "+fmt2(t,dp),usdRisk.format(w$),"rgba(48,209,88,.16)")+tag(ye,"#f5f5f7","Entry "+fmt2(e,dp),"","rgba(255,255,255,.1)")+tag(ys,"#ff453a","Stop "+fmt2(sl,dp),usdRisk.format(-r$),"rgba(255,69,58,.16)");}
 function plan(){
   var ins=$("t-ins").value,I=INS[ins],acct=+$("t-acct").value,risk=+$("t-risk").value,e=parseFloat($("t-entry").value),sl=parseFloat($("t-stop").value),t=parseFloat($("t-tgt").value),long=dir.get()==="long",note=$("t-note");
-  LS.set("displace-planner",{ins:ins,acct:$("t-acct").value,risk:$("t-risk").value,dir:dir.get(),e:$("t-entry").value,s:$("t-stop").value,t:$("t-tgt").value});
+  LS.set("displace-planner",{ins:ins,acct:$("t-acct").value,risk:$("t-risk").value,dir:dir.get(),e:$("t-entry").value,s:$("t-stop").value,t:$("t-tgt").value,costs:userCosts});
   var dp=I.fx?Math.max(4,dpOf(e,sl,t)):dpOf(e,sl,t);
   function blank(msg){["t-size","t-r","t-w","t-rr"].forEach(function(i){$(i).textContent="–";});["t-rd","t-wd","t-be"].forEach(function(i){$(i).textContent="";});note.className="pstat amber";note.textContent=msg;viz(false);}
-  if(!(acct>0)||!(risk>0))return blank("Enter an account size and a risk percentage.");
-  if(!isFinite(e)||!isFinite(sl)||!isFinite(t))return blank("Enter an entry, a stop and a target.");
+  var math=window.DisplaceTradeRisk,cost=parseFloat($("t-cost").value);
+  if(!math)return blank("The sizing calculator is unavailable. Reload to try again.");
+  if(!(Number.isFinite(acct)&&acct>0&&risk>0&&risk<=100))return blank("Enter an account size and a risk percentage above 0 and up to 100.");
+  if(![e,sl,t].every(function(value){return math.onTick(value,I.tick);}))return blank("Enter positive entry, stop and target prices in "+I.tick+" increments.");
+  if(!(Number.isFinite(cost)&&cost>=0))return blank("Enter a round-trip cost for the instrument. Use 0 for a gross calculation.");
   if(long&&!(sl<e&&t>e))return blank("For a long, the stop goes below the entry and the target above it.");
   if(!long&&!(sl>e&&t<e))return blank("For a short, the stop goes above the entry and the target below it.");
-  var stopD=Math.abs(e-sl),tgtD=Math.abs(t-e),unit=I.fx?I.pip:1,sU=stopD/unit,tU=tgtD/unit,perUnit=sU*I.v,max=acct*risk/100,size,label,act;
-  if(I.fx){size=Math.floor(max/perUnit*100)/100;label=size.toFixed(2)+" lots";}else{size=Math.floor(max/perUnit);label=size+(size===1?" contract":" contracts");}
-  act=size*perUnit;var rew=size*tU*I.v,rr=tgtD/stopD,be=1/(1+rr)*100,un=I.u==="pip"?" pips":I.u==="$"?" $/oz":" pts";
-  $("t-size").textContent=label;$("t-r").textContent=money(act);$("t-rd").textContent=fmt2(sU,I.fx?1:2).replace(/\.0+$/,"")+un+" · "+(act/acct*100).toFixed(2)+"%";
-  $("t-w").textContent=money(rew);$("t-wd").textContent=fmt2(tU,I.fx?1:2).replace(/\.0+$/,"")+un;
-  $("t-rr").textContent=rr.toFixed(2)+"R";$("t-be").textContent="Break-even win rate "+be.toFixed(0)+"%";
-  viz(true,long,e,sl,t,dp,act,rew);
-  var micro={NQ:"MNQ",ES:"MES",GC:"MGC"}[ins],cls="pstat",m;
-  if(size<=0){cls+=" red";m="This stop is too wide for your risk on one "+(I.fx?"0.01 lot":"contract")+"."+(micro?" Try "+micro+", a tighter stop or a smaller risk.":" Use a tighter stop or a smaller risk.");$("t-r").textContent="–";$("t-w").textContent="–";}
-  else if(rr<1){cls+=" amber";m="Under 1R. You'd need to win more than "+be.toFixed(0)+"% of these trades just to break even.";}
-  else if(risk>2){cls+=" amber";m="Over 2% per trade grows drawdowns fast. Many traders keep it to 0.5–1%.";}
-  else m="Win this trade "+be.toFixed(0)+"% of the time or more and it's profitable over time. A full stop-out costs "+(act/acct*100).toFixed(2)+"% of the account.";
-  note.className=cls;note.textContent=m;}
+  var stopD=Math.abs(e-sl),tgtD=Math.abs(t-e),unit=I.fx?I.pip:1,amount=I.fx ? 0.01 : 1,pointValue=I.v/unit;
+  var perUnit=math.stopRisk(e,sl,pointValue,cost),max=acct*risk/100,size=math.maxUnits(perUnit*amount,max)*amount;
+  var rewardPerUnit=tgtD*pointValue-cost,act=size*perUnit,rew=size*rewardPerUnit;
+  var rr=rewardPerUnit/perUnit,be=rewardPerUnit>0?100/(1+rr):null,un=I.u==="pip"?" pips":I.u==="$"?" $/oz":" pts";
+  $("t-size").textContent=I.fx?size.toFixed(2)+" lots":size+(size===1?" contract":" contracts");
+  $("t-r").textContent=size?usdRisk.format(act):"–";$("t-rd").textContent=fmt2(stopD/unit,I.fx?1:2).replace(/\.0+$/,"")+un+" · "+(act/acct*100).toFixed(2)+"%";
+  $("t-w").textContent=size?usdRisk.format(rew):"–";$("t-wd").textContent=fmt2(tgtD/unit,I.fx?1:2).replace(/\.0+$/,"")+un;
+  $("t-rr").textContent=rr.toFixed(2)+"R";$("t-be").textContent=be===null?"Target does not cover costs":"Break-even win rate "+be.toFixed(1)+"%";
+  viz(size>0,long,e,sl,t,dp,act,rew);
+  note.className="pstat"+(!size||be===null?" amber":"");
+  note.textContent=!size?"One minimum order would reach or exceed your "+usdRisk.format(max)+" risk limit.":be===null?"The target does not cover the entered round-trip costs.":"Size stays below your "+usdRisk.format(max)+" risk limit. Break-even assumes a stop or target exit at the entered prices.";
+}
 
 /* edge simulator */
 var ssv=LS.get("displace-sim")||{win:45,r:2,risk:1,n:100,bal:50000,dd:4},simDone=false;
@@ -3948,13 +3970,13 @@ window.addEventListener("hashchange",function(){if(B1.on())B1.stop();calmOff();a
     (v.signals||[]).concat(v.calendar||[]).forEach(function(s){LAB[s.key]=s.label;});
     var lean=DisplaceOutlook.directionLean(v);
     if(!lean)return '<p class="bias-why">Session direction is unavailable.</p>';
-    var why=lean.historical?'The lean reflects how often '+esc(v.name)+' has closed above the prior close. Daily directional signal qualification is suspended.':'Model inputs moved the estimate from the '+pc(v.base_up)+' base rate: '+(v.drivers||[]).map(function(x){return esc(LAB[x]||x);}).join(", ")+'.';
+    var why=lean.historical?'Daily directional signal qualification is suspended. This rate describes '+esc(v.name)+'’s past sessions.':'Model inputs moved the estimate from the '+pc(v.base_up)+' base rate: '+(v.drivers||[]).map(function(x){return esc(LAB[x]||x);}).join(", ")+'.';
     var b=Math.round(v.base_up*100),S=v.sessions,ses="";
     if(S&&S.overnight){var O=S.overnight,Y=S.day;
       ses='<div class="bs-ses"><b>By session</b> ('+S.days+' days, '+esc(S.from.slice(0,4))+'–'+esc(S.to.slice(0,4))+'): overnight 16:00→09:00 closed higher '+pc(O.up)+' ('+(O.bp>=0?'+':'')+O.bp+' bp on average) '+(O.passed?'<span class="bb-pass">passed</span>':O.frequent?'<span class="bb-mid">more often up, average not significant</span>':'')+'; New York 09:00→16:00 '+pc(Y.up)+'. A short sample from one market regime.</div>';}
-    return'<div class="bq-top"><span class="bias-tag '+lean.direction+'">'+lean.label+'</span><small>'+(lean.historical?'Historical base rate':'Model estimate')+'</small></div>'+
+    return'<div class="bq-top"><span class="bias-tag '+lean.direction+'">'+lean.label+'</span>'+(lean.historical?'':'<small>Model estimate</small>')+'</div>'+
       '<div class="bq"><div class="bq-n"><b>'+lean.percent+'</b><span>'+(lean.historical?'of past sessions closed above their prior close':'chance of closing above '+px(v.levels.close,v))+'</span></div>'+
-      '<div class="bq-bar" role="img" aria-label="Up-close estimate '+lean.percent+', base rate '+b+'%"><i style="width:'+lean.percent+'"></i><em style="left:'+b+'%"></em><span>0</span><span>50</span><span>100</span></div></div>'+
+      '<div class="bq-bar" role="img" aria-label="'+(lean.historical?'Historical up-day rate '+lean.percent:'Up-close estimate '+lean.percent+', base rate '+b+'%')+'"><i style="width:'+lean.percent+'"></i><em style="left:'+b+'%"></em><span>0</span><span>50</span><span>100</span></div></div>'+
       '<p class="bias-why">'+why+'</p>'+ses;
   }
   function volCard(k,v){
@@ -4069,7 +4091,7 @@ window.addEventListener("hashchange",function(){if(B1.on())B1.stop();calmOff();a
 (function(){var box=document.getElementById("macro-snap");if(!box||!window.fetch)return;
 function get(p){return fetch("data/"+p+".json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();});}
 Promise.all([get("macro/current"),get("signals/current").catch(function(){return null;})]).then(function(a){
-  var m=a[0],sg=a[1],g=document.getElementById("ms-grid");g.textContent="";
+  var m=a[0],sg=a[1],g=document.getElementById("macro-snap-grid");g.textContent="";
   (m.indices||[]).forEach(function(i){var d=document.createElement("div"),s=document.createElement("small"),b=document.createElement("b");
     s.textContent=i.name;b.textContent=typeof i.score==="number"?Math.round(i.score)+"":"–";d.appendChild(s);d.appendChild(b);g.appendChild(d);});
   var act=sg&&sg.states?sg.states.filter(function(x){return x.state==="active"||x.active===true;}).length:null;
@@ -4077,7 +4099,7 @@ Promise.all([get("macro/current"),get("signals/current").catch(function(){return
   box.hidden=false;}).catch(function(){});})();
 </script>
 <script src="assets/session-planner.js?v=20261126" defer></script>
-<script src="assets/morning.js?v=20261126a" defer></script>
+<script src="assets/morning.js?v=20261129" defer></script>
 <script src="assets/iron-outlook.js?v=20261126a" defer></script>
 </body>
 </html>

@@ -29,15 +29,16 @@ window.DisplaceOutlook = (function () {
   }
 
   function directionLean(market) {
-    var probability = market.p_up;
+    var historical = market.tier !== "tested";
+    var probability = historical ? market.base_up : market.p_up;
     if (!Number.isFinite(probability) || probability < 0 || probability > 1) return null;
-    var direction = market.bias === "long" || market.bias === "short" ? market.bias : "neutral";
-    var label = { long: "Bullish lean", short: "Bearish lean", neutral: "Neutral lean" }[direction];
+    var direction = !historical && (market.bias === "long" || market.bias === "short") ? market.bias : "neutral";
+    var label = historical ? "Historical up-day rate" : { long: "Bullish lean", short: "Bearish lean", neutral: "Neutral lean" }[direction];
     return {
       direction: direction,
       label: label,
       percent: probability.toLocaleString("en-US", { style: "percent", maximumFractionDigits: 1 }),
-      historical: market.tier !== "tested"
+      historical: historical
     };
   }
 

@@ -121,6 +121,9 @@ def main():
     ev = d("calendar/events.json")["events"]
     assert find(ev, "2027-02-11", "CPI"), "CPI date from FRED calendar"
     assert find(ev, "2027-03-17", "FOMC"), "FOMC date from FRED calendar"
+    chair = find(ev, "2027-03-17", "FOMC press conference")
+    assert chair and chair["time"] == "14:30" and chair["riskAfterMinutes"] == 45
+    assert "actual" not in chair and "forecast" not in chair, chair
     assert find(ev, "2027-04-07", "minutes"), "minutes three weeks after the decision"
     assert find(ev, "2026-12-01", "ISM Manufacturing"), "ISM by rule"
     assert find(ev, "2027-01-18", "closed"), "MLK day by rule"

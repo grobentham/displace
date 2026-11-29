@@ -130,7 +130,7 @@
     if (lean) {
       $("mc-lean-label").textContent = lean.label;
       $("mc-lean-context").textContent = lean.historical
-        ? "Historical base rate · " + lean.percent + " of sessions closed above their prior close."
+        ? lean.percent + " of past sessions closed above their prior close."
         : "Model estimate · " + lean.percent + " chance of closing above the prior close.";
     }
     var windowLabel = outlook.sessionWindow(m.session), session = $("mc-window");

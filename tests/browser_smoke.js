@@ -56,7 +56,7 @@ async function checkOutlook(page, width) {
  await page.goto(base+'index.html#top');
  const outlook=page.locator('.ib-outlook');
  await page.waitForFunction(()=>document.querySelector('#mc-pts').textContent==='776');
- assert.match(await page.locator('#mc-lean').innerText(),/Bullish lean.*Historical base rate.*54\.2%/);
+ assert.match(await page.locator('#mc-lean').innerText(),/Historical up-day rate.*54\.2%/);
  assert.equal(await outlook.isVisible(),false,'Iron Brain has its own page');
  assert.equal(ironRequests,0,'homepage does not fetch the Iron Brain feed');
  assert.equal(displaceRequests,0,'homepage does not fetch the Displace intraday feed');
@@ -99,13 +99,13 @@ async function checkOutlook(page, width) {
  await reminder.click();
  assert.equal(await reminder.getAttribute('aria-pressed'),'false');
  await page.locator('#mc-t-es').click();
- assert.match(await page.locator('#mc-lean').innerText(),/Bearish lean.*47\.7%/);
+ assert.match(await page.locator('#mc-lean').innerText(),/Historical up-day rate.*47\.7%/);
  assert.equal(await page.locator('#mc-evidence').innerText(),'1 verified forecast scored');
  await page.getByRole('button',{name:'Share ES brief'}).click();
  assert.match(await page.locator('#mc-share-url').inputValue(),/sessions\/es\//);
  await page.getByRole('button',{name:'Share ES brief'}).click();
  await page.locator('#mc-t-gold').click();
- assert.match(await page.locator('#mc-lean').innerText(),/Neutral lean.*50\.6%/);
+ assert.match(await page.locator('#mc-lean').innerText(),/Historical up-day rate.*50\.6%/);
  await page.locator('#mc-t-nq').click();
  await page.getByRole('link',{name:'Review the last session'}).click();
  assert.match(await page.locator('#mc-review-results').innerText(),/600 points/);
@@ -151,7 +151,7 @@ async function checkOutlook(page, width) {
  await page.locator('.navr .pillbtn').click();
  await page.waitForSelector('#bias-evidence',{state:'visible'});
  assert.equal(await page.locator('#bias-evidence').innerText(),'Live scoring pending');
- assert.equal(await page.locator('#bias-day .bq-top .bias-tag').innerText(),'Bullish lean');
+ assert.equal(await page.locator('#bias-day .bq-top .bias-tag').innerText(),'Historical up-day rate');
  assert.equal(await page.locator('#bias-day .bq-n b').innerText(),'54.2%');
  assert.match(await page.locator('#bias-day .bias-why').first().innerText(),/Daily directional signal qualification is suspended/);
  assert.equal(await page.locator('.bo-t tr[data-go="nq"] td:nth-child(4)').innerText(),'776 pts');

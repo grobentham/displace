@@ -99,6 +99,7 @@ KIND_PATTERNS = [
     ("holiday", None),
     ("minutes", r"minutes"),
     ("beige", r"beige"),
+    ("fomc-press", r"\bFOMC press conference\b"),
     ("fomc", r"FOMC rate|^FOMC(?!.*minutes)"),
     ("adp", r"\bADP\b"),
     ("jolts", r"JOLTS|job openings"),
@@ -289,13 +290,32 @@ def merge_schedule(events):
             continue
         s.setdefault("id", s["date"].replace("-", "") + "-" + slug(s["title"]))
         if s["id"] in have:
-            for f in ("date", "time", "title", "cur", "impact", "src", "note"):
+            for f in ("date", "time", "title", "cur", "impact", "src", "note", "riskAfterMinutes"):
                 if f in s:
                     have[s["id"]][f] = s[f]
         else:
             ev = {k: v for k, v in s.items() if not k.startswith("_")}
             events.append(ev)
             have[ev["id"]] = ev
+
+
+def add_fomc_press_conferences(events):
+    """List the standard press conference separately from the rate decision."""
+    events[:] = [e for e in events if e.get("auto") != "fomc-press"]
+    existing = {e["date"] for e in events if kind_of(e) == "fomc-press" and e.get("time")}
+    for event in list(events):
+        day = event["date"]
+        if day in existing or kind_of(event) != "fomc" or event.get("time") != "14:00":
+            continue
+        events.append({
+            "id": day.replace("-", "") + "-fomc-press-conference",
+            "date": day, "time": "14:30", "title": "FOMC press conference",
+            "cur": "USD", "impact": "high", "riskAfterMinutes": 45,
+            "src": "Federal Reserve", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+            "note": "The Fed Chair speaks and takes questions following the rate decision.",
+            "auto": "fomc-press",
+        })
+        existing.add(day)
 
 
 def prune(events):
@@ -1145,6 +1165,7 @@ def main():
             QA.check(f"source: release calendar for {k}", k in answered, "no dates returned; keeping existing dates")
     merge(events, autos, answered)
     merge_schedule(events)
+    add_fomc_press_conferences(events)
     events = prune(events)
     try:  # consensus forecasts from ForexFactory's free weekly feed; hand-entered ones in forecasts.json win
         import consensus
