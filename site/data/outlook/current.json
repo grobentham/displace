@@ -1,7 +1,7 @@
 {
  "week": "Nov 30–Dec 4",
- "asof": "2026-11-28",
- "summary": "3 high-impact releases: ISM Manufacturing PMI (Tue), ISM Services PMI (Thu), Non-farm payrolls (Fri). The next Fed decision is Dec 8–9, 11 days from today.",
+ "asof": "2026-11-29",
+ "summary": "3 high-impact releases: ISM Manufacturing PMI (Tue), ISM Services PMI (Thu), Non-farm payrolls (Fri). The next Fed decision is Dec 8–9, 10 days from today.",
  "days": [
   {
    "d": "Mon Nov 30",
@@ -13,15 +13,15 @@
   },
   {
    "d": "Wed Dec 2",
-   "t": "ADP private payrolls (Nov) at 08:15 NY (previous 86K, forecast 82K)."
+   "t": "ADP private payrolls (Nov) at 08:15 NY (previous 86K, forecast 80K)."
   },
   {
    "d": "Thu Dec 3",
-   "t": "Initial jobless claims at 08:30 NY (previous 189K, forecast 195K). ISM Services PMI (Nov) at 10:00 NY (previous 54.5, forecast 54.5). Services make up most of the US economy, and its prices index tracks sticky inflation."
+   "t": "Initial jobless claims at 08:30 NY (previous 189K, forecast 188K). ISM Services PMI (Nov) at 10:00 NY (previous 54.5, forecast 54.6). Services make up most of the US economy, and its prices index tracks sticky inflation."
   },
   {
    "d": "Fri Dec 4",
-   "t": "Non-farm payrolls · Employment situation (Nov) at 08:30 NY (previous 165K, forecast 93K). Jobs and wages are half of the Fed's mandate, and payrolls are often the most volatile release of the month. UMich consumer sentiment, preliminary (Dec) at 10:00 NY (previous 48.0, forecast 51.8)."
+   "t": "Non-farm payrolls · Employment situation (Nov) at 08:30 NY (previous 165K, forecast 92K). Jobs and wages are half of the Fed's mandate, and payrolls are often the most volatile release of the month. UMich consumer sentiment, preliminary (Dec) at 10:00 NY (previous 48.0, forecast 53.1)."
   }
  ]
 }

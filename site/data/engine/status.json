@@ -1,57 +1,57 @@
 {
- "lastRun": "2026-11-28T22:16-05:00",
+ "lastRun": "2026-11-29T01:03-05:00",
  "source": "public FRED and agency data",
- "fredCalls": 79,
+ "fredCalls": 102,
  "fred": true,
  "sources": {
   "fred": {
-   "state": "available",
-   "checkedAt": "2026-11-28T22:16-05:00",
-   "lastSuccessAt": "2026-11-28T22:16-05:00"
+   "state": "partial",
+   "checkedAt": "2026-11-29T01:03-05:00",
+   "lastSuccessAt": "2026-11-29T01:03-05:00"
   },
   "alfred": {
    "state": "available",
-   "checkedAt": "2026-11-28T22:16-05:00",
-   "lastSuccessAt": "2026-11-28T22:16-05:00"
+   "checkedAt": "2026-11-29T01:03-05:00",
+   "lastSuccessAt": "2026-11-29T01:03-05:00"
   },
   "bls": {
    "state": "available",
-   "checkedAt": "2026-11-28T22:16-05:00",
-   "lastSuccessAt": "2026-11-28T22:16-05:00"
+   "checkedAt": "2026-11-29T01:03-05:00",
+   "lastSuccessAt": "2026-11-29T01:03-05:00"
   },
   "bea": {
    "state": "partial",
-   "checkedAt": "2026-11-28T22:16-05:00",
-   "lastSuccessAt": "2026-11-28T22:16-05:00"
+   "checkedAt": "2026-11-29T01:03-05:00",
+   "lastSuccessAt": "2026-11-29T01:03-05:00"
   },
   "census": {
    "state": "available",
-   "checkedAt": "2026-11-28T22:16-05:00",
-   "lastSuccessAt": "2026-11-28T22:16-05:00"
+   "checkedAt": "2026-11-29T01:03-05:00",
+   "lastSuccessAt": "2026-11-29T01:03-05:00"
   },
   "treasury": {
    "state": "available",
-   "checkedAt": "2026-11-28T22:16-05:00",
-   "lastSuccessAt": "2026-11-28T22:16-05:00"
+   "checkedAt": "2026-11-29T01:03-05:00",
+   "lastSuccessAt": "2026-11-29T01:03-05:00"
   },
   "nyFed": {
    "state": "available",
-   "checkedAt": "2026-11-28T22:16-05:00",
-   "lastSuccessAt": "2026-11-28T22:16-05:00"
+   "checkedAt": "2026-11-29T01:03-05:00",
+   "lastSuccessAt": "2026-11-29T01:03-05:00"
   },
   "fedStatements": {
    "state": "available",
-   "checkedAt": "2026-11-28T22:16-05:00",
-   "lastSuccessAt": "2026-11-28T22:16-05:00"
+   "checkedAt": "2026-11-29T01:03-05:00",
+   "lastSuccessAt": "2026-11-29T01:03-05:00"
   },
   "nasdaqCalendar": {
    "state": "available",
-   "checkedAt": "2026-11-28T22:16-05:00",
-   "lastSuccessAt": "2026-11-28T22:16-05:00"
+   "checkedAt": "2026-11-29T01:03-05:00",
+   "lastSuccessAt": "2026-11-29T01:03-05:00"
   }
  },
  "freshness": {
-  "calendarUpdatedOn": "2026-11-27",
+  "calendarUpdatedOn": "2026-11-29",
   "latestActual": {
    "title": "New home sales (Oct)",
    "date": "2026-11-25"
@@ -63,20 +63,24 @@
   }
  },
  "quality": {
-  "passed": 28,
-  "total": 29,
+  "passed": 35,
+  "total": 36,
   "held": 0,
   "rejected": 0,
   "critical": 0
  },
- "fredErrors": 0,
- "calendarThrough": "2027-04-07",
- "events": 91,
- "upcoming": 72,
- "warnings": [],
+ "fredErrors": 6,
+ "calendarThrough": "2027-04-28",
+ "events": 93,
+ "upcoming": 74,
+ "warnings": [
+  "Data source errors on 6 request(s): release 101, release 101, release 101, release 101, release 101, release 101"
+ ],
  "log": [
-  "engine run 2026-11-28T22:16-05:00 using public FRED and agency data",
-  "calendar: 1 added, 0 removed",
-  "quality: 28/29 checks passed, 0 held, 0 rejected"
+  "engine run 2026-11-29T01:03-05:00 using public FRED and agency data",
+  "calendar: 3 added, 0 removed",
+  "consensus: 7 forecast(s) filled from ForexFactory",
+  "calendar saved",
+  "quality: 35/36 checks passed, 0 held, 0 rejected"
  ]
 }
