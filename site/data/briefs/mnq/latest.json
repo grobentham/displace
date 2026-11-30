@@ -1,27 +1,40 @@
 {
-  "date": "2026-11-30",
-  "asof": "2026-11-27T19:35+00:00",
+  "date": "2026-12-01",
+  "asof": "2026-11-30T22:26+00:00",
   "session": {
-    "open": "2026-11-29T18:00:00-05:00",
-    "close": "2026-11-30T17:00:00-05:00",
+    "open": "2026-11-30T18:00:00-05:00",
+    "close": "2026-12-01T17:00:00-05:00",
     "halts": []
   },
   "range": {
-    "points": 1013.857259,
-    "lo": 596.157579,
-    "hi": 1740.841096
+    "points": 745.969604,
+    "lo": 439.265166,
+    "hi": 1275.854291
   },
   "levels": {
     "high": {
-      "price": 26868.75,
-      "probability": 0.803
+      "price": 27239.5,
+      "probability": 0.775
     },
     "low": {
-      "price": 25997.5,
-      "probability": 0.269
+      "price": 26782.75,
+      "probability": 0.615
     }
   },
-  "news": [],
-  "live_count": 2,
-  "forecast_id": "a3036290473ad66f0234f316a903218349dd3473ca75e3232ac5b3360082a690"
+  "news": [
+    {
+      "title": "ISM Manufacturing PMI (Nov)",
+      "instant": "2026-12-01T10:00:00-05:00",
+      "time_ny": "10:00",
+      "impact": "high"
+    },
+    {
+      "title": "JOLTS job openings (Oct)",
+      "instant": "2026-12-01T10:00:00-05:00",
+      "time_ny": "10:00",
+      "impact": "medium"
+    }
+  ],
+  "live_count": 3,
+  "forecast_id": "8dcdea0f9bfec9747e364ad97cd8b8b815dbf2b218fa382ea300d757750e1363"
 }
