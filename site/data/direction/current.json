@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-30T07:50-05:00",
+ "asof": "2026-11-30T08:55-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -841,7 +841,7 @@
     "historical_candidate": false
    },
    "nq": {
-    "b": -0.2193,
+    "b": -0.2192,
     "k": 0.65,
     "n": 374,
     "since": "2011-01-14",
@@ -913,7 +913,7 @@
     "historical_candidate": false
    },
    "gold2h": {
-    "b": -0.2946,
+    "b": -0.2945,
     "k": 0.75,
     "n": 85,
     "since": "2024-06-28",
@@ -1059,7 +1059,7 @@
     "historical_candidate": true
    },
    "gold2h": {
-    "b": -0.4846,
+    "b": -0.4847,
     "k": 1.3,
     "n": 206,
     "since": "2024-07-02",
@@ -1133,7 +1133,7 @@
     "historical_candidate": false
    },
    "nq": {
-    "b": 0.0675,
+    "b": 0.0676,
     "k": 0.3,
     "n": 1180,
     "since": "2011-01-03",
@@ -1157,7 +1157,7 @@
     "historical_candidate": false
    },
    "usd": {
-    "b": 0.168,
+    "b": 0.1681,
     "k": 0.85,
     "n": 1176,
     "since": "2011-01-03",
@@ -1181,7 +1181,7 @@
     "historical_candidate": false
    },
    "y2": {
-    "b": 0.2422,
+    "b": 0.2423,
     "k": 0.8,
     "n": 940,
     "since": "2011-01-05",
@@ -1229,7 +1229,7 @@
     "historical_candidate": false
    },
    "nq2h": {
-    "b": -0.138,
+    "b": -0.1379,
     "k": 0.05,
     "n": 181,
     "since": "2024-07-01",
@@ -3752,7 +3752,7 @@
    "basis": "consensus",
    "consensus": {
     "title": "JOLTs Job Openings",
-    "forecast": 7.5,
+    "forecast": 7.45,
     "actual": null,
     "unit": null,
     "scale": "M"
@@ -4117,7 +4117,7 @@
    "basis": "consensus",
    "consensus": {
     "title": "ISM Services PMI",
-    "forecast": 54.6,
+    "forecast": 54.5,
     "actual": null,
     "unit": null,
     "scale": null
@@ -4356,7 +4356,7 @@
    "basis": "consensus",
    "consensus": {
     "title": "Michigan Consumer Sentiment Prel",
-    "forecast": 52.5,
+    "forecast": 53.0,
     "actual": null,
     "unit": null,
     "scale": null
