@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-30T10:25-05:00",
+ "asof": "2026-11-30T14:35-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -4499,7 +4499,7 @@
    "basis": "consensus",
    "consensus": {
     "title": "Core Inflation Rate MoM",
-    "forecast": null,
+    "forecast": 0.2,
     "actual": null,
     "unit": "%",
     "scale": null
@@ -5414,6 +5414,6 @@
  "log": [
   "tv: 3 month(s) refreshed, 3597 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 3s; proven: labor:y2"
+  "model: fit in 2s; proven: labor:y2"
  ]
 }
