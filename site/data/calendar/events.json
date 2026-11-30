@@ -504,7 +504,7 @@
     "asof": "2026-11-21",
     "context": "The previous reading was 55.5. Factory activity is one of the first readings of each month. The next Fed decision is Dec 8–9."
    },
-   "forecast": "55.2",
+   "forecast": "55.0",
    "fsrc": "ForexFactory consensus"
   },
   {
@@ -528,7 +528,7 @@
      "previous": "2.1%"
     }
    ],
-   "forecast": "7.5M",
+   "forecast": "7.4M",
    "fsrc": "ForexFactory consensus"
   },
   {
@@ -576,7 +576,7 @@
      "previous": "1.70M"
     }
    ],
-   "forecast": "188K",
+   "forecast": "190K",
    "fsrc": "ForexFactory consensus"
   },
   {
@@ -626,7 +626,7 @@
      "previous": "3.1%"
     }
    ],
-   "forecast": "92K",
+   "forecast": "94K",
    "fsrc": "ForexFactory consensus",
    "brief": {
     "asof": "2026-11-24",
@@ -654,7 +654,7 @@
      "previous": "4.7%"
     }
    ],
-   "forecast": "53.1",
+   "forecast": "53.4",
    "fsrc": "ForexFactory consensus"
   },
   {
