@@ -1,20 +1,6 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "events": [
-  {
-   "id": "20261119-earn-wmt",
-   "date": "2026-11-19",
-   "time": "07:00",
-   "title": "Walmart (WMT) earnings · Q3 FY27",
-   "cur": "USD",
-   "impact": "earnings",
-   "src": "Company announcement",
-   "tier": "notable",
-   "status": "confirmed",
-   "session": "BMO",
-   "note": "Results scheduled before the U.S. stock market opens. Date confirmed by the company.",
-   "url": "https://corporate.walmart.com/news/events/fy2027-q3-earnings-release"
-  },
   {
    "id": "20261202-earn-crm",
    "date": "2026-12-02",
