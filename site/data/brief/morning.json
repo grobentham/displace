@@ -2,6 +2,68 @@
  "version": 2,
  "editions": [
   {
+   "date": "2026-12-01",
+   "opensAt": "2026-12-01T07:00+08:00",
+   "generatedAt": "2026-12-01T06:46:00+08:00",
+   "updates": [],
+   "upcoming": [
+    {
+     "at": "2026-12-01T23:00+08:00",
+     "title": "ISM Manufacturing PMI (Nov)",
+     "source": "ISM",
+     "metric": "ISM manufacturing index",
+     "forecast": "55.0",
+     "previous": "55.5",
+     "forecastSource": "ForexFactory consensus"
+    },
+    {
+     "at": "2026-12-01T23:00+08:00",
+     "title": "JOLTS job openings (Oct)",
+     "watch": "Job openings and the quits rate capture different aspects of labor demand and workers' willingness to change jobs.",
+     "source": "BLS",
+     "metric": "job openings",
+     "forecast": "7.4M",
+     "previous": "7.52M",
+     "forecastSource": "ForexFactory consensus"
+    }
+   ],
+   "moreReleases": [],
+   "focus": {
+    "title": "ISM Manufacturing PMI",
+    "at": "2026-12-01T23:00+08:00"
+   },
+   "nextFed": "Dec 8–9",
+   "otherCloses": [
+    "At the Fri Nov 27 close, the Fed's broad dollar index 124.0 (down 0.1%)."
+   ],
+   "treasury": {
+    "date": "2026-11-30",
+    "yield": 4.74,
+    "changeBp": 5
+   },
+   "outlook": {
+    "label": "Neutral",
+    "reason": "The 2-year and 10-year moved in opposite directions.",
+    "rates": {
+     "date": "2026-11-30",
+     "twoYearBp": 5,
+     "tenYearBp": -1,
+     "twoYearYield": 4.74,
+     "tenYearYield": 4.93
+    },
+    "thresholdBp": 3
+   },
+   "earnings": {
+    "reports": [],
+    "upcoming": [],
+    "sourcesRead": 6,
+    "sourcesTotal": 6
+   },
+   "calendarCovered": true,
+   "feedsChecked": true,
+   "feedIssues": false
+  },
+  {
    "date": "2026-11-30",
    "opensAt": "2026-11-30T07:00+08:00",
    "generatedAt": "2026-11-30T06:45:50+08:00",
@@ -26,39 +88,6 @@
      "twoYearYield": 4.69,
      "tenYearYield": 4.94
     },
-    "thresholdBp": 3
-   },
-   "earnings": {
-    "reports": [],
-    "upcoming": [],
-    "sourcesRead": 6,
-    "sourcesTotal": 6
-   },
-   "calendarCovered": true,
-   "feedsChecked": true,
-   "feedIssues": false
-  },
-  {
-   "date": "2026-11-29",
-   "opensAt": "2026-11-29T07:00+08:00",
-   "generatedAt": "2026-11-29T06:45:34+08:00",
-   "updates": [],
-   "upcoming": [],
-   "moreReleases": [],
-   "focus": null,
-   "nextFed": "Dec 8–9",
-   "otherCloses": [
-    "At the Tue Nov 24 close, WTI crude $82.24 (up 1.0%)."
-   ],
-   "treasury": {
-    "date": "2026-11-27",
-    "yield": 4.69,
-    "changeBp": 8
-   },
-   "outlook": {
-    "label": "No U.S. session",
-    "reason": "U.S. cash equities are closed during this edition’s window.",
-    "rates": null,
     "thresholdBp": 3
    },
    "earnings": {
