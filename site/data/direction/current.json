@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-01T08:56-05:00",
+ "asof": "2026-12-01T09:26-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -937,7 +937,7 @@
     "historical_candidate": false
    },
    "nq2h": {
-    "b": -0.602,
+    "b": -0.6021,
     "k": 1.25,
     "n": 86,
     "since": "2024-06-28",
