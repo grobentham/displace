@@ -2,6 +2,14 @@
   "version": 1,
   "reports": [
     {
+      "id": "monthly-2026-11-01",
+      "kind": "monthly",
+      "title": "Monthly model evidence review — 2026-11-01",
+      "generated_at": "2026-12-01T00:26:31+00:00",
+      "sha256": "47d5191f98a98c2d215e419f905535c89ee2777e29295bb6ff01d9eecbe12712",
+      "path": "reports/monthly-2026-11-01.json"
+    },
+    {
       "id": "daily-2026-11-30",
       "kind": "daily",
       "title": "Daily financial intelligence — 2026-11-30",
