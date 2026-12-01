@@ -99,7 +99,9 @@
    "tier": "hist",
    "logged": "2026-12-01T10:27-05:00",
    "eligible": false,
-   "evaluation_basis": "release-window historical observation"
+   "evaluation_basis": "release-window historical observation",
+   "move": -0.821,
+   "hit": false
   },
   {
    "id": "20261201-ism-manufacturing-pmi-nov",
@@ -114,7 +116,9 @@
    "tier": "hist",
    "logged": "2026-12-01T10:27-05:00",
    "eligible": false,
-   "evaluation_basis": "release-window historical observation"
+   "evaluation_basis": "release-window historical observation",
+   "move": 1.65,
+   "hit": true
   },
   {
    "id": "20261201-ism-manufacturing-pmi-nov",

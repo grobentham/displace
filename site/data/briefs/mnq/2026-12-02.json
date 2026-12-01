@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-02",
+  "asof": "2026-12-01T22:24+00:00",
+  "session": {
+    "open": "2026-12-01T18:00:00-05:00",
+    "close": "2026-12-02T17:00:00-05:00",
+    "halts": []
+  },
+  "range": {
+    "points": 688.725088,
+    "lo": 405.791579,
+    "hi": 1176.806923
+  },
+  "levels": {
+    "high": {
+      "price": 27613.25,
+      "probability": 0.82
+    },
+    "low": {
+      "price": 27036.75,
+      "probability": 0.457
+    }
+  },
+  "news": [
+    {
+      "title": "ADP private payrolls (Nov)",
+      "instant": "2026-12-02T08:15:00-05:00",
+      "time_ny": "08:15",
+      "impact": "medium"
+    }
+  ],
+  "live_count": 4,
+  "forecast_id": "3ff85fe717252e56b6265879b0639e578735689c60bbc4bd9982f1411343d5d1"
+}
