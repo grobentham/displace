@@ -142,7 +142,7 @@
     {
       "id": "D-RISK",
       "name": "Risk appetite proxy (VIX, inverted)",
-      "score": 18.25,
+      "score": 24.17,
       "status": "available",
       "components": [
         {
@@ -151,11 +151,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/VIXCLS",
-          "score": 18.25,
+          "score": 24.17,
           "status": "available",
-          "observation_date": "2026-11-27",
-          "value": 23.81,
-          "age_days": 4,
+          "observation_date": "2026-11-30",
+          "value": 21.96,
+          "age_days": 1,
           "history_n": 1260
         }
       ]
@@ -163,7 +163,7 @@
     {
       "id": "D-CREDIT",
       "name": "Credit stress",
-      "score": 92.34,
+      "score": 90.63,
       "status": "available",
       "components": [
         {
@@ -173,11 +173,11 @@
           "sign": 1,
           "window": 750,
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "score": 96.67,
+          "score": 95.73,
           "status": "available",
-          "observation_date": "2026-11-27",
-          "value": 3.68,
-          "age_days": 4,
+          "observation_date": "2026-11-30",
+          "value": 3.6,
+          "age_days": 1,
           "history_n": 750
         },
         {
@@ -187,11 +187,11 @@
           "sign": 1,
           "window": 750,
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-          "score": 88.0,
+          "score": 85.53,
           "status": "available",
-          "observation_date": "2026-11-27",
-          "value": 0.97,
-          "age_days": 4,
+          "observation_date": "2026-11-30",
+          "value": 0.96,
+          "age_days": 1,
           "history_n": 750
         }
       ]
