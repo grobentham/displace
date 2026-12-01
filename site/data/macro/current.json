@@ -108,7 +108,7 @@
     {
       "id": "D-LIQUIDITY",
       "name": "Monetary conditions proxy (easier = higher)",
-      "score": 37.84,
+      "score": 37.5,
       "status": "available",
       "components": [
         {
@@ -117,11 +117,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/DFII10",
-          "score": 2.38,
+          "score": 1.75,
           "status": "available",
-          "observation_date": "2026-11-25",
-          "value": 2.73,
-          "age_days": 6,
+          "observation_date": "2026-11-27",
+          "value": 2.79,
+          "age_days": 4,
           "history_n": 1260
         },
         {
@@ -130,11 +130,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/DFF",
-          "score": 73.29,
+          "score": 73.25,
           "status": "available",
-          "observation_date": "2026-11-26",
+          "observation_date": "2026-11-27",
           "value": 3.88,
-          "age_days": 5,
+          "age_days": 4,
           "history_n": 1260
         }
       ]
