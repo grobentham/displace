@@ -1,17 +1,13 @@
 {
- "date": "2026-12-01",
- "asof": "2026-12-01T14:39-05:00",
- "headline": "ISM Manufacturing PMI at 10:00 NY, plus 1 more",
- "overnight": "At the Fri Nov 27 close, the 10-year Treasury yield was 4.94% (up 9 bp), the 2-year 4.69% (up 8 bp), the Fed's broad dollar index 124.0 (down 0.1%) and WTI crude $82.24 (up 1.0%).",
+ "date": "2026-12-02",
+ "asof": "2026-12-01T16:47-05:00",
+ "headline": "Lighter data day: ADP private payrolls at 08:15 NY",
+ "overnight": "At the Mon Nov 30 close, the 10-year Treasury yield was 4.93% (down 1 bp), the 2-year 4.74% (up 5 bp), the Fed's broad dollar index 124.0 (down 0.1%) and WTI crude $82.24 (up 1.0%).",
  "overnightLabel": "Latest close",
  "today": [
   {
-   "time": "10:00",
-   "item": "ISM Manufacturing PMI (Nov) · forecast 55.0 · previous 55.5"
-  },
-  {
-   "time": "10:00",
-   "item": "JOLTS job openings (Oct) · actual 7.74M · forecast 7.4M · previous 7.52M"
+   "time": "08:15",
+   "item": "ADP private payrolls (Nov) · forecast 80K · previous 86K"
   }
  ],
  "recent": [
@@ -20,6 +16,6 @@
    "line": "JOLTS job openings: 7.74M"
   }
  ],
- "focus": "ISM Manufacturing PMI: Factory activity is one of the first readings of each month. The next Fed decision is Dec 8–9, 8 days away.",
+ "focus": "ADP private payrolls: It's the first jobs number of the month, though not a reliable guide to payrolls. The next Fed decision is Dec 8–9, 7 days away.",
  "note": "Built automatically from official release schedules and Federal Reserve data. Education only, not a forecast or financial advice."
 }
