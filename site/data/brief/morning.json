@@ -5,7 +5,17 @@
    "date": "2026-12-01",
    "opensAt": "2026-12-01T07:00+08:00",
    "generatedAt": "2026-12-01T06:46:00+08:00",
-   "updates": [],
+   "updates": [
+    {
+     "id": "20261201-jolts-job-openings-oct",
+     "title": "JOLTS job openings (Oct)",
+     "url": "https://alfred.stlouisfed.org/series?seid=JTSJOL&vintage_date=2026-12-01",
+     "source": "BLS",
+     "analysis": "Job openings came in at 7.74M against a 7.4M forecast, above expectations. The previous reading was 7.52M, revised to 7.53M. Quits rate 2.1% (previous 2.2%). The job openings reading was the highest since May 2024.",
+     "context": "Job openings and the quits rate capture different aspects of labor demand and workers' willingness to change jobs.",
+     "published": "2026-12-01T23:00:00+08:00"
+    }
+   ],
    "upcoming": [
     {
      "at": "2026-12-01T23:00+08:00",
@@ -24,14 +34,20 @@
      "metric": "job openings",
      "forecast": "7.4M",
      "previous": "7.52M",
-     "forecastSource": "ForexFactory consensus"
+     "forecastSource": "ForexFactory consensus",
+     "actual": "7.74M",
+     "revised": "7.53M",
+     "components": [
+      {
+       "label": "Quits rate",
+       "actual": "2.1%",
+       "previous": "2.2%"
+      }
+     ]
     }
    ],
    "moreReleases": [],
-   "focus": {
-    "title": "ISM Manufacturing PMI",
-    "at": "2026-12-01T23:00+08:00"
-   },
+   "focus": null,
    "nextFed": "Dec 8–9",
    "otherCloses": [
     "At the Fri Nov 27 close, the Fed's broad dollar index 124.0 (down 0.1%)."
@@ -61,7 +77,8 @@
    },
    "calendarCovered": true,
    "feedsChecked": true,
-   "feedIssues": false
+   "feedIssues": false,
+   "refreshedAt": "2026-12-01T23:27:54+08:00"
   },
   {
    "date": "2026-11-30",

@@ -85,6 +85,66 @@
    "evaluation_basis": "release-window historical observation",
    "move": -1.666,
    "hit": true
+  },
+  {
+   "id": "20261201-ism-manufacturing-pmi-nov",
+   "date": "2026-12-01",
+   "when": "2026-12-01T10:00:00-05:00",
+   "kind": "ism-m",
+   "group": "activity",
+   "asset": "gold",
+   "dir": "up",
+   "p": 0.603,
+   "z": 0.3,
+   "tier": "hist",
+   "logged": "2026-12-01T10:27-05:00",
+   "eligible": false,
+   "evaluation_basis": "release-window historical observation"
+  },
+  {
+   "id": "20261201-ism-manufacturing-pmi-nov",
+   "date": "2026-12-01",
+   "when": "2026-12-01T10:00:00-05:00",
+   "kind": "ism-m",
+   "group": "activity",
+   "asset": "nq",
+   "dir": "up",
+   "p": 0.637,
+   "z": 0.3,
+   "tier": "hist",
+   "logged": "2026-12-01T10:27-05:00",
+   "eligible": false,
+   "evaluation_basis": "release-window historical observation"
+  },
+  {
+   "id": "20261201-ism-manufacturing-pmi-nov",
+   "date": "2026-12-01",
+   "when": "2026-12-01T10:00:00-05:00",
+   "kind": "ism-m",
+   "group": "activity",
+   "asset": "y2",
+   "dir": "up",
+   "p": 0.646,
+   "z": 0.3,
+   "tier": "hist",
+   "logged": "2026-12-01T10:27-05:00",
+   "eligible": false,
+   "evaluation_basis": "release-window historical observation"
+  },
+  {
+   "id": "20261201-jolts-job-openings-oct",
+   "date": "2026-12-01",
+   "when": "2026-12-01T10:00:00-05:00",
+   "kind": "jolts",
+   "group": "labor",
+   "asset": "y2",
+   "dir": "up",
+   "p": 0.698,
+   "z": 0.54,
+   "tier": "hist",
+   "logged": "2026-12-01T10:27-05:00",
+   "eligible": false,
+   "evaluation_basis": "release-window historical observation"
   }
  ]
 }

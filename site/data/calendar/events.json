@@ -521,15 +521,27 @@
    "components": [
     {
      "label": "Job openings",
-     "previous": "7.52M"
+     "actual": "7.74M",
+     "previous": "7.53M"
     },
     {
      "label": "Quits rate",
-     "previous": "2.1%"
+     "actual": "2.1%",
+     "previous": "2.2%"
     }
    ],
    "forecast": "7.4M",
-   "fsrc": "ForexFactory consensus"
+   "fsrc": "ForexFactory consensus",
+   "revised": "7.53M",
+   "actual": "7.74M",
+   "provenance": {
+    "via": "ALFRED",
+    "series": "JTSJOL",
+    "asof": "2026-12-01"
+   },
+   "facts": [
+    "The job openings reading was the highest since May 2024."
+   ]
   },
   {
    "date": "2026-12-02",
@@ -1026,11 +1038,11 @@
    "note": "",
    "id": "20270105-jolts-job-openings-nov",
    "metric": "job openings",
-   "previous": "7.52M",
+   "previous": "7.74M",
    "components": [
     {
      "label": "Job openings",
-     "previous": "7.52M"
+     "previous": "7.74M"
     },
     {
      "label": "Quits rate",

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T14:26:05+00:00",
+ "checkedAt": "2026-12-01T15:27:53+00:00",
  "sources": {
   "Federal Reserve": true,
   "European Central Bank": true,
@@ -8,21 +8,30 @@
  "sourceHealth": {
   "Federal Reserve": {
    "state": "available",
-   "checkedAt": "2026-12-01T14:26:05+00:00",
-   "lastSuccessAt": "2026-12-01T14:26:05+00:00"
+   "checkedAt": "2026-12-01T15:27:53+00:00",
+   "lastSuccessAt": "2026-12-01T15:27:53+00:00"
   },
   "European Central Bank": {
    "state": "available",
-   "checkedAt": "2026-12-01T14:26:05+00:00",
-   "lastSuccessAt": "2026-12-01T14:26:05+00:00"
+   "checkedAt": "2026-12-01T15:27:53+00:00",
+   "lastSuccessAt": "2026-12-01T15:27:53+00:00"
   },
   "Bank of England": {
    "state": "available",
-   "checkedAt": "2026-12-01T14:26:05+00:00",
-   "lastSuccessAt": "2026-12-01T14:26:05+00:00"
+   "checkedAt": "2026-12-01T15:27:53+00:00",
+   "lastSuccessAt": "2026-12-01T15:27:53+00:00"
   }
  },
  "items": [
+  {
+   "id": "20261201-jolts-job-openings-oct",
+   "title": "JOLTS job openings (Oct)",
+   "source": "BLS",
+   "url": "https://alfred.stlouisfed.org/series?seid=JTSJOL&vintage_date=2026-12-01",
+   "published": "2026-12-01T15:00:00+00:00",
+   "analysis": "Job openings came in at 7.74M against a 7.4M forecast, above expectations. The previous reading was 7.52M, revised to 7.53M. Quits rate 2.1% (previous 2.2%). The job openings reading was the highest since May 2024.",
+   "context": "Job openings and the quits rate capture different aspects of labor demand and workers' willingness to change jobs."
+  },
   {
    "id": "20261125-gdp-second-estimate-q3",
    "title": "GDP, second estimate (Q3)",
