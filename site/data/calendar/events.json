@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "through": "2027-04-29",
  "events": [
   {
@@ -1539,6 +1539,28 @@
    "metric": "Core PCE m/m"
   },
   {
+   "id": "20270401-ism-manufacturing-pmi-mar",
+   "date": "2027-04-01",
+   "time": "10:00",
+   "title": "ISM Manufacturing PMI (Mar)",
+   "cur": "USD",
+   "impact": "high",
+   "src": "ISM",
+   "note": "Usually the first business day of the month; confirm on ismworld.org.",
+   "auto": "rule"
+  },
+  {
+   "id": "20270405-ism-services-pmi-mar",
+   "date": "2027-04-05",
+   "time": "10:00",
+   "title": "ISM Services PMI (Mar)",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "ISM",
+   "note": "Usually the third business day of the month; confirm on ismworld.org.",
+   "auto": "rule"
+  },
+  {
    "id": "20270407-fomc-minutes-mar-16-17-meeting",
    "date": "2027-04-07",
    "time": "14:00",
@@ -1558,6 +1580,17 @@
    "impact": "medium",
    "src": "Federal Reserve",
    "note": "Usually two weeks before each Fed meeting; confirm on federalreserve.gov.",
+   "auto": "rule"
+  },
+  {
+   "id": "20270427-consumer-confidence-apr",
+   "date": "2027-04-27",
+   "time": "10:00",
+   "title": "Consumer confidence (Apr)",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "Conference Board",
+   "note": "Usually the last Tuesday of the month; confirm on conference-board.org.",
    "auto": "rule"
   },
   {
