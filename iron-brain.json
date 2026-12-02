@@ -1,5 +1,5 @@
 {
- "last_seen": "2026-12-02T11:26:52+00:00",
+ "last_seen": "2026-12-02T15:03:14+00:00",
  "records": {
   "2026-11-25|nq|drive-v2": {
    "date": "2026-11-25",
@@ -256,6 +256,20 @@
    },
    "result_seen": "2026-12-02T11:26:52+00:00",
    "state": "signal"
+  },
+  "2026-12-02|nq|orb-0930": {
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02T15:03:14+00:00",
+   "id": "orb-0930",
+   "lock": {
+    "buyStop": 27459.25,
+    "lockedAt": "2026-12-02 09:52",
+    "sellStop": 27290.25
+   },
+   "market": "nq",
+   "name": "ORB 09:30 (15-min range)",
+   "open_seen": "2026-12-02T15:03:14+00:00",
+   "state": "orders"
   }
  },
  "source": "https://grobentham.github.io/iron-brain/data/desk.json",
