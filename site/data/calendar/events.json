@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "through": "2027-04-29",
  "events": [
   {
@@ -689,7 +689,9 @@
    "brief": {
     "asof": "2026-11-29",
     "context": "The previous reading was 4.00%. The rate decision, statement and press conference can reprice every market at once."
-   }
+   },
+   "forecast": "4.25%",
+   "fsrc": "TradingView consensus"
   },
   {
    "id": "20261209-fomc-press-conference",
