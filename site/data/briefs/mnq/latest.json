@@ -1,34 +1,40 @@
 {
-  "date": "2026-12-02",
-  "asof": "2026-12-01T22:24+00:00",
+  "date": "2026-12-03",
+  "asof": "2026-12-02T22:25+00:00",
   "session": {
-    "open": "2026-12-01T18:00:00-05:00",
-    "close": "2026-12-02T17:00:00-05:00",
+    "open": "2026-12-02T18:00:00-05:00",
+    "close": "2026-12-03T17:00:00-05:00",
     "halts": []
   },
   "range": {
-    "points": 688.725088,
-    "lo": 405.791579,
-    "hi": 1176.806923
+    "points": 547.413555,
+    "lo": 322.868731,
+    "hi": 933.870006
   },
   "levels": {
     "high": {
-      "price": 27613.25,
-      "probability": 0.82
+      "price": 27553.0,
+      "probability": 0.762
     },
     "low": {
-      "price": 27036.75,
-      "probability": 0.457
+      "price": 27233.75,
+      "probability": 0.725
     }
   },
   "news": [
     {
-      "title": "ADP private payrolls (Nov)",
-      "instant": "2026-12-02T08:15:00-05:00",
-      "time_ny": "08:15",
+      "title": "Initial jobless claims",
+      "instant": "2026-12-03T08:30:00-05:00",
+      "time_ny": "08:30",
       "impact": "medium"
+    },
+    {
+      "title": "ISM Services PMI (Nov)",
+      "instant": "2026-12-03T10:00:00-05:00",
+      "time_ny": "10:00",
+      "impact": "high"
     }
   ],
-  "live_count": 4,
-  "forecast_id": "3ff85fe717252e56b6265879b0639e578735689c60bbc4bd9982f1411343d5d1"
+  "live_count": 5,
+  "forecast_id": "f02042e1869a97c56cf4d38624049a008180865d2a4211d7296fa08c6e4e6091"
 }

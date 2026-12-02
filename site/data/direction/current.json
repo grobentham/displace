@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-02T16:44-05:00",
+ "asof": "2026-12-02T17:25-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -963,9 +963,9 @@
   },
   "labor": {
    "gold": {
-    "b": 0.0061,
+    "b": 0.006,
     "k": 0.4,
-    "n": 1220,
+    "n": 1221,
     "since": "2010-04-08",
     "bt": {
      "calls": 150,
@@ -973,23 +973,23 @@
      "rate": 0.527,
      "pval": 0.283887743837664,
      "brierSkill": -0.0,
-     "brierSkillBase": -0.0001,
-     "baseBrier": 0.250081,
+     "brierSkillBase": -0.0002,
+     "baseBrier": 0.250052,
      "halves": [
       0.587,
       0.467
      ],
      "recent": 0.45,
-     "tested": 1160
+     "tested": 1161
     },
     "proven": false,
     "why": "right less than 55% of the time on unseen releases",
     "historical_candidate": false
    },
    "nq": {
-    "b": -0.0247,
+    "b": -0.0246,
     "k": 0.0,
-    "n": 1366,
+    "n": 1367,
     "since": "2010-04-01",
     "bt": {
      "calls": 16,
@@ -997,14 +997,14 @@
      "rate": 0.438,
      "pval": 0.7727508544921875,
      "brierSkill": -0.001,
-     "brierSkillBase": -0.0073,
-     "baseBrier": 0.248521,
+     "brierSkillBase": -0.0071,
+     "baseBrier": 0.248571,
      "halves": [
       0.25,
       0.625
      ],
      "recent": 0.438,
-     "tested": 1305
+     "tested": 1306
     },
     "proven": false,
     "why": "too few tested calls",
@@ -2334,7 +2334,7 @@
   "adp": {
    "name": "ADP payrolls",
    "metric": "ADP Employment Change",
-   "n": 189,
+   "n": 190,
    "since": "2010",
    "basis": "consensus",
    "assets": {
@@ -2345,9 +2345,9 @@
       "med": 0.178
      },
      "inline": {
-      "n": 71,
-      "up": 0.507,
-      "med": 0.095
+      "n": 72,
+      "up": 0.514,
+      "med": 0.155
      },
      "cool": {
       "n": 60,
@@ -2362,9 +2362,9 @@
       "med": 0.161
      },
      "inline": {
-      "n": 72,
-      "up": 0.625,
-      "med": 0.228
+      "n": 73,
+      "up": 0.616,
+      "med": 0.227
      },
      "cool": {
       "n": 61,
@@ -3699,7 +3699,7 @@
      "hi": 4.35,
      "normal": 2.26,
      "mult": 1.029,
-     "pts": 84.3,
+     "pts": 85.7,
      "n": 837,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3710,7 +3710,7 @@
      "hi": 3.86,
      "normal": 1.71,
      "mult": 1.143,
-     "pts": 538.6,
+     "pts": 537.0,
      "n": 859,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3819,7 +3819,7 @@
      "hi": 4.56,
      "normal": 2.26,
      "mult": 1.04,
-     "pts": 85.2,
+     "pts": 86.6,
      "n": 177,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3830,7 +3830,7 @@
      "hi": 3.49,
      "normal": 1.71,
      "mult": 1.093,
-     "pts": 515.0,
+     "pts": 513.5,
      "n": 191,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3938,7 +3938,7 @@
      "hi": 5.29,
      "normal": 2.26,
      "mult": 1.325,
-     "pts": 108.5,
+     "pts": 110.4,
      "n": 72,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3949,7 +3949,7 @@
      "hi": 3.74,
      "normal": 1.71,
      "mult": 1.253,
-     "pts": 590.4,
+     "pts": 588.7,
      "n": 185,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4058,7 +4058,7 @@
      "hi": 4.65,
      "normal": 2.26,
      "mult": 1.006,
-     "pts": 82.4,
+     "pts": 83.8,
      "n": 91,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4069,7 +4069,7 @@
      "hi": 3.45,
      "normal": 1.71,
      "mult": 1.087,
-     "pts": 512.2,
+     "pts": 510.7,
      "n": 277,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4211,7 +4211,7 @@
      "hi": 4.42,
      "normal": 2.26,
      "mult": 1.193,
-     "pts": 97.7,
+     "pts": 99.4,
      "n": 164,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4222,7 +4222,7 @@
      "hi": 3.83,
      "normal": 1.71,
      "mult": 1.21,
-     "pts": 570.2,
+     "pts": 568.5,
      "n": 187,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4325,7 +4325,7 @@
      "hi": 4.35,
      "normal": 2.26,
      "mult": 1.029,
-     "pts": 84.3,
+     "pts": 85.7,
      "n": 837,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4336,7 +4336,7 @@
      "hi": 3.86,
      "normal": 1.71,
      "mult": 1.143,
-     "pts": 538.6,
+     "pts": 537.0,
      "n": 859,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4445,7 +4445,7 @@
      "hi": 4.81,
      "normal": 2.26,
      "mult": 0.941,
-     "pts": 77.1,
+     "pts": 78.4,
      "n": 128,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4456,7 +4456,7 @@
      "hi": 2.81,
      "normal": 1.71,
      "mult": 1.032,
-     "pts": 486.3,
+     "pts": 484.9,
      "n": 146,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4559,7 +4559,7 @@
      "hi": 3.65,
      "normal": 2.26,
      "mult": 1.016,
-     "pts": 83.2,
+     "pts": 84.6,
      "n": 159,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4570,7 +4570,7 @@
      "hi": 3.14,
      "normal": 1.71,
      "mult": 1.049,
-     "pts": 494.3,
+     "pts": 492.8,
      "n": 190,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4595,13 +4595,13 @@
   "markets": {
    "gold": {
     "baseline": 2.258,
-    "close": 3627.699951171875,
-    "asof": "2026-12-01"
+    "close": 3689.5,
+    "asof": "2026-12-02"
    },
    "nq": {
     "baseline": 1.712,
-    "close": 27523.76953125,
-    "asof": "2026-12-01"
+    "close": 27442.99609375,
+    "asof": "2026-12-02"
    }
   },
   "kinds": {
@@ -4683,36 +4683,36 @@
    },
    "adp": {
     "gold": {
-     "n": 187,
+     "n": 188,
      "since": "2011-01-05",
-     "mult": 1.02,
+     "mult": 1.041,
      "lo": 0.632,
      "hi": 1.79,
-     "medRange": 1.581,
+     "medRange": 1.617,
      "bt": {
-      "tests": 175,
+      "tests": 176,
       "skill": 0.013,
-      "beatNaive": 0.531,
-      "pval": 0.22489304129946308,
-      "coverage": 0.8
+      "beatNaive": 0.534,
+      "pval": 0.20354361725197775,
+      "coverage": 0.801
      },
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation",
      "historical_candidate": false
     },
     "nq": {
-     "n": 189,
+     "n": 190,
      "since": "2011-01-05",
-     "mult": 1.129,
+     "mult": 1.091,
      "lo": 0.668,
      "hi": 2.049,
-     "medRange": 1.59,
+     "medRange": 1.569,
      "bt": {
-      "tests": 177,
-      "skill": -0.016,
-      "beatNaive": 0.469,
-      "pval": 0.8164430776009872,
-      "coverage": 0.802
+      "tests": 178,
+      "skill": -0.018,
+      "beatNaive": 0.466,
+      "pval": 0.8350622617534862,
+      "coverage": 0.803
      },
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation",
