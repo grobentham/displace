@@ -557,11 +557,20 @@
    "components": [
     {
      "label": "ADP private payrolls",
-     "previous": "86K"
+     "actual": "76K",
+     "previous": "67K"
     }
    ],
    "forecast": "80K",
-   "fsrc": "ForexFactory consensus"
+   "fsrc": "ForexFactory consensus",
+   "revised": "67K",
+   "actual": "76K",
+   "provenance": {
+    "via": "ALFRED",
+    "series": "ADPMNUSNERSA",
+    "asof": "2026-12-02"
+   },
+   "facts": []
   },
   {
    "date": "2026-12-03",

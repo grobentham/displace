@@ -24,14 +24,13 @@
      "metric": "change in ADP private payrolls",
      "forecast": "80K",
      "previous": "86K",
-     "forecastSource": "ForexFactory consensus"
+     "forecastSource": "ForexFactory consensus",
+     "actual": "76K",
+     "revised": "67K"
     }
    ],
    "moreReleases": [],
-   "focus": {
-    "title": "ADP private payrolls",
-    "at": "2026-12-02T21:15+08:00"
-   },
+   "focus": null,
    "nextFed": "Dec 8–9",
    "otherCloses": [
     "At the Fri Nov 27 close, the Fed's broad dollar index 124.0 (down 0.1%)."
@@ -67,7 +66,8 @@
    },
    "calendarCovered": true,
    "feedsChecked": true,
-   "feedIssues": false
+   "feedIssues": false,
+   "refreshedAt": "2026-12-02T21:55:23+08:00"
   },
   {
    "date": "2026-12-01",
