@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-01",
+  "asof": "2026-12-02",
   "days": [
     {
       "date": "2026-12-24",
@@ -36,6 +36,12 @@
       "status": "closed",
       "name": "Good Friday",
       "hours": "Closed"
+    },
+    {
+      "date": "2027-05-31",
+      "status": "halt",
+      "name": "Memorial Day",
+      "hours": "Holiday halt begins 13:00 New York"
     }
   ]
 }
