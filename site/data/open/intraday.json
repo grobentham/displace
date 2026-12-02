@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-02T14:24:46+00:00",
- "last_seen": "2026-12-02T11:26:52+00:00",
+ "asof": "2026-12-02T15:25:01+00:00",
+ "last_seen": "2026-12-02T15:03:14+00:00",
  "limitations": [
   "The witness reads every 10 minutes from 09:20 to 13:00 New York, then hourly to 17:00; a trade that starts and finishes between two readings is unwitnessed, not counted.",
   "Lock and fill times are Iron Brain's own clock; the witness proves only that a decision was public no later than the commit that recorded it.",
@@ -8,6 +8,23 @@
  ],
  "policy": "A finished trade counts only if it was locked before entry, Displace saw it live before the result, and its locked levels never changed. Trades locked after their entry minute are scored separately, with the lag, because a follower could not have had that entry. Results in NQ points and R (points / locked risk), before costs. Fewer than 30 counted trades: no claim either way.",
  "records": [
+  {
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02T15:03:14+00:00",
+   "id": "orb-0930",
+   "lag": null,
+   "lock": {
+    "buyStop": 27459.25,
+    "lockedAt": "2026-12-02 09:52",
+    "sellStop": 27290.25
+   },
+   "market": "nq",
+   "name": "ORB 09:30 (15-min range)",
+   "open_seen": "2026-12-02T15:03:14+00:00",
+   "r": null,
+   "state": "orders",
+   "status": "pending"
+  },
   {
    "date": "2026-12-01",
    "first_seen": "2026-12-02T11:26:52+00:00",
@@ -346,7 +363,7 @@
     "expired": 0,
     "late_lock": 0,
     "no_trade": 2,
-    "pending": 0,
+    "pending": 1,
     "unwitnessed": 3
    },
    "late": {
