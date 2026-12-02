@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "signal-87bc91ffbb1029f2f1f38f5d3f063e4cb9ff828245eb77303a83dfe6bb02bb00",
+  "kind": "signal",
+  "title": "Weak risk appetite proxy — cleared",
+  "generated_at": "2026-12-02T21:45:09+00:00",
+  "sources": [
+    {
+      "path": "signals/current.json",
+      "asof": "2026-12-02T21:45:08+00:00",
+      "sha256": "fb351af34117d24030aee951d9387586ac8ec77393bf590180655ec1e0d7c519"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Recorded transition",
+      "lines": [
+        "Weak risk appetite proxy — cleared.",
+        "Observed 2026-12-02T21:45:08+00:00; score 37.74/100.",
+        "Severity: cleared.",
+        "VIXCLS: 19.2600; observation 2026-12-01; score 37.74"
+      ]
+    }
+  ],
+  "limitations": "Deterministic snapshot reports, not trading recommendations. Observation dates differ by source. Historical results and descriptive monitoring are not validated forecasts. Source hashes identify inputs at generation time; linked live data may later change."
+}

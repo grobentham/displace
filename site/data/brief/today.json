@@ -1,25 +1,25 @@
 {
- "date": "2026-12-02",
- "asof": "2026-12-02T14:33-05:00",
- "headline": "Lighter data day: ADP private payrolls at 08:15 NY",
- "overnight": "At the Mon Nov 30 close, the 10-year Treasury yield was 4.93% (down 1 bp), the 2-year 4.74% (up 5 bp), the Fed's broad dollar index 124.0 (down 0.1%) and WTI crude $86.72 (up 4.8%).",
+ "date": "2026-12-03",
+ "asof": "2026-12-02T16:43-05:00",
+ "headline": "ISM Services PMI at 10:00 NY, plus 1 more",
+ "overnight": "At the Tue Dec 1 close, the 10-year Treasury yield was 5.06% (up 13 bp), the 2-year 4.84% (up 10 bp), the Fed's broad dollar index 124.0 (down 0.1%) and WTI crude $86.72 (up 4.8%).",
  "overnightLabel": "Latest close",
  "today": [
   {
-   "time": "08:15",
-   "item": "ADP private payrolls (Nov) · actual 76K · forecast 80K · previous 86K"
+   "time": "08:30",
+   "item": "Initial jobless claims · forecast 192K · previous 189K"
+  },
+  {
+   "time": "10:00",
+   "item": "ISM Services PMI (Nov) · forecast 54.6 · previous 54.5"
   }
  ],
  "recent": [
-  {
-   "title": "JOLTS job openings (Oct)",
-   "line": "JOLTS job openings: 7.74M"
-  },
   {
    "title": "ADP private payrolls (Nov)",
    "line": "ADP private payrolls: 76K"
   }
  ],
- "focus": "ADP private payrolls: It's the first jobs number of the month, though not a reliable guide to payrolls. The next Fed decision is Dec 8–9, 7 days away.",
+ "focus": "ISM Services PMI: Services make up most of the US economy, and its prices index tracks sticky inflation. The next Fed decision is Dec 8–9, 6 days away.",
  "note": "Built automatically from official release schedules and Federal Reserve data. Education only, not a forecast or financial advice."
 }

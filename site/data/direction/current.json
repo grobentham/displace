@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-02T14:35-05:00",
+ "asof": "2026-12-02T16:44-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -3603,92 +3603,6 @@
   }
  },
  "events": {
-  "20261202-adp-private-payrolls-nov": {
-   "kind": "adp",
-   "group": "labor",
-   "date": "2026-12-02",
-   "when": "2026-12-02T08:15:00-05:00",
-   "basis": "consensus",
-   "consensus": {
-    "title": "ADP Employment Change",
-    "forecast": 80.0,
-    "actual": 76.0,
-    "unit": null,
-    "scale": "K"
-   },
-   "stage": "post",
-   "z": -0.05,
-   "bin": "inline",
-   "calls": {
-    "gold": {
-     "none": true,
-     "n": 150,
-     "why": "right less than 55% of the time on unseen releases"
-    },
-    "nq": {
-     "none": true,
-     "n": 16,
-     "why": "too few tested calls"
-    },
-    "usd": {
-     "none": true,
-     "n": 176,
-     "why": "not significant after correcting for the number of rules tested"
-    },
-    "y2": {
-     "none": true,
-     "n": 377,
-     "why": "Historical candidate; qualification suspended pending point-in-time and prospective validation"
-    },
-    "gold15m": {
-     "none": true,
-     "why": "the first 15m have passed"
-    },
-    "gold2h": {
-     "none": true,
-     "why": "the first 2h have passed"
-    },
-    "nq15m": {
-     "none": true,
-     "why": "the first 15m have passed"
-    },
-    "nq2h": {
-     "none": true,
-     "why": "the first 2h have passed"
-    }
-   },
-   "hist": {
-    "nq": {
-     "dir": "up",
-     "p": 0.625,
-     "n": 72
-    }
-   },
-   "move": {
-    "gold": {
-     "pct": 2.3,
-     "lo": 1.43,
-     "hi": 4.04,
-     "normal": 2.26,
-     "mult": 1.02,
-     "pts": 83.6,
-     "n": 187,
-     "proven": false,
-     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
-    },
-    "nq": {
-     "pct": 1.93,
-     "lo": 1.14,
-     "hi": 3.51,
-     "normal": 1.71,
-     "mult": 1.129,
-     "pts": 532.0,
-     "n": 189,
-     "proven": false,
-     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
-    }
-   }
-  },
   "20261203-initial-jobless-claims": {
    "kind": "claims",
    "group": "labor",
