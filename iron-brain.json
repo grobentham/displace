@@ -1,5 +1,5 @@
 {
- "last_seen": "2026-12-03T15:23:45+00:00",
+ "last_seen": "2026-12-03T19:28:49+00:00",
  "records": {
   "2026-11-25|nq|drive-v2": {
    "date": "2026-11-25",
@@ -356,14 +356,19 @@
    "first_seen": "2026-12-03T15:23:45+00:00",
    "id": "orb-prop",
    "lock": {
+    "at": "10:00",
     "buyStop": 27527.0,
+    "dir": "LONG",
+    "entry": 27527.0,
+    "filledAt": "2026-12-03 11:17",
     "lockedAt": "2026-12-03 10:13",
-    "sellStop": 27258.5
+    "sellStop": 27258.5,
+    "stop": 27392.75
    },
    "market": "nq",
    "name": "orb-prop",
    "open_seen": "2026-12-03T15:23:45+00:00",
-   "state": "orders"
+   "state": "signal"
   }
  },
  "source": "https://grobentham.github.io/iron-brain/data/desk.json",
