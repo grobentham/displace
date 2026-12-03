@@ -757,7 +757,21 @@
    "note": "Weekly initial claims for unemployment insurance.",
    "id": "20261210-initial-jobless-claims",
    "metric": "initial claims",
-   "previous": "181K"
+   "previous": "181K",
+   "components": [
+    {
+     "label": "Initial claims",
+     "previous": "181K"
+    },
+    {
+     "label": "4-week average",
+     "previous": "194K"
+    },
+    {
+     "label": "Continuing claims",
+     "previous": "1.73M"
+    }
+   ]
   },
   {
    "date": "2026-12-15",
