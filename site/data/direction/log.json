@@ -185,6 +185,21 @@
    "logged": "2026-12-03T08:54-05:00",
    "eligible": false,
    "evaluation_basis": "release-window historical observation"
+  },
+  {
+   "id": "20261203-ism-services-pmi-nov",
+   "date": "2026-12-03",
+   "when": "2026-12-03T10:00:00-05:00",
+   "kind": "ism-s",
+   "group": "activity",
+   "asset": "y2",
+   "dir": "up",
+   "p": 0.686,
+   "z": 0.8,
+   "tier": "hist",
+   "logged": "2026-12-03T10:21-05:00",
+   "eligible": false,
+   "evaluation_basis": "release-window historical observation"
   }
  ]
 }

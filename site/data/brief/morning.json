@@ -5,7 +5,17 @@
    "date": "2026-12-03",
    "opensAt": "2026-12-03T07:00+08:00",
    "generatedAt": "2026-12-03T06:44:44+08:00",
-   "updates": [],
+   "updates": [
+    {
+     "id": "20261203-initial-jobless-claims",
+     "title": "Initial jobless claims",
+     "url": "https://alfred.stlouisfed.org/series?seid=ICSA&vintage_date=2026-12-03",
+     "source": "Dept. of Labor",
+     "analysis": "Jobless claims came in at 181K against a 192K forecast, below expectations. The previous reading was 189K, revised to 191K. 4-week average 194K (previous 196K); Continuing claims 1.73M (previous 1.69M). The initial claims reading was the lowest since at least week to Jan 4.",
+     "context": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings.",
+     "published": "2026-12-03T21:30:00+08:00"
+    }
+   ],
    "upcoming": [
     {
      "at": "2026-12-03T21:30+08:00",
@@ -15,7 +25,21 @@
      "metric": "initial claims",
      "forecast": "192K",
      "previous": "189K",
-     "forecastSource": "ForexFactory consensus"
+     "forecastSource": "ForexFactory consensus",
+     "actual": "181K",
+     "revised": "191K",
+     "components": [
+      {
+       "label": "4-week average",
+       "actual": "194K",
+       "previous": "196K"
+      },
+      {
+       "label": "Continuing claims",
+       "actual": "1.73M",
+       "previous": "1.69M"
+      }
+     ]
     },
     {
      "at": "2026-12-03T23:00+08:00",
@@ -28,10 +52,7 @@
     }
    ],
    "moreReleases": [],
-   "focus": {
-    "title": "ISM Services PMI",
-    "at": "2026-12-03T23:00+08:00"
-   },
+   "focus": null,
    "nextFed": "Dec 8–9",
    "otherCloses": [
     "At the Tue Dec 1 close, WTI crude $86.72 (up 4.8%)."
@@ -55,7 +76,8 @@
    },
    "calendarCovered": true,
    "feedsChecked": true,
-   "feedIssues": false
+   "feedIssues": false,
+   "refreshedAt": "2026-12-03T23:21:32+08:00"
   },
   {
    "date": "2026-12-02",

@@ -576,19 +576,33 @@
    "components": [
     {
      "label": "Initial claims",
-     "previous": "189K"
+     "actual": "181K",
+     "previous": "191K"
     },
     {
      "label": "4-week average",
+     "actual": "194K",
      "previous": "196K"
     },
     {
      "label": "Continuing claims",
-     "previous": "1.70M"
+     "actual": "1.73M",
+     "previous": "1.69M"
     }
    ],
    "forecast": "192K",
-   "fsrc": "ForexFactory consensus"
+   "fsrc": "ForexFactory consensus",
+   "revised": "191K",
+   "actual": "181K",
+   "provenance": {
+    "via": "ALFRED",
+    "series": "ICSA",
+    "asof": "2026-12-03"
+   },
+   "facts": [
+    "The initial claims reading was the lowest since at least week to Jan 4."
+   ],
+   "recap": "Jobless claims came in at 181K against a 192K forecast, below expectations. The previous reading was 189K, revised to 191K. 4-week average 194K (previous 196K); Continuing claims 1.73M (previous 1.69M). The initial claims reading was the lowest since at least week to Jan 4."
   },
   {
    "date": "2026-12-03",
@@ -742,7 +756,8 @@
    "src": "Dept. of Labor",
    "note": "Weekly initial claims for unemployment insurance.",
    "id": "20261210-initial-jobless-claims",
-   "metric": "initial claims"
+   "metric": "initial claims",
+   "previous": "181K"
   },
   {
    "date": "2026-12-15",

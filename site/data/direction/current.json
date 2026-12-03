@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03T09:25-05:00",
+ "asof": "2026-12-03T10:21-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -1059,7 +1059,7 @@
     "historical_candidate": true
    },
    "gold2h": {
-    "b": -0.4912,
+    "b": -0.4911,
     "k": 1.3,
     "n": 208,
     "since": "2024-07-02",
@@ -1181,7 +1181,7 @@
     "historical_candidate": false
    },
    "y2": {
-    "b": 0.2434,
+    "b": 0.2433,
     "k": 0.8,
     "n": 941,
     "since": "2011-01-05",
@@ -1514,7 +1514,7 @@
    "calls": 0,
    "hits": 0,
    "open": 0,
-   "historicalOnly": 11,
+   "historicalOnly": 12,
    "byAsset": {},
    "recent": []
   }
@@ -3700,12 +3700,14 @@
    "consensus": {
     "title": "ISM Services PMI",
     "forecast": 54.5,
-    "actual": null,
+    "actual": 55.8,
     "unit": null,
     "scale": null
    },
-   "stage": "pre",
-   "hot": {
+   "stage": "post",
+   "z": 0.8,
+   "bin": "hot",
+   "calls": {
     "gold": {
      "none": true,
      "n": 1,
@@ -3726,42 +3728,18 @@
      "n": 159,
      "why": "not significant after correcting for the number of rules tested"
     },
-    "gold2h": {
+    "gold15m": {
      "none": true,
-     "n": 51,
-     "why": "right less than 55% of the time on unseen releases"
-    },
-    "nq2h": {
-     "none": true,
-     "n": 16,
-     "why": "too few tested calls"
-    }
-   },
-   "cool": {
-    "gold": {
-     "none": true,
-     "n": 1,
-     "why": "too few tested calls"
-    },
-    "nq": {
-     "none": true,
-     "n": 66,
-     "why": "right less than 55% of the time on unseen releases"
-    },
-    "usd": {
-     "none": true,
-     "n": 130,
-     "why": "not significant after correcting for the number of rules tested"
-    },
-    "y2": {
-     "none": true,
-     "n": 159,
-     "why": "not significant after correcting for the number of rules tested"
+     "why": "the first 15m have passed"
     },
     "gold2h": {
      "none": true,
      "n": 51,
      "why": "right less than 55% of the time on unseen releases"
+    },
+    "nq15m": {
+     "none": true,
+     "why": "the first 15m have passed"
     },
     "nq2h": {
      "none": true,
@@ -3770,20 +3748,10 @@
     }
    },
    "hist": {
-    "hot": {
-     "y2": {
-      "dir": "up",
-      "p": 0.686,
-      "n": 51
-     }
-    },
-    "inline": {},
-    "cool": {
-     "usd": {
-      "dir": "down",
-      "p": 0.679,
-      "n": 53
-     }
+    "y2": {
+     "dir": "up",
+     "p": 0.686,
+     "n": 51
     }
    },
    "move": {
@@ -5342,7 +5310,7 @@
   }
  },
  "log": [
-  "tv: 3 month(s) refreshed, 3601 releases with a consensus surprise",
+  "tv: 3 month(s) refreshed, 3602 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
   "model: fit in 3s; proven: labor:y2"
  ]
