@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03T11:43-05:00",
+ "asof": "2026-12-03T12:25-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -3726,8 +3726,7 @@
     },
     "gold2h": {
      "none": true,
-     "n": 51,
-     "why": "right less than 55% of the time on unseen releases"
+     "why": "the first 2h have passed"
     },
     "nq15m": {
      "none": true,
@@ -3735,8 +3734,7 @@
     },
     "nq2h": {
      "none": true,
-     "n": 16,
-     "why": "too few tested calls"
+     "why": "the first 2h have passed"
     }
    },
    "hist": {
