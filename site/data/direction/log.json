@@ -170,6 +170,21 @@
    "evaluation_basis": "release-window historical observation",
    "move": -0.293,
    "hit": false
+  },
+  {
+   "id": "20261203-initial-jobless-claims",
+   "date": "2026-12-03",
+   "when": "2026-12-03T08:30:00-05:00",
+   "kind": "claims",
+   "group": "labor",
+   "asset": "nq2h",
+   "dir": "down",
+   "p": 0.735,
+   "z": 1.05,
+   "tier": "hist",
+   "logged": "2026-12-03T08:54-05:00",
+   "eligible": false,
+   "evaluation_basis": "release-window historical observation"
   }
  ]
 }
