@@ -133,7 +133,9 @@
    "tier": "hist",
    "logged": "2026-12-01T10:27-05:00",
    "eligible": false,
-   "evaluation_basis": "release-window historical observation"
+   "evaluation_basis": "release-window historical observation",
+   "move": 10.0,
+   "hit": true
   },
   {
    "id": "20261201-jolts-job-openings-oct",
@@ -148,7 +150,9 @@
    "tier": "hist",
    "logged": "2026-12-01T10:27-05:00",
    "eligible": false,
-   "evaluation_basis": "release-window historical observation"
+   "evaluation_basis": "release-window historical observation",
+   "move": 10.0,
+   "hit": true
   },
   {
    "id": "20261202-adp-private-payrolls-nov",

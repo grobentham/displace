@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asof": "2026-12-02T22:45:01.594995+00:00",
+  "asof": "2026-12-03T11:50:18.983484+00:00",
   "scope": "Recorded forecasts only; not all possible scheduled forecasts. No receipt before the target start means no prospective credit.",
   "forecast_counts": {
     "void": 2,
@@ -2643,7 +2643,7 @@
   "event_observations": {
     "total": 10,
     "historical_only": 10,
-    "historical_resolved": 8,
+    "historical_resolved": 10,
     "source": "direction/log.json",
     "policy": "Post-release reaction windows are historical observations, excluded from prospective accuracy."
   },

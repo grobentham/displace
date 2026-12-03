@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "through": "2027-04-29",
  "events": [
   {
@@ -171,16 +171,6 @@
    ],
    "facts": [],
    "recap": "Retail sales came in at 0.2% against a 0.2% forecast, in line with expectations. The previous reading was 0.8%."
-  },
-  {
-   "date": "2026-11-18",
-   "time": "14:00",
-   "title": "FOMC minutes (Oct 27–28 meeting)",
-   "cur": "USD",
-   "impact": "medium",
-   "src": "Federal Reserve",
-   "note": "",
-   "id": "20261118-fomc-minutes-oct-27-28-meeting"
   },
   {
    "date": "2026-11-19",
