@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "asof": "2026-12-03T22:25:22.960466+00:00",
+  "asof": "2026-12-03T22:45:35.371581+00:00",
   "scope": "Recorded forecasts only; not all possible scheduled forecasts. No receipt before the target start means no prospective credit.",
   "forecast_counts": {
     "void": 2,
     "late": 9,
     "unknown_eligibility": 0,
-    "unverified": 30,
-    "verified_pending": 0,
+    "unverified": 22,
+    "verified_pending": 8,
     "verified_resolved": 47,
     "verified_invalid_outcome": 0,
     "verified_overdue": 0
@@ -2641,9 +2641,12 @@
         "close": 1.08215
       },
       "id": "2654d5459a58448bf25f2d3e0d7f41b3d2b43d333dd3da94a1ff3c6911dacb0a",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-03T22:26:27.061121+00:00",
+        "run": "47216583275"
+      },
       "target_start": "2026-12-03T18:00:00-05:00"
     },
     {
@@ -2672,9 +2675,12 @@
         "close": 53660.0
       },
       "id": "406fdd12274b0e891cc769f128b202fd992ca14b8c4add57863312b2193f1d08",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-03T22:26:27.061121+00:00",
+        "run": "47216583275"
+      },
       "target_start": "2026-12-03T18:00:00-05:00"
     },
     {
@@ -2703,9 +2709,12 @@
         "close": 84.360001
       },
       "id": "7b64eabfae5c60e8acc6e2cddbe3ee545b864346bd0dce46e20aaf63fbae1606",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-03T22:26:27.061121+00:00",
+        "run": "47216583275"
+      },
       "target_start": "2026-12-03T18:00:00-05:00"
     },
     {
@@ -2734,9 +2743,12 @@
         "close": 7411.0
       },
       "id": "8b96e00023f96792d464dff012e5176ef230fd3066668964e15928867594f539",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-03T22:26:27.061121+00:00",
+        "run": "47216583275"
+      },
       "target_start": "2026-12-03T18:00:00-05:00"
     },
     {
@@ -2765,9 +2777,12 @@
         "close": 3758.800049
       },
       "id": "2722f9812da241baf0b1aeb62bff56f253fe590ff0a9f3f1c3fa5b5322322d48",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-03T22:26:27.061121+00:00",
+        "run": "47216583275"
+      },
       "target_start": "2026-12-03T18:00:00-05:00"
     },
     {
@@ -2796,9 +2811,12 @@
         "close": 27655.75
       },
       "id": "52ec5c838da273f42eb6a9b732d193c3afecfad618d90639c49eb722567530fb",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-03T22:26:27.061121+00:00",
+        "run": "47216583275"
+      },
       "target_start": "2026-12-03T18:00:00-05:00"
     },
     {
@@ -2827,9 +2845,12 @@
         "close": 2782.5
       },
       "id": "3a152457776a193c35c863f0d0fd39efffc4f542e35be4a9a34368f67642e596",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-03T22:26:27.061121+00:00",
+        "run": "47216583275"
+      },
       "target_start": "2026-12-03T18:00:00-05:00"
     },
     {
@@ -2858,9 +2879,12 @@
         "close": 51206.0
       },
       "id": "99dd2dc20d3ab6f3dfed071200afb47266afabd59b6165dcd03b71c301571c1f",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-03T22:26:27.061121+00:00",
+        "run": "47216583275"
+      },
       "target_start": "2026-12-03T18:00:00-05:00"
     }
   ],

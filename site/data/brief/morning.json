@@ -2,6 +2,72 @@
  "version": 2,
  "editions": [
   {
+   "date": "2026-12-04",
+   "opensAt": "2026-12-04T07:00+08:00",
+   "generatedAt": "2026-12-04T06:45:13+08:00",
+   "updates": [
+    {
+     "id": "20261203-initial-jobless-claims",
+     "title": "Initial jobless claims",
+     "url": "https://alfred.stlouisfed.org/series?seid=ICSA&vintage_date=2026-12-03",
+     "source": "Dept. of Labor",
+     "analysis": "Jobless claims came in at 181K against a 192K forecast, below expectations. The previous reading was 189K, revised to 191K. 4-week average 194K (previous 196K); Continuing claims 1.73M (previous 1.69M). The initial claims reading was the lowest since at least week to Jan 4.",
+     "context": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings.",
+     "published": "2026-12-03T21:30:00+08:00"
+    }
+   ],
+   "upcoming": [
+    {
+     "at": "2026-12-04T21:30+08:00",
+     "title": "Non-farm payrolls · Employment situation (Nov)",
+     "watch": "Read job growth alongside unemployment and hourly pay. Strong hiring and slower wages can point in different directions.",
+     "source": "BLS",
+     "metric": "change in non-farm payrolls",
+     "forecast": "92K",
+     "previous": "165K",
+     "forecastSource": "ForexFactory consensus"
+    },
+    {
+     "at": "2026-12-04T23:00+08:00",
+     "title": "UMich consumer sentiment, preliminary (Dec)",
+     "source": "University of Michigan",
+     "metric": "UMich consumer sentiment index",
+     "forecast": "53.4",
+     "previous": "48.0",
+     "forecastSource": "ForexFactory consensus"
+    }
+   ],
+   "moreReleases": [],
+   "focus": {
+    "title": "Non-farm payrolls",
+    "at": "2026-12-04T21:30+08:00"
+   },
+   "nextFed": "Dec 8–9",
+   "otherCloses": [
+    "At the Tue Dec 1 close, WTI crude $86.72 (up 4.8%)."
+   ],
+   "treasury": {
+    "date": "2026-12-02",
+    "yield": 4.86,
+    "changeBp": 2
+   },
+   "outlook": {
+    "label": "Data pending",
+    "reason": "Waiting for both Treasury yields from the latest U.S. session.",
+    "rates": null,
+    "thresholdBp": 3
+   },
+   "earnings": {
+    "reports": [],
+    "upcoming": [],
+    "sourcesRead": 6,
+    "sourcesTotal": 6
+   },
+   "calendarCovered": true,
+   "feedsChecked": true,
+   "feedIssues": false
+  },
+  {
    "date": "2026-12-03",
    "opensAt": "2026-12-03T07:00+08:00",
    "generatedAt": "2026-12-03T06:44:44+08:00",
@@ -78,74 +144,6 @@
    "feedsChecked": true,
    "feedIssues": false,
    "refreshedAt": "2026-12-03T23:21:32+08:00"
-  },
-  {
-   "date": "2026-12-02",
-   "opensAt": "2026-12-02T07:00+08:00",
-   "generatedAt": "2026-12-02T06:45:07+08:00",
-   "updates": [
-    {
-     "id": "20261201-jolts-job-openings-oct",
-     "title": "JOLTS job openings (Oct)",
-     "url": "https://alfred.stlouisfed.org/series?seid=JTSJOL&vintage_date=2026-12-01",
-     "source": "BLS",
-     "analysis": "Job openings came in at 7.74M against a 7.4M forecast, above expectations. The previous reading was 7.52M, revised to 7.53M. Quits rate 2.1% (previous 2.2%). The job openings reading was the highest since May 2024.",
-     "context": "Job openings and the quits rate capture different aspects of labor demand and workers' willingness to change jobs.",
-     "published": "2026-12-01T23:00:00+08:00"
-    }
-   ],
-   "upcoming": [
-    {
-     "at": "2026-12-02T21:15+08:00",
-     "title": "ADP private payrolls (Nov)",
-     "source": "ADP",
-     "metric": "change in ADP private payrolls",
-     "forecast": "80K",
-     "previous": "86K",
-     "forecastSource": "ForexFactory consensus",
-     "actual": "76K",
-     "revised": "67K"
-    }
-   ],
-   "moreReleases": [],
-   "focus": null,
-   "nextFed": "Dec 8–9",
-   "otherCloses": [
-    "At the Fri Nov 27 close, the Fed's broad dollar index 124.0 (down 0.1%)."
-   ],
-   "treasury": {
-    "date": "2026-11-30",
-    "yield": 4.74,
-    "changeBp": 5
-   },
-   "outlook": {
-    "label": "Data pending",
-    "reason": "Waiting for both Treasury yields from the latest U.S. session.",
-    "rates": null,
-    "thresholdBp": 3
-   },
-   "earnings": {
-    "reports": [],
-    "upcoming": [
-     {
-      "symbol": "CRM",
-      "title": "Salesforce",
-      "session": "AMC",
-      "date": "2026-12-02",
-      "confirmed": true,
-      "source": "Company announcement",
-      "at": "2026-12-03T05:05+08:00",
-      "timeConfirmed": false,
-      "url": "https://investor.salesforce.com"
-     }
-    ],
-    "sourcesRead": 6,
-    "sourcesTotal": 6
-   },
-   "calendarCovered": true,
-   "feedsChecked": true,
-   "feedIssues": false,
-   "refreshedAt": "2026-12-02T21:55:23+08:00"
   }
  ]
 }
