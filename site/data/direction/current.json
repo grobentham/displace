@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03T16:50-05:00",
+ "asof": "2026-12-03T17:25-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -286,35 +286,35 @@
    "group": "labor"
   },
   "nfp:gold2h": {
-   "calls": 31,
-   "hits": 18,
+   "calls": 25,
+   "hits": 13,
    "proven": false,
-   "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.017,
+   "why": "right less than 55% of the time on unseen releases",
+   "brierSkill": 0.006,
    "group": "labor"
   },
   "claims:gold2h": {
-   "calls": 31,
-   "hits": 18,
+   "calls": 25,
+   "hits": 13,
    "proven": false,
-   "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.017,
+   "why": "right less than 55% of the time on unseen releases",
+   "brierSkill": 0.006,
    "group": "labor"
   },
   "jolts:gold2h": {
-   "calls": 31,
-   "hits": 18,
+   "calls": 25,
+   "hits": 13,
    "proven": false,
-   "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.017,
+   "why": "right less than 55% of the time on unseen releases",
+   "brierSkill": 0.006,
    "group": "labor"
   },
   "adp:gold2h": {
-   "calls": 31,
-   "hits": 18,
+   "calls": 25,
+   "hits": 13,
    "proven": false,
-   "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.017,
+   "why": "right less than 55% of the time on unseen releases",
+   "brierSkill": 0.006,
    "group": "labor"
   },
   "nfp:nq2h": {
@@ -963,9 +963,9 @@
   },
   "labor": {
    "gold": {
-    "b": 0.0055,
+    "b": 0.0077,
     "k": 0.4,
-    "n": 1221,
+    "n": 1222,
     "since": "2010-04-08",
     "bt": {
      "calls": 150,
@@ -973,23 +973,23 @@
      "rate": 0.527,
      "pval": 0.283887743837664,
      "brierSkill": -0.0,
-     "brierSkillBase": -0.0002,
-     "baseBrier": 0.250052,
+     "brierSkillBase": -0.0003,
+     "baseBrier": 0.250023,
      "halves": [
       0.587,
       0.467
      ],
      "recent": 0.45,
-     "tested": 1161
+     "tested": 1162
     },
     "proven": false,
     "why": "right less than 55% of the time on unseen releases",
     "historical_candidate": false
    },
    "nq": {
-    "b": -0.0251,
+    "b": -0.023,
     "k": 0.0,
-    "n": 1367,
+    "n": 1368,
     "since": "2010-04-01",
     "bt": {
      "calls": 16,
@@ -997,14 +997,14 @@
      "rate": 0.438,
      "pval": 0.7727508544921875,
      "brierSkill": -0.001,
-     "brierSkillBase": -0.0071,
-     "baseBrier": 0.248571,
+     "brierSkillBase": -0.0073,
+     "baseBrier": 0.248529,
      "halves": [
       0.25,
       0.625
      ],
      "recent": 0.438,
-     "tested": 1306
+     "tested": 1307
     },
     "proven": false,
     "why": "too few tested calls",
@@ -1059,27 +1059,27 @@
     "historical_candidate": true
    },
    "gold2h": {
-    "b": -0.5088,
-    "k": 1.4,
+    "b": -0.4547,
+    "k": 1.1,
     "n": 209,
     "since": "2024-07-02",
     "bt": {
-     "calls": 31,
-     "hits": 18,
-     "rate": 0.581,
-     "pval": 0.23656482994556427,
-     "brierSkill": 0.017,
-     "brierSkillBase": 0.0426,
-     "baseBrier": 0.256676,
+     "calls": 25,
+     "hits": 13,
+     "rate": 0.52,
+     "pval": 0.5,
+     "brierSkill": 0.006,
+     "brierSkillBase": 0.0303,
+     "baseBrier": 0.256188,
      "halves": [
-      0.4,
-      0.75
+      0.333,
+      0.692
      ],
-     "recent": 0.75,
+     "recent": 0.6,
      "tested": 184
     },
     "proven": false,
-    "why": "not significant after correcting for the number of rules tested",
+    "why": "right less than 55% of the time on unseen releases",
     "historical_candidate": false
    },
    "nq2h": {
@@ -1109,9 +1109,9 @@
   },
   "activity": {
    "gold": {
-    "b": 0.0592,
+    "b": 0.0615,
     "k": 0.0,
-    "n": 1052,
+    "n": 1053,
     "since": "2011-01-03",
     "bt": {
      "calls": 1,
@@ -1119,23 +1119,23 @@
      "rate": 0.0,
      "pval": 1.0,
      "brierSkill": -0.001,
-     "brierSkillBase": -0.0012,
-     "baseBrier": 0.249943,
+     "brierSkillBase": -0.0014,
+     "baseBrier": 0.249912,
      "halves": [
       0,
       0.0
      ],
      "recent": 0.0,
-     "tested": 990
+     "tested": 991
     },
     "proven": false,
     "why": "too few tested calls",
     "historical_candidate": false
    },
    "nq": {
-    "b": 0.0684,
+    "b": 0.0705,
     "k": 0.3,
-    "n": 1181,
+    "n": 1182,
     "since": "2011-01-03",
     "bt": {
      "calls": 66,
@@ -1143,14 +1143,14 @@
      "rate": 0.53,
      "pval": 0.3561154413186754,
      "brierSkill": -0.002,
-     "brierSkillBase": -0.0212,
-     "baseBrier": 0.245239,
+     "brierSkillBase": -0.0214,
+     "baseBrier": 0.245181,
      "halves": [
       0.636,
       0.424
      ],
      "recent": 0.45,
-     "tested": 1120
+     "tested": 1121
     },
     "proven": false,
     "why": "right less than 55% of the time on unseen releases",
@@ -1715,7 +1715,7 @@
      "inline": {
       "n": 8,
       "up": 0.375,
-      "med": -0.043
+      "med": -0.039
      },
      "cool": {
       "n": 8,
@@ -1737,7 +1737,7 @@
      "cool": {
       "n": 8,
       "up": 0.625,
-      "med": 0.022
+      "med": 0.023
      }
     }
    }
@@ -1831,7 +1831,7 @@
      "cool": {
       "n": 8,
       "up": 0.75,
-      "med": 0.542
+      "med": 0.539
      }
     },
     "nq2h": {
@@ -1932,7 +1932,7 @@
      "hot": {
       "n": 4,
       "up": 0.25,
-      "med": -0.348
+      "med": -0.377
      },
      "inline": {
       "n": 11,
@@ -1942,7 +1942,7 @@
      "cool": {
       "n": 12,
       "up": 0.75,
-      "med": 0.551
+      "med": 0.547
      }
     },
     "nq2h": {
@@ -1959,7 +1959,7 @@
      "cool": {
       "n": 12,
       "up": 0.667,
-      "med": 0.197
+      "med": 0.195
      }
     }
    }
@@ -2070,7 +2070,7 @@
      "cool": {
       "n": 7,
       "up": 0.429,
-      "med": -0.126
+      "med": -0.121
      }
     }
    }
@@ -2078,14 +2078,14 @@
   "claims": {
    "name": "Jobless claims",
    "metric": "Initial Jobless Claims",
-   "n": 865,
+   "n": 866,
    "since": "2010",
    "basis": "consensus",
    "assets": {
     "gold": {
      "hot": {
-      "n": 273,
-      "up": 0.513,
+      "n": 274,
+      "up": 0.515,
       "med": 0.026
      },
      "inline": {
@@ -2101,9 +2101,9 @@
     },
     "nq": {
      "hot": {
-      "n": 280,
-      "up": 0.543,
-      "med": 0.06
+      "n": 281,
+      "up": 0.544,
+      "med": 0.062
      },
      "inline": {
       "n": 354,
@@ -2181,7 +2181,7 @@
      "cool": {
       "n": 22,
       "up": 0.5,
-      "med": 0.031
+      "med": 0.03
      }
     },
     "nq15m": {
@@ -2198,7 +2198,7 @@
      "cool": {
       "n": 1,
       "up": 1.0,
-      "med": 0.218
+      "med": 0.221
      }
     },
     "nq2h": {
@@ -2215,7 +2215,7 @@
      "cool": {
       "n": 22,
       "up": 0.364,
-      "med": -0.112
+      "med": -0.114
      }
     }
    }
@@ -2298,8 +2298,8 @@
     "gold2h": {
      "hot": {
       "n": 4,
-      "up": 0.0,
-      "med": -0.778
+      "up": 0.25,
+      "med": -0.777
      },
      "inline": {
       "n": 16,
@@ -2316,7 +2316,7 @@
      "hot": {
       "n": 4,
       "up": 0.75,
-      "med": 0.183
+      "med": 0.177
      },
      "inline": {
       "n": 16,
@@ -2427,7 +2427,7 @@
      "inline": {
       "n": 19,
       "up": 0.474,
-      "med": -0.005
+      "med": -0.015
      },
      "cool": {
       "n": 9,
@@ -2743,7 +2743,7 @@
      "inline": {
       "n": 14,
       "up": 0.5,
-      "med": -0.007
+      "med": -0.005
      },
      "cool": {
       "n": 8,
@@ -2773,15 +2773,15 @@
   "ism-s": {
    "name": "ISM services",
    "metric": "ISM Services PMI",
-   "n": 191,
+   "n": 192,
    "since": "2010",
    "basis": "consensus",
    "assets": {
     "gold": {
      "hot": {
-      "n": 66,
-      "up": 0.47,
-      "med": -0.057
+      "n": 67,
+      "up": 0.478,
+      "med": -0.053
      },
      "inline": {
       "n": 64,
@@ -2796,9 +2796,9 @@
     },
     "nq": {
      "hot": {
-      "n": 69,
-      "up": 0.58,
-      "med": 0.162
+      "n": 70,
+      "up": 0.586,
+      "med": 0.211
      },
      "inline": {
       "n": 69,
@@ -2871,7 +2871,7 @@
      "inline": {
       "n": 12,
       "up": 0.583,
-      "med": 0.107
+      "med": 0.108
      },
      "cool": {
       "n": 7,
@@ -3192,7 +3192,7 @@
      "cool": {
       "n": 20,
       "up": 0.65,
-      "med": 0.152
+      "med": 0.156
      }
     },
     "nq2h": {
@@ -3320,7 +3320,7 @@
      "cool": {
       "n": 5,
       "up": 0.8,
-      "med": 0.306
+      "med": 0.308
      }
     }
    }
@@ -3404,7 +3404,7 @@
      "hot": {
       "n": 8,
       "up": 0.5,
-      "med": -0.017
+      "med": -0.011
      },
      "inline": {
       "n": 11,
@@ -3550,14 +3550,14 @@
      "hold": {
       "n": 1,
       "up": 0.0,
-      "med": -0.168
+      "med": -0.16
      }
     },
     "gold2h": {
      "hold": {
       "n": 12,
       "up": 0.5,
-      "med": 0.02
+      "med": 0.021
      },
      "cut": {
       "n": 6,
@@ -3640,8 +3640,8 @@
     },
     "gold2h": {
      "none": true,
-     "n": 31,
-     "why": "not significant after correcting for the number of rules tested"
+     "n": 25,
+     "why": "right less than 55% of the time on unseen releases"
     },
     "nq2h": {
      "none": true,
@@ -3672,8 +3672,8 @@
     },
     "gold2h": {
      "none": true,
-     "n": 31,
-     "why": "not significant after correcting for the number of rules tested"
+     "n": 25,
+     "why": "right less than 55% of the time on unseen releases"
     },
     "nq2h": {
      "none": true,
@@ -3699,23 +3699,23 @@
    },
    "move": {
     "gold": {
-     "pct": 2.99,
-     "lo": 1.69,
-     "hi": 5.29,
-     "normal": 2.26,
+     "pct": 3.11,
+     "lo": 1.75,
+     "hi": 5.49,
+     "normal": 2.35,
      "mult": 1.325,
-     "pts": 110.1,
+     "pts": 117.5,
      "n": 72,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
     },
     "nq": {
-     "pct": 2.15,
-     "lo": 1.23,
-     "hi": 3.74,
-     "normal": 1.71,
+     "pct": 2.17,
+     "lo": 1.24,
+     "hi": 3.79,
+     "normal": 1.73,
      "mult": 1.253,
-     "pts": 587.1,
+     "pts": 599.3,
      "n": 185,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3819,23 +3819,23 @@
    },
    "move": {
     "gold": {
-     "pct": 2.27,
-     "lo": 1.51,
-     "hi": 4.65,
-     "normal": 2.26,
+     "pct": 2.36,
+     "lo": 1.57,
+     "hi": 4.83,
+     "normal": 2.35,
      "mult": 1.006,
-     "pts": 83.6,
+     "pts": 89.2,
      "n": 91,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
     },
     "nq": {
-     "pct": 1.86,
-     "lo": 0.97,
-     "hi": 3.45,
-     "normal": 1.71,
+     "pct": 1.88,
+     "lo": 0.98,
+     "hi": 3.49,
+     "normal": 1.73,
      "mult": 1.087,
-     "pts": 509.3,
+     "pts": 519.9,
      "n": 277,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3972,23 +3972,23 @@
    },
    "move": {
     "gold": {
-     "pct": 2.69,
-     "lo": 1.42,
-     "hi": 4.42,
-     "normal": 2.26,
+     "pct": 2.8,
+     "lo": 1.47,
+     "hi": 4.59,
+     "normal": 2.35,
      "mult": 1.193,
-     "pts": 99.1,
+     "pts": 105.8,
      "n": 164,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
     },
     "nq": {
-     "pct": 2.07,
-     "lo": 1.31,
-     "hi": 3.83,
-     "normal": 1.71,
+     "pct": 2.1,
+     "lo": 1.32,
+     "hi": 3.88,
+     "normal": 1.73,
      "mult": 1.21,
-     "pts": 566.9,
+     "pts": 578.7,
      "n": 187,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4032,8 +4032,8 @@
     },
     "gold2h": {
      "none": true,
-     "n": 31,
-     "why": "not significant after correcting for the number of rules tested"
+     "n": 25,
+     "why": "right less than 55% of the time on unseen releases"
     },
     "nq2h": {
      "none": true,
@@ -4064,8 +4064,8 @@
     },
     "gold2h": {
      "none": true,
-     "n": 31,
-     "why": "not significant after correcting for the number of rules tested"
+     "n": 25,
+     "why": "right less than 55% of the time on unseen releases"
     },
     "nq2h": {
      "none": true,
@@ -4086,24 +4086,24 @@
    },
    "move": {
     "gold": {
-     "pct": 2.32,
-     "lo": 1.27,
-     "hi": 4.35,
-     "normal": 2.26,
+     "pct": 2.41,
+     "lo": 1.32,
+     "hi": 4.51,
+     "normal": 2.35,
      "mult": 1.029,
-     "pts": 85.5,
-     "n": 837,
+     "pts": 91.2,
+     "n": 838,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
     },
     "nq": {
-     "pct": 1.96,
-     "lo": 1.19,
-     "hi": 3.86,
-     "normal": 1.71,
+     "pct": 1.98,
+     "lo": 1.2,
+     "hi": 3.91,
+     "normal": 1.73,
      "mult": 1.143,
-     "pts": 535.5,
-     "n": 859,
+     "pts": 546.7,
+     "n": 860,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
     }
@@ -4206,23 +4206,23 @@
    },
    "move": {
     "gold": {
-     "pct": 2.12,
-     "lo": 1.44,
-     "hi": 4.81,
-     "normal": 2.26,
+     "pct": 2.21,
+     "lo": 1.49,
+     "hi": 4.99,
+     "normal": 2.35,
      "mult": 0.941,
-     "pts": 78.2,
+     "pts": 83.4,
      "n": 128,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
     },
     "nq": {
-     "pct": 1.77,
-     "lo": 1.0,
-     "hi": 2.81,
-     "normal": 1.71,
+     "pct": 1.79,
+     "lo": 1.01,
+     "hi": 2.85,
+     "normal": 1.73,
      "mult": 1.032,
-     "pts": 483.5,
+     "pts": 493.6,
      "n": 146,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4320,23 +4320,23 @@
    },
    "move": {
     "gold": {
-     "pct": 2.29,
-     "lo": 1.42,
-     "hi": 3.65,
-     "normal": 2.26,
+     "pct": 2.38,
+     "lo": 1.47,
+     "hi": 3.79,
+     "normal": 2.35,
      "mult": 1.016,
-     "pts": 84.4,
+     "pts": 90.1,
      "n": 159,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
     },
     "nq": {
-     "pct": 1.8,
-     "lo": 1.07,
-     "hi": 3.14,
-     "normal": 1.71,
+     "pct": 1.82,
+     "lo": 1.08,
+     "hi": 3.17,
+     "normal": 1.73,
      "mult": 1.049,
-     "pts": 491.5,
+     "pts": 501.7,
      "n": 190,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4380,8 +4380,8 @@
     },
     "gold2h": {
      "none": true,
-     "n": 31,
-     "why": "not significant after correcting for the number of rules tested"
+     "n": 25,
+     "why": "right less than 55% of the time on unseen releases"
     },
     "nq2h": {
      "none": true,
@@ -4412,8 +4412,8 @@
     },
     "gold2h": {
      "none": true,
-     "n": 31,
-     "why": "not significant after correcting for the number of rules tested"
+     "n": 25,
+     "why": "right less than 55% of the time on unseen releases"
     },
     "nq2h": {
      "none": true,
@@ -4434,24 +4434,24 @@
    },
    "move": {
     "gold": {
-     "pct": 2.32,
-     "lo": 1.27,
-     "hi": 4.35,
-     "normal": 2.26,
+     "pct": 2.41,
+     "lo": 1.32,
+     "hi": 4.51,
+     "normal": 2.35,
      "mult": 1.029,
-     "pts": 85.5,
-     "n": 837,
+     "pts": 91.2,
+     "n": 838,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
     },
     "nq": {
-     "pct": 1.96,
-     "lo": 1.19,
-     "hi": 3.86,
-     "normal": 1.71,
+     "pct": 1.98,
+     "lo": 1.2,
+     "hi": 3.91,
+     "normal": 1.73,
      "mult": 1.143,
-     "pts": 535.5,
-     "n": 859,
+     "pts": 546.7,
+     "n": 860,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
     }
@@ -4474,48 +4474,48 @@
   "asof": "2026-12-03",
   "markets": {
    "gold": {
-    "baseline": 2.258,
-    "close": 3679.5,
-    "asof": "2026-12-02"
+    "baseline": 2.345,
+    "close": 3781.0,
+    "asof": "2026-12-03"
    },
    "nq": {
-    "baseline": 1.712,
-    "close": 27367.560546875,
-    "asof": "2026-12-02"
+    "baseline": 1.732,
+    "close": 27615.21484375,
+    "asof": "2026-12-03"
    }
   },
   "kinds": {
    "claims": {
     "gold": {
-     "n": 837,
+     "n": 838,
      "since": "2010-04-08",
      "mult": 1.029,
      "lo": 0.561,
      "hi": 1.925,
      "medRange": 2.149,
      "bt": {
-      "tests": 825,
+      "tests": 826,
       "skill": -0.013,
-      "beatNaive": 0.493,
-      "pval": 0.6619355800733011,
-      "coverage": 0.779
+      "beatNaive": 0.494,
+      "pval": 0.6490310897096616,
+      "coverage": 0.78
      },
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation",
      "historical_candidate": false
     },
     "nq": {
-     "n": 859,
+     "n": 860,
      "since": "2010-04-01",
      "mult": 1.143,
      "lo": 0.694,
      "hi": 2.256,
-     "medRange": 1.628,
+     "medRange": 1.7,
      "bt": {
-      "tests": 847,
-      "skill": -0.019,
-      "beatNaive": 0.47,
-      "pval": 0.9630415068418202,
+      "tests": 848,
+      "skill": -0.02,
+      "beatNaive": 0.469,
+      "pval": 0.9656540967563971,
       "coverage": 0.776
      },
      "proven": false,
@@ -4601,36 +4601,36 @@
    },
    "ism-s": {
     "gold": {
-     "n": 177,
+     "n": 178,
      "since": "2011-01-05",
-     "mult": 1.04,
+     "mult": 1.085,
      "lo": 0.607,
      "hi": 2.02,
-     "medRange": 1.555,
+     "medRange": 1.604,
      "bt": {
-      "tests": 165,
-      "skill": 0.009,
-      "beatNaive": 0.515,
-      "pval": 0.37780293765917056,
-      "coverage": 0.794
+      "tests": 166,
+      "skill": 0.01,
+      "beatNaive": 0.518,
+      "pval": 0.3490420273803687,
+      "coverage": 0.795
      },
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation",
      "historical_candidate": false
     },
     "nq": {
-     "n": 191,
+     "n": 192,
      "since": "2011-01-05",
-     "mult": 1.093,
+     "mult": 1.072,
      "lo": 0.685,
-     "hi": 2.036,
+     "hi": 2.01,
      "medRange": 1.569,
      "bt": {
-      "tests": 179,
+      "tests": 180,
       "skill": -0.006,
-      "beatNaive": 0.525,
-      "pval": 0.27499772078772056,
-      "coverage": 0.771
+      "beatNaive": 0.522,
+      "pval": 0.30098437650782395,
+      "coverage": 0.772
      },
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation",

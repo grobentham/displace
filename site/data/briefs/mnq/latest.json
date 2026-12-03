@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-03",
-  "asof": "2026-12-02T22:25+00:00",
+  "date": "2026-12-04",
+  "asof": "2026-12-03T22:25+00:00",
   "session": {
-    "open": "2026-12-02T18:00:00-05:00",
-    "close": "2026-12-03T17:00:00-05:00",
+    "open": "2026-12-03T18:00:00-05:00",
+    "close": "2026-12-04T17:00:00-05:00",
     "halts": []
   },
   "range": {
-    "points": 547.413555,
-    "lo": 322.868731,
-    "hi": 933.870006
+    "points": 625.292412,
+    "lo": 368.542625,
+    "hi": 1067.084349
   },
   "levels": {
     "high": {
-      "price": 27553.0,
-      "probability": 0.762
+      "price": 27792.75,
+      "probability": 0.783
     },
     "low": {
-      "price": 27233.75,
-      "probability": 0.725
+      "price": 27012.0,
+      "probability": 0.342
     }
   },
   "news": [
     {
-      "title": "Initial jobless claims",
-      "instant": "2026-12-03T08:30:00-05:00",
+      "title": "Non-farm payrolls · Employment situation (Nov)",
+      "instant": "2026-12-04T08:30:00-05:00",
       "time_ny": "08:30",
-      "impact": "medium"
+      "impact": "high"
     },
     {
-      "title": "ISM Services PMI (Nov)",
-      "instant": "2026-12-03T10:00:00-05:00",
+      "title": "UMich consumer sentiment, preliminary (Dec)",
+      "instant": "2026-12-04T10:00:00-05:00",
       "time_ny": "10:00",
-      "impact": "high"
+      "impact": "medium"
     }
   ],
-  "live_count": 5,
-  "forecast_id": "f02042e1869a97c56cf4d38624049a008180865d2a4211d7296fa08c6e4e6091"
+  "live_count": 6,
+  "forecast_id": "52ec5c838da273f42eb6a9b732d193c3afecfad618d90639c49eb722567530fb"
 }
