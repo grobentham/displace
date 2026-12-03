@@ -184,7 +184,9 @@
    "tier": "hist",
    "logged": "2026-12-03T08:54-05:00",
    "eligible": false,
-   "evaluation_basis": "release-window historical observation"
+   "evaluation_basis": "release-window historical observation",
+   "move": 1.318,
+   "hit": false
   },
   {
    "id": "20261203-ism-services-pmi-nov",

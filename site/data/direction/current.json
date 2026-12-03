@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03T11:09-05:00",
+ "asof": "2026-12-03T11:43-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -286,35 +286,35 @@
    "group": "labor"
   },
   "nfp:gold2h": {
-   "calls": 30,
-   "hits": 17,
+   "calls": 31,
+   "hits": 18,
    "proven": false,
    "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.014,
+   "brierSkill": 0.017,
    "group": "labor"
   },
   "claims:gold2h": {
-   "calls": 30,
-   "hits": 17,
+   "calls": 31,
+   "hits": 18,
    "proven": false,
    "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.014,
+   "brierSkill": 0.017,
    "group": "labor"
   },
   "jolts:gold2h": {
-   "calls": 30,
-   "hits": 17,
+   "calls": 31,
+   "hits": 18,
    "proven": false,
    "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.014,
+   "brierSkill": 0.017,
    "group": "labor"
   },
   "adp:gold2h": {
-   "calls": 30,
-   "hits": 17,
+   "calls": 31,
+   "hits": 18,
    "proven": false,
    "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.014,
+   "brierSkill": 0.017,
    "group": "labor"
   },
   "nfp:nq2h": {
@@ -1059,33 +1059,33 @@
     "historical_candidate": true
    },
    "gold2h": {
-    "b": -0.4911,
-    "k": 1.3,
-    "n": 208,
+    "b": -0.5088,
+    "k": 1.4,
+    "n": 209,
     "since": "2024-07-02",
     "bt": {
-     "calls": 30,
-     "hits": 17,
-     "rate": 0.567,
-     "pval": 0.292332355864346,
-     "brierSkill": 0.014,
-     "brierSkillBase": 0.0392,
-     "baseBrier": 0.256489,
+     "calls": 31,
+     "hits": 18,
+     "rate": 0.581,
+     "pval": 0.23656482994556427,
+     "brierSkill": 0.017,
+     "brierSkillBase": 0.0426,
+     "baseBrier": 0.256676,
      "halves": [
       0.4,
-      0.733
+      0.75
      ],
-     "recent": 0.7,
-     "tested": 183
+     "recent": 0.75,
+     "tested": 184
     },
     "proven": false,
     "why": "not significant after correcting for the number of rules tested",
     "historical_candidate": false
    },
    "nq2h": {
-    "b": -0.2479,
+    "b": -0.2235,
     "k": 0.0,
-    "n": 209,
+    "n": 210,
     "since": "2024-07-02",
     "bt": {
      "calls": 5,
@@ -1093,14 +1093,14 @@
      "rate": 0.4,
      "pval": 0.8125,
      "brierSkill": -0.006,
-     "brierSkillBase": -0.0012,
-     "baseBrier": 0.251327,
+     "brierSkillBase": -0.001,
+     "baseBrier": 0.251359,
      "halves": [
       0.5,
       0.333
      ],
      "recent": 0.4,
-     "tested": 184
+     "tested": 185
     },
     "proven": false,
     "why": "too few tested calls",
@@ -2169,8 +2169,8 @@
     },
     "gold2h": {
      "hot": {
-      "n": 34,
-      "up": 0.441,
+      "n": 35,
+      "up": 0.429,
       "med": -0.174
      },
      "inline": {
@@ -2203,9 +2203,9 @@
     },
     "nq2h": {
      "hot": {
-      "n": 34,
-      "up": 0.265,
-      "med": -0.25
+      "n": 35,
+      "up": 0.286,
+      "med": -0.247
      },
      "inline": {
       "n": 67,
@@ -3808,7 +3808,7 @@
     },
     "gold2h": {
      "none": true,
-     "n": 30,
+     "n": 31,
      "why": "not significant after correcting for the number of rules tested"
     },
     "nq2h": {
@@ -3840,7 +3840,7 @@
     },
     "gold2h": {
      "none": true,
-     "n": 30,
+     "n": 31,
      "why": "not significant after correcting for the number of rules tested"
     },
     "nq2h": {
@@ -4200,7 +4200,7 @@
     },
     "gold2h": {
      "none": true,
-     "n": 30,
+     "n": 31,
      "why": "not significant after correcting for the number of rules tested"
     },
     "nq2h": {
@@ -4232,7 +4232,7 @@
     },
     "gold2h": {
      "none": true,
-     "n": 30,
+     "n": 31,
      "why": "not significant after correcting for the number of rules tested"
     },
     "nq2h": {
@@ -4245,8 +4245,8 @@
     "hot": {
      "nq2h": {
       "dir": "down",
-      "p": 0.735,
-      "n": 34
+      "p": 0.714,
+      "n": 35
      }
     },
     "inline": {},
@@ -4548,7 +4548,7 @@
     },
     "gold2h": {
      "none": true,
-     "n": 30,
+     "n": 31,
      "why": "not significant after correcting for the number of rules tested"
     },
     "nq2h": {
@@ -4580,7 +4580,7 @@
     },
     "gold2h": {
      "none": true,
-     "n": 30,
+     "n": 31,
      "why": "not significant after correcting for the number of rules tested"
     },
     "nq2h": {
@@ -4593,8 +4593,8 @@
     "hot": {
      "nq2h": {
       "dir": "down",
-      "p": 0.735,
-      "n": 34
+      "p": 0.714,
+      "n": 35
      }
     },
     "inline": {},
@@ -5304,6 +5304,6 @@
  "log": [
   "tv: 3 month(s) refreshed, 3602 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 2s; proven: labor:y2"
+  "model: fit in 3s; proven: labor:y2"
  ]
 }
