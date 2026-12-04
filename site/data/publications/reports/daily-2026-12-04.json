@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-04",
+  "kind": "daily",
+  "title": "Daily financial intelligence — 2026-12-04",
+  "generated_at": "2026-12-04T12:49:53+00:00",
+  "sources": [
+    {
+      "path": "macro/current.json",
+      "asof": "2026-12-04",
+      "sha256": "0732aca6b390a215fc8c1482d37ec1a809bfbb4d5df62d629ddb08779d352643"
+    },
+    {
+      "path": "signals/current.json",
+      "asof": "2026-12-04T12:49:52+00:00",
+      "sha256": "181dddb45f9ee4c8a2e77ce97d8c53d541ccd8f76dda51b1632cf41499cb31ea"
+    },
+    {
+      "path": "relationships/current.json",
+      "asof": "2026-12-04",
+      "sha256": "28d4cbe6c81ad701c1dc2fe89f55b936ec12c4c782fa2c2bc3f67d75a2b563b2"
+    },
+    {
+      "path": "open/current.json",
+      "asof": "2026-12-04T12:49:53.096815+00:00",
+      "sha256": "3a194c586e34f2f65af379566385eac3b6ed1a6cb704f0701cb13da42cc6de7e"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Macroeconomic conditions — 2026-12-04",
+      "lines": [
+        "D-GROWTH — Growth momentum: 75.84/100. Observations: INDPRO 2026-10-01, RRSFS 2026-09-01.",
+        "D-INFLATION — Inflation pressure: 77.50/100. Observations: CPIAUCSL 2026-09-01, PCEPI 2026-10-01.",
+        "D-STRESS — Financial stress: 70.96/100. Observations: NFCI 2026-11-27, STLFSI4 2026-11-27.",
+        "D-LIQUIDITY — Monetary conditions proxy (easier = higher): 34.79/100. Observations: DFII10 2026-12-02, DFF 2026-12-02.",
+        "D-RISK — Risk appetite proxy (VIX, inverted): 44.88/100. Observations: VIXCLS 2026-12-02.",
+        "D-CREDIT — Credit stress: 87.33/100. Observations: BAMLH0A0HYM2 2026-12-02, BAMLC0A0CM 2026-12-02."
+      ]
+    },
+    {
+      "title": "Statistical early warnings",
+      "lines": [
+        "1 active monitoring conditions; 4 unavailable rules. A threshold alert is not a prediction.",
+        "Elevated credit stress: 87.33/100 (elevated). First detected 2026-11-24T11:22:57+00:00."
+      ]
+    },
+    {
+      "title": "Cross-market relationships",
+      "lines": [
+        "66 of 66 pairs available; 19 available pairs have monitoring flags.",
+        "Euro FX futures / Bitcoin futures: unusual residual; 60-observation correlation 0.04; shift -0.37; residual z -4.74; latest matched end 2026-12-03.",
+        "VIX / 2-year Treasury yield: correlation shift; 60-observation correlation -0.34; shift -0.64; residual z 0.08; latest matched end 2026-12-02.",
+        "VIX / Broad dollar index: correlation shift; 60-observation correlation 0.02; shift -0.45; residual z 0.01; latest matched end 2026-11-25.",
+        "WTI crude futures / Bitcoin futures: unusual residual; 60-observation correlation -0.14; shift 0.09; residual z -5.18; latest matched end 2026-12-03.",
+        "S&P 500 futures / High-yield credit spread: correlation shift; 60-observation correlation -0.61; shift -0.49; residual z -0.70; latest matched end 2026-12-02.",
+        "S&P 500 futures / 2-year Treasury yield: correlation shift; 60-observation correlation 0.43; shift 0.43; residual z 0.37; latest matched end 2026-12-02.",
+        "S&P 500 futures / VIX: correlation shift; 60-observation correlation -0.80; shift -0.70; residual z -0.46; latest matched end 2026-12-02.",
+        "S&P 500 futures / Bitcoin futures: unusual residual; 60-observation correlation 0.60; shift 0.32; residual z -6.72; latest matched end 2026-12-03.",
+        "Gold futures / Bitcoin futures: unusual residual; 60-observation correlation 0.28; shift -0.16; residual z -6.29; latest matched end 2026-12-03.",
+        "Nasdaq futures / Euro FX futures: correlation shift; 60-observation correlation -0.19; shift -0.45; residual z -0.14; latest matched end 2026-12-03.",
+        "Nasdaq futures / High-yield credit spread: correlation shift; 60-observation correlation -0.58; shift -0.48; residual z -0.87; latest matched end 2026-12-02.",
+        "Nasdaq futures / VIX: correlation shift; 60-observation correlation -0.74; shift -0.67; residual z -0.70; latest matched end 2026-12-02.",
+        "Nasdaq futures / Bitcoin futures: unusual residual; 60-observation correlation 0.57; shift 0.34; residual z -7.10; latest matched end 2026-12-03.",
+        "Russell 2000 futures / VIX: correlation shift; 60-observation correlation -0.69; shift -0.64; residual z 0.02; latest matched end 2026-12-02.",
+        "Russell 2000 futures / Bitcoin futures: unusual residual; 60-observation correlation 0.48; shift 0.18; residual z -5.75; latest matched end 2026-12-03.",
+        "Dow futures / High-yield credit spread: correlation shift; 60-observation correlation -0.49; shift -0.48; residual z -0.30; latest matched end 2026-12-02.",
+        "Dow futures / 2-year Treasury yield: correlation shift; 60-observation correlation 0.39; shift 0.45; residual z 0.12; latest matched end 2026-12-02.",
+        "Dow futures / VIX: correlation shift; 60-observation correlation -0.69; shift -0.65; residual z 0.17; latest matched end 2026-12-02.",
+        "Dow futures / Bitcoin futures: unusual residual; 60-observation correlation 0.50; shift 0.29; residual z -5.73; latest matched end 2026-12-03."
+      ]
+    },
+    {
+      "title": "Forecast accountability",
+      "lines": [
+        "88 recorded daily forecasts in scope; 47 verified resolved. Counts are not a measure of all possible scheduled forecasts.",
+        "late: 9",
+        "unverified: 22",
+        "verified pending: 8",
+        "verified resolved: 47",
+        "void: 2",
+        "6E: verified N=6; Brier 0.2500; baseline 0.2500; Brier skill 0.0000.",
+        "BTC: verified N=5; Brier 0.2458; baseline 0.2458; Brier skill 0.0000.",
+        "CL: verified N=6; Brier 0.2511; baseline 0.2511; Brier skill 0.0000.",
+        "ES: verified N=6; Brier 0.2370; baseline 0.2370; Brier skill 0.0000.",
+        "GOLD: verified N=6; Brier 0.2460; baseline 0.2460; Brier skill 0.0000.",
+        "NQ: verified N=6; Brier 0.2374; baseline 0.2374; Brier skill 0.0000.",
+        "RTY: verified N=6; Brier 0.2380; baseline 0.2380; Brier skill 0.0000.",
+        "YM: verified N=6; Brier 0.2209; baseline 0.2209; Brier skill 0.0000."
+      ]
+    }
+  ],
+  "limitations": "Deterministic snapshot reports, not trading recommendations. Observation dates differ by source. Historical results and descriptive monitoring are not validated forecasts. Source hashes identify inputs at generation time; linked live data may later change."
+}
