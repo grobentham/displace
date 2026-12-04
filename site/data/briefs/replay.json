@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "id": "20261204-non-farm-payrolls-employment-situation-n",
+      "title": "Non-farm payrolls · Employment situation (Nov)",
+      "at": "2026-12-04T08:30:00-05:00",
+      "start": 1796389200,
+      "end": 1796398200
+    },
+    {
       "id": "20261125-gdp-second-estimate-q3",
       "title": "GDP, second estimate (Q3)",
       "at": "2026-11-25T08:30:00-05:00",

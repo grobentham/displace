@@ -66,10 +66,7 @@
     }
    ],
    "moreReleases": [],
-   "focus": {
-    "title": "UMich consumer sentiment, preliminary",
-    "at": "2026-12-04T23:00+08:00"
-   },
+   "focus": null,
    "nextFed": "Dec 8–9",
    "otherCloses": [
     "At the Tue Dec 1 close, WTI crude $86.72 (up 4.8%)."
@@ -94,7 +91,7 @@
    "calendarCovered": true,
    "feedsChecked": true,
    "feedIssues": false,
-   "refreshedAt": "2026-12-04T21:54:33+08:00"
+   "refreshedAt": "2026-12-04T23:25:31+08:00"
   },
   {
    "date": "2026-12-03",

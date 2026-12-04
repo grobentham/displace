@@ -202,6 +202,21 @@
    "logged": "2026-12-03T10:21-05:00",
    "eligible": false,
    "evaluation_basis": "release-window historical observation"
+  },
+  {
+   "id": "20261204-umich-consumer-sentiment-preliminary-dec",
+   "date": "2026-12-04",
+   "when": "2026-12-04T10:00:00-05:00",
+   "kind": "umich",
+   "group": "sentiment",
+   "asset": "y2",
+   "dir": "up",
+   "p": 0.677,
+   "z": 0.7,
+   "tier": "hist",
+   "logged": "2026-12-04T10:25-05:00",
+   "eligible": false,
+   "evaluation_basis": "release-window historical observation"
   }
  ]
 }
