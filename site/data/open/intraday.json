@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-03T22:45:35+00:00",
- "last_seen": "2026-12-03T19:28:49+00:00",
+ "asof": "2026-12-04T10:51:23+00:00",
+ "last_seen": "2026-12-04T10:14:06+00:00",
  "limitations": [
   "The witness reads every 10 minutes from 09:20 to 13:00 New York, then hourly to 17:00; a trade that starts and finishes between two readings is unwitnessed, not counted.",
   "Lock and fill times are Iron Brain's own clock; the witness proves only that a decision was public no later than the commit that recorded it.",
@@ -12,7 +12,7 @@
    "date": "2026-12-03",
    "first_seen": "2026-12-03T15:23:45+00:00",
    "id": "orb-prop",
-   "lag": null,
+   "lag": 0,
    "lock": {
     "at": "10:00",
     "buyStop": 27527.0,
@@ -26,15 +26,22 @@
    "market": "nq",
    "name": "orb-prop",
    "open_seen": "2026-12-03T15:23:45+00:00",
-   "r": null,
+   "r": 0.933,
+   "result": {
+    "exit": 27652.25,
+    "resolvedAt": "2026-12-03 16:26",
+    "resultPts": 125.25,
+    "stage": "closed"
+   },
+   "result_seen": "2026-12-04T08:45:42+00:00",
    "state": "signal",
-   "status": "pending"
+   "status": "counted"
   },
   {
    "date": "2026-12-03",
    "first_seen": "2026-12-03T15:23:45+00:00",
    "id": "orb-0930",
-   "lag": null,
+   "lag": 0,
    "lock": {
     "at": "09:55",
     "buyStop": 27485.0,
@@ -48,9 +55,16 @@
    "market": "nq",
    "name": "ORB 09:30 (15-min range)",
    "open_seen": "2026-12-03T15:23:45+00:00",
-   "r": null,
+   "r": 1.317,
+   "result": {
+    "exit": 27621.0,
+    "resolvedAt": "2026-12-03 16:06",
+    "resultPts": 136.0,
+    "stage": "closed"
+   },
+   "result_seen": "2026-12-04T08:45:42+00:00",
    "state": "signal",
-   "status": "pending"
+   "status": "counted"
   },
   {
    "date": "2026-12-03",
@@ -473,11 +487,11 @@
   "orb-0930": {
    "counts": {
     "altered": 0,
-    "counted": 1,
+    "counted": 2,
     "expired": 0,
     "late_lock": 0,
     "no_trade": 2,
-    "pending": 1,
+    "pending": 0,
     "unwitnessed": 3
    },
    "late": {
@@ -488,22 +502,22 @@
     "trades": 0,
     "wins": 0
    },
-   "mean_points": -107.97,
-   "mean_r": -1.0,
+   "mean_points": 14.02,
+   "mean_r": 0.158,
    "name": "ORB 09:30 (15-min range)",
-   "points": -107.97,
-   "trades": 1,
-   "verdict": "1 of 30 counted trades: too few to judge",
-   "wins": 0
+   "points": 28.03,
+   "trades": 2,
+   "verdict": "2 of 30 counted trades: too few to judge",
+   "wins": 1
   },
   "orb-prop": {
    "counts": {
     "altered": 0,
-    "counted": 0,
+    "counted": 1,
     "expired": 0,
     "late_lock": 0,
     "no_trade": 2,
-    "pending": 1,
+    "pending": 0,
     "unwitnessed": 4
    },
    "late": {
@@ -514,13 +528,13 @@
     "trades": 0,
     "wins": 0
    },
-   "mean_points": null,
-   "mean_r": null,
+   "mean_points": 125.25,
+   "mean_r": 0.933,
    "name": "orb-prop",
-   "points": 0,
-   "trades": 0,
-   "verdict": "0 of 30 counted trades: too few to judge",
-   "wins": 0
+   "points": 125.25,
+   "trades": 1,
+   "verdict": "1 of 30 counted trades: too few to judge",
+   "wins": 1
   }
  },
  "version": 1,
