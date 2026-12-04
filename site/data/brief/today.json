@@ -1,25 +1,16 @@
 {
- "date": "2026-12-04",
- "asof": "2026-12-04T14:55-05:00",
- "headline": "Non-farm payrolls at 08:30 NY, plus 1 more",
+ "date": "2026-12-07",
+ "asof": "2026-12-04T16:14-05:00",
+ "headline": "No major US data today",
  "overnight": "At the Thu Dec 3 close, the 10-year Treasury yield was 5.08% (up 1 bp), the 2-year 4.86%, the Fed's broad dollar index 124.0 (down 0.1%) and WTI crude $86.72 (up 4.8%).",
  "overnightLabel": "Latest close",
- "today": [
-  {
-   "time": "08:30",
-   "item": "Non-farm payrolls · Employment situation (Nov) · actual -6K · forecast 92K · previous 165K"
-  },
-  {
-   "time": "10:00",
-   "item": "UMich consumer sentiment, preliminary (Dec) · forecast 53.4 · previous 48.0"
-  }
- ],
+ "today": [],
  "recent": [
   {
    "title": "Non-farm payrolls · Employment situation (Nov)",
    "line": "Payrolls came in at -6K against a 92K forecast, below expectations. The previous reading was 165K, revised to 144K. Unemployment rate 4.0% (previous 4.1%); Avg hourly earnings m/m 0.2% (previous 0.4%); Avg hourly earnings y/y 3.0% (previous 3.2%). That's lower than 88% of readings over the past five years."
   }
  ],
- "focus": "Non-farm payrolls: Jobs and wages are half of the Fed's mandate, and payrolls are often the most volatile release of the month. The next Fed decision is Dec 8–9, 5 days away.",
+ "focus": "The next Fed decision is Dec 8–9, 2 days away.",
  "note": "Built automatically from official release schedules and Federal Reserve data. Education only, not a forecast or financial advice."
 }

@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04T14:56-05:00",
+ "asof": "2026-12-04T16:15-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -286,35 +286,35 @@
    "group": "labor"
   },
   "nfp:gold2h": {
-   "calls": 32,
-   "hits": 19,
+   "calls": 26,
+   "hits": 14,
    "proven": false,
-   "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.018,
+   "why": "right less than 55% of the time on unseen releases",
+   "brierSkill": 0.007,
    "group": "labor"
   },
   "claims:gold2h": {
-   "calls": 32,
-   "hits": 19,
+   "calls": 26,
+   "hits": 14,
    "proven": false,
-   "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.018,
+   "why": "right less than 55% of the time on unseen releases",
+   "brierSkill": 0.007,
    "group": "labor"
   },
   "jolts:gold2h": {
-   "calls": 32,
-   "hits": 19,
+   "calls": 26,
+   "hits": 14,
    "proven": false,
-   "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.018,
+   "why": "right less than 55% of the time on unseen releases",
+   "brierSkill": 0.007,
    "group": "labor"
   },
   "adp:gold2h": {
-   "calls": 32,
-   "hits": 19,
+   "calls": 26,
+   "hits": 14,
    "proven": false,
-   "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.018,
+   "why": "right less than 55% of the time on unseen releases",
+   "brierSkill": 0.007,
    "group": "labor"
   },
   "nfp:nq2h": {
@@ -1059,27 +1059,27 @@
     "historical_candidate": true
    },
    "gold2h": {
-    "b": -0.5165,
-    "k": 1.4,
+    "b": -0.4623,
+    "k": 1.15,
     "n": 210,
     "since": "2024-07-02",
     "bt": {
-     "calls": 32,
-     "hits": 19,
-     "rate": 0.594,
-     "pval": 0.18854279373772442,
-     "brierSkill": 0.018,
-     "brierSkillBase": 0.0427,
-     "baseBrier": 0.256436,
+     "calls": 26,
+     "hits": 14,
+     "rate": 0.538,
+     "pval": 0.42250949144363403,
+     "brierSkill": 0.007,
+     "brierSkillBase": 0.03,
+     "baseBrier": 0.255927,
      "halves": [
-      0.438,
-      0.75
+      0.308,
+      0.769
      ],
-     "recent": 0.75,
+     "recent": 0.65,
      "tested": 185
     },
     "proven": false,
-    "why": "not significant after correcting for the number of rules tested",
+    "why": "right less than 55% of the time on unseen releases",
     "historical_candidate": false
    },
    "nq2h": {
@@ -1715,7 +1715,7 @@
      "inline": {
       "n": 8,
       "up": 0.375,
-      "med": -0.043
+      "med": -0.039
      },
      "cool": {
       "n": 8,
@@ -1737,7 +1737,7 @@
      "cool": {
       "n": 8,
       "up": 0.625,
-      "med": 0.022
+      "med": 0.023
      }
     }
    }
@@ -1831,7 +1831,7 @@
      "cool": {
       "n": 8,
       "up": 0.75,
-      "med": 0.542
+      "med": 0.539
      }
     },
     "nq2h": {
@@ -1932,7 +1932,7 @@
      "hot": {
       "n": 4,
       "up": 0.25,
-      "med": -0.348
+      "med": -0.377
      },
      "inline": {
       "n": 12,
@@ -1942,7 +1942,7 @@
      "cool": {
       "n": 12,
       "up": 0.75,
-      "med": 0.551
+      "med": 0.547
      }
     },
     "nq2h": {
@@ -1959,7 +1959,7 @@
      "cool": {
       "n": 12,
       "up": 0.667,
-      "med": 0.197
+      "med": 0.195
      }
     }
    }
@@ -2070,7 +2070,7 @@
      "cool": {
       "n": 7,
       "up": 0.429,
-      "med": -0.126
+      "med": -0.121
      }
     }
    }
@@ -2181,7 +2181,7 @@
      "cool": {
       "n": 22,
       "up": 0.5,
-      "med": 0.031
+      "med": 0.03
      }
     },
     "nq15m": {
@@ -2198,7 +2198,7 @@
      "cool": {
       "n": 1,
       "up": 1.0,
-      "med": 0.218
+      "med": 0.221
      }
     },
     "nq2h": {
@@ -2215,7 +2215,7 @@
      "cool": {
       "n": 22,
       "up": 0.364,
-      "med": -0.112
+      "med": -0.114
      }
     }
    }
@@ -2298,8 +2298,8 @@
     "gold2h": {
      "hot": {
       "n": 4,
-      "up": 0.0,
-      "med": -0.778
+      "up": 0.25,
+      "med": -0.777
      },
      "inline": {
       "n": 16,
@@ -2316,7 +2316,7 @@
      "hot": {
       "n": 4,
       "up": 0.75,
-      "med": 0.183
+      "med": 0.177
      },
      "inline": {
       "n": 16,
@@ -2427,7 +2427,7 @@
      "inline": {
       "n": 19,
       "up": 0.474,
-      "med": -0.005
+      "med": -0.015
      },
      "cool": {
       "n": 9,
@@ -2743,7 +2743,7 @@
      "inline": {
       "n": 14,
       "up": 0.5,
-      "med": -0.007
+      "med": -0.005
      },
      "cool": {
       "n": 8,
@@ -2871,7 +2871,7 @@
      "inline": {
       "n": 12,
       "up": 0.583,
-      "med": 0.107
+      "med": 0.108
      },
      "cool": {
       "n": 7,
@@ -3192,7 +3192,7 @@
      "cool": {
       "n": 20,
       "up": 0.65,
-      "med": 0.152
+      "med": 0.156
      }
     },
     "nq2h": {
@@ -3320,7 +3320,7 @@
      "cool": {
       "n": 5,
       "up": 0.8,
-      "med": 0.306
+      "med": 0.308
      }
     }
    }
@@ -3404,7 +3404,7 @@
      "hot": {
       "n": 8,
       "up": 0.5,
-      "med": -0.017
+      "med": -0.011
      },
      "inline": {
       "n": 11,
@@ -3550,14 +3550,14 @@
      "hold": {
       "n": 1,
       "up": 0.0,
-      "med": -0.168
+      "med": -0.16
      }
     },
     "gold2h": {
      "hold": {
       "n": 12,
       "up": 0.5,
-      "med": 0.02
+      "med": 0.021
      },
      "cut": {
       "n": 6,
@@ -3603,172 +3603,6 @@
   }
  },
  "events": {
-  "20261204-non-farm-payrolls-employment-situation-n": {
-   "kind": "nfp",
-   "group": "labor",
-   "date": "2026-12-04",
-   "when": "2026-12-04T08:30:00-05:00",
-   "basis": "consensus",
-   "consensus": {
-    "title": "Non Farm Payrolls",
-    "forecast": 90.0,
-    "actual": -6.0,
-    "unit": null,
-    "scale": "K"
-   },
-   "stage": "post",
-   "z": -0.5,
-   "bin": "inline",
-   "calls": {
-    "gold": {
-     "none": true,
-     "n": 150,
-     "why": "right less than 55% of the time on unseen releases"
-    },
-    "nq": {
-     "none": true,
-     "n": 16,
-     "why": "too few tested calls"
-    },
-    "usd": {
-     "none": true,
-     "n": 176,
-     "why": "not significant after correcting for the number of rules tested"
-    },
-    "y2": {
-     "none": true,
-     "n": 377,
-     "why": "Historical candidate; qualification suspended pending point-in-time and prospective validation"
-    },
-    "gold15m": {
-     "none": true,
-     "why": "the first 15m have passed"
-    },
-    "gold2h": {
-     "none": true,
-     "why": "the first 2h have passed"
-    },
-    "nq15m": {
-     "none": true,
-     "why": "the first 15m have passed"
-    },
-    "nq2h": {
-     "none": true,
-     "why": "the first 2h have passed"
-    }
-   },
-   "hist": {},
-   "move": {
-    "gold": {
-     "pct": 3.11,
-     "lo": 1.75,
-     "hi": 5.49,
-     "normal": 2.35,
-     "mult": 1.325,
-     "pts": 117.2,
-     "n": 72,
-     "proven": false,
-     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
-    },
-    "nq": {
-     "pct": 2.17,
-     "lo": 1.24,
-     "hi": 3.79,
-     "normal": 1.73,
-     "mult": 1.253,
-     "pts": 599.2,
-     "n": 185,
-     "proven": false,
-     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
-    }
-   }
-  },
-  "20261204-umich-consumer-sentiment-preliminary-dec": {
-   "kind": "umich",
-   "group": "sentiment",
-   "date": "2026-12-04",
-   "when": "2026-12-04T10:00:00-05:00",
-   "basis": "consensus",
-   "consensus": {
-    "title": "Michigan Consumer Sentiment Prel",
-    "forecast": 53.0,
-    "actual": 55.7,
-    "unit": null,
-    "scale": null
-   },
-   "stage": "post",
-   "z": 0.7,
-   "bin": "hot",
-   "calls": {
-    "gold": {
-     "none": true,
-     "n": 66,
-     "why": "not significant after correcting for the number of rules tested"
-    },
-    "nq": {
-     "none": true,
-     "n": 7,
-     "why": "too few tested calls"
-    },
-    "usd": {
-     "none": true,
-     "n": 35,
-     "why": "right less than 55% of the time on unseen releases"
-    },
-    "y2": {
-     "none": true,
-     "n": 104,
-     "why": "right less than 55% of the time on unseen releases"
-    },
-    "gold15m": {
-     "none": true,
-     "why": "the first 15m have passed"
-    },
-    "gold2h": {
-     "none": true,
-     "why": "the first 2h have passed"
-    },
-    "nq15m": {
-     "none": true,
-     "why": "the first 15m have passed"
-    },
-    "nq2h": {
-     "none": true,
-     "why": "the first 2h have passed"
-    }
-   },
-   "hist": {
-    "y2": {
-     "dir": "up",
-     "p": 0.677,
-     "n": 65
-    }
-   },
-   "move": {
-    "gold": {
-     "pct": 2.36,
-     "lo": 1.57,
-     "hi": 4.83,
-     "normal": 2.35,
-     "mult": 1.006,
-     "pts": 89.0,
-     "n": 91,
-     "proven": false,
-     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
-    },
-    "nq": {
-     "pct": 1.88,
-     "lo": 0.98,
-     "hi": 3.49,
-     "normal": 1.73,
-     "mult": 1.087,
-     "pts": 519.8,
-     "n": 277,
-     "proven": false,
-     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
-    }
-   }
-  },
   "20261209-fomc-rate-decision-projections-dot-plot": {
    "kind": "fomc",
    "group": "fed",
@@ -3959,8 +3793,8 @@
     },
     "gold2h": {
      "none": true,
-     "n": 32,
-     "why": "not significant after correcting for the number of rules tested"
+     "n": 26,
+     "why": "right less than 55% of the time on unseen releases"
     },
     "nq2h": {
      "none": true,
@@ -3991,8 +3825,8 @@
     },
     "gold2h": {
      "none": true,
-     "n": 32,
-     "why": "not significant after correcting for the number of rules tested"
+     "n": 26,
+     "why": "right less than 55% of the time on unseen releases"
     },
     "nq2h": {
      "none": true,
@@ -4307,8 +4141,8 @@
     },
     "gold2h": {
      "none": true,
-     "n": 32,
-     "why": "not significant after correcting for the number of rules tested"
+     "n": 26,
+     "why": "right less than 55% of the time on unseen releases"
     },
     "nq2h": {
      "none": true,
@@ -4339,8 +4173,8 @@
     },
     "gold2h": {
      "none": true,
-     "n": 32,
-     "why": "not significant after correcting for the number of rules tested"
+     "n": 26,
+     "why": "right less than 55% of the time on unseen releases"
     },
     "nq2h": {
      "none": true,
