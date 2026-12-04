@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-25",
+ "asof": "2026-12-04",
  "series": {
   "cpi": {
    "name": "Core CPI",
@@ -84,12 +84,6 @@
    "metric": "change in non-farm payrolls",
    "rows": [
     {
-     "period": "Nov 2025",
-     "date": "2025-12-16",
-     "actual": "64K",
-     "forecast": "50K"
-    },
-    {
      "period": "Dec 2025",
      "date": "2026-01-09",
      "actual": "50K",
@@ -154,6 +148,12 @@
      "date": "2026-11-06",
      "actual": "165K",
      "forecast": "65K"
+    },
+    {
+     "period": "Nov 2026",
+     "date": "2026-12-04",
+     "actual": "-6K",
+     "forecast": "92K"
     }
    ]
   },

@@ -7,6 +7,15 @@
    "generatedAt": "2026-12-04T06:45:13+08:00",
    "updates": [
     {
+     "id": "20261204-non-farm-payrolls-employment-situation-n",
+     "title": "Non-farm payrolls · Employment situation (Nov)",
+     "url": "https://alfred.stlouisfed.org/series?seid=PAYEMS&vintage_date=2026-12-04",
+     "source": "BLS",
+     "analysis": "Payrolls came in at -6K against a 92K forecast, below expectations. The previous reading was 165K, revised to 144K. Unemployment rate 4.0% (previous 4.1%); Avg hourly earnings m/m 0.2% (previous 0.4%); Avg hourly earnings y/y 3.0% (previous 3.2%). That's lower than 88% of readings over the past five years.",
+     "context": "Payrolls count jobs, while the unemployment rate comes from a separate household survey. The two measures can diverge.",
+     "published": "2026-12-04T21:30:00+08:00"
+    },
+    {
      "id": "20261203-initial-jobless-claims",
      "title": "Initial jobless claims",
      "url": "https://alfred.stlouisfed.org/series?seid=ICSA&vintage_date=2026-12-03",
@@ -25,7 +34,26 @@
      "metric": "change in non-farm payrolls",
      "forecast": "92K",
      "previous": "165K",
-     "forecastSource": "ForexFactory consensus"
+     "forecastSource": "ForexFactory consensus",
+     "actual": "-6K",
+     "revised": "144K",
+     "components": [
+      {
+       "label": "Unemployment rate",
+       "actual": "4.0%",
+       "previous": "4.1%"
+      },
+      {
+       "label": "Avg hourly earnings m/m",
+       "actual": "0.2%",
+       "previous": "0.4%"
+      },
+      {
+       "label": "Avg hourly earnings y/y",
+       "actual": "3.0%",
+       "previous": "3.2%"
+      }
+     ]
     },
     {
      "at": "2026-12-04T23:00+08:00",
@@ -39,8 +67,8 @@
    ],
    "moreReleases": [],
    "focus": {
-    "title": "Non-farm payrolls",
-    "at": "2026-12-04T21:30+08:00"
+    "title": "UMich consumer sentiment, preliminary",
+    "at": "2026-12-04T23:00+08:00"
    },
    "nextFed": "Dec 8–9",
    "otherCloses": [
@@ -65,7 +93,8 @@
    },
    "calendarCovered": true,
    "feedsChecked": true,
-   "feedIssues": false
+   "feedIssues": false,
+   "refreshedAt": "2026-12-04T21:54:33+08:00"
   },
   {
    "date": "2026-12-03",

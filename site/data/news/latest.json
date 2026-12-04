@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-04T12:49:38+00:00",
+ "checkedAt": "2026-12-04T13:54:31+00:00",
  "sources": {
   "Federal Reserve": true,
   "European Central Bank": true,
@@ -8,21 +8,30 @@
  "sourceHealth": {
   "Federal Reserve": {
    "state": "available",
-   "checkedAt": "2026-12-04T12:49:38+00:00",
-   "lastSuccessAt": "2026-12-04T12:49:38+00:00"
+   "checkedAt": "2026-12-04T13:54:31+00:00",
+   "lastSuccessAt": "2026-12-04T13:54:31+00:00"
   },
   "European Central Bank": {
    "state": "available",
-   "checkedAt": "2026-12-04T12:49:38+00:00",
-   "lastSuccessAt": "2026-12-04T12:49:38+00:00"
+   "checkedAt": "2026-12-04T13:54:31+00:00",
+   "lastSuccessAt": "2026-12-04T13:54:31+00:00"
   },
   "Bank of England": {
    "state": "available",
-   "checkedAt": "2026-12-04T12:49:38+00:00",
-   "lastSuccessAt": "2026-12-04T12:49:38+00:00"
+   "checkedAt": "2026-12-04T13:54:31+00:00",
+   "lastSuccessAt": "2026-12-04T13:54:31+00:00"
   }
  },
  "items": [
+  {
+   "id": "20261204-non-farm-payrolls-employment-situation-n",
+   "title": "Non-farm payrolls · Employment situation (Nov)",
+   "source": "BLS",
+   "url": "https://alfred.stlouisfed.org/series?seid=PAYEMS&vintage_date=2026-12-04",
+   "published": "2026-12-04T13:30:00+00:00",
+   "analysis": "Payrolls came in at -6K against a 92K forecast, below expectations. The previous reading was 165K, revised to 144K. Unemployment rate 4.0% (previous 4.1%); Avg hourly earnings m/m 0.2% (previous 0.4%); Avg hourly earnings y/y 3.0% (previous 3.2%). That's lower than 88% of readings over the past five years.",
+   "context": "Payrolls count jobs, while the unemployment rate comes from a separate household survey. The two measures can diverge."
+  },
   {
    "id": "20261203-initial-jobless-claims",
    "title": "Initial jobless claims",
@@ -93,15 +102,6 @@
    "published": "2026-11-17T13:30:00+00:00",
    "analysis": "Retail sales came in at 0.2% against a 0.2% forecast, in line with expectations. The previous reading was 0.8%.",
    "context": "Retail sales are reported in dollars. Changes can reflect prices as well as the volume of goods sold."
-  },
-  {
-   "id": "20261113-ppi-producer-prices-oct",
-   "title": "PPI producer prices (Oct)",
-   "source": "BLS",
-   "url": "https://fred.stlouisfed.org/series/PPIFIS",
-   "published": "2026-11-13T13:30:00+00:00",
-   "analysis": "PPI came in at 0.3% against a 0.4% forecast, below expectations. The previous reading was 1.3%, revised to 1.4%.",
-   "context": "PPI tracks prices received by producers. Some components feed into the PCE inflation calculation."
   },
   {
    "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",

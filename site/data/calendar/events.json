@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "through": "2027-04-29",
  "events": [
   {
@@ -636,19 +636,23 @@
    "components": [
     {
      "label": "Payrolls",
-     "previous": "165K"
+     "actual": "-6K",
+     "previous": "144K"
     },
     {
      "label": "Unemployment rate",
+     "actual": "4.0%",
      "previous": "4.1%"
     },
     {
      "label": "Avg hourly earnings m/m",
+     "actual": "0.2%",
      "previous": "0.4%"
     },
     {
      "label": "Avg hourly earnings y/y",
-     "previous": "3.1%"
+     "actual": "3.0%",
+     "previous": "3.2%"
     }
    ],
    "forecast": "92K",
@@ -656,7 +660,18 @@
    "brief": {
     "asof": "2026-11-24",
     "context": "The previous reading was 165K. Jobs and wages are half of the Fed's mandate, and payrolls are often the most volatile release of the month. The next Fed decision is Dec 8–9."
-   }
+   },
+   "revised": "144K",
+   "actual": "-6K",
+   "provenance": {
+    "via": "ALFRED",
+    "series": "PAYEMS",
+    "asof": "2026-12-04"
+   },
+   "facts": [
+    "That's lower than 88% of readings over the past five years."
+   ],
+   "recap": "Payrolls came in at -6K against a 92K forecast, below expectations. The previous reading was 165K, revised to 144K. Unemployment rate 4.0% (previous 4.1%); Avg hourly earnings m/m 0.2% (previous 0.4%); Avg hourly earnings y/y 3.0% (previous 3.2%). That's lower than 88% of readings over the past five years."
   },
   {
    "date": "2026-12-04",
@@ -771,7 +786,9 @@
      "label": "Continuing claims",
      "previous": "1.73M"
     }
-   ]
+   ],
+   "forecast": "190K",
+   "fsrc": "TradingView consensus"
   },
   {
    "date": "2026-12-15",
@@ -1111,7 +1128,26 @@
    "src": "BLS",
    "note": "Scheduled one hour before the U.S. stock market opens.",
    "id": "20270108-non-farm-payrolls-employment-situation-d",
-   "metric": "change in non-farm payrolls"
+   "metric": "change in non-farm payrolls",
+   "previous": "-6K",
+   "components": [
+    {
+     "label": "Payrolls",
+     "previous": "-6K"
+    },
+    {
+     "label": "Unemployment rate",
+     "previous": "4.0%"
+    },
+    {
+     "label": "Avg hourly earnings m/m",
+     "previous": "0.2%"
+    },
+    {
+     "label": "Avg hourly earnings y/y",
+     "previous": "3.0%"
+    }
+   ]
   },
   {
    "date": "2027-01-08",

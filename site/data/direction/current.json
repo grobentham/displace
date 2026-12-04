@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04T07:49-05:00",
+ "asof": "2026-12-04T08:54-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -1035,7 +1035,7 @@
     "historical_candidate": false
    },
    "y2": {
-    "b": 0.179,
+    "b": 0.1791,
     "k": 0.65,
     "n": 1102,
     "since": "2010-04-01",
@@ -1083,7 +1083,7 @@
     "historical_candidate": false
    },
    "nq2h": {
-    "b": -0.2209,
+    "b": -0.221,
     "k": 0.0,
     "n": 210,
     "since": "2024-07-02",
@@ -1181,7 +1181,7 @@
     "historical_candidate": false
    },
    "y2": {
-    "b": 0.2433,
+    "b": 0.2434,
     "k": 0.8,
     "n": 941,
     "since": "2011-01-05",
@@ -1229,7 +1229,7 @@
     "historical_candidate": false
    },
    "nq2h": {
-    "b": -0.1247,
+    "b": -0.1246,
     "k": 0.05,
     "n": 183,
     "since": "2024-07-01",
@@ -3612,12 +3612,14 @@
    "consensus": {
     "title": "Non Farm Payrolls",
     "forecast": 90.0,
-    "actual": null,
+    "actual": -6.0,
     "unit": null,
     "scale": "K"
    },
-   "stage": "pre",
-   "hot": {
+   "stage": "post",
+   "z": -0.5,
+   "bin": "inline",
+   "calls": {
     "gold": {
      "none": true,
      "n": 150,
@@ -3638,10 +3640,18 @@
      "n": 377,
      "why": "Historical candidate; qualification suspended pending point-in-time and prospective validation"
     },
+    "gold15m": {
+     "none": true,
+     "why": "the first 15m have passed"
+    },
     "gold2h": {
      "none": true,
      "n": 31,
      "why": "not significant after correcting for the number of rules tested"
+    },
+    "nq15m": {
+     "none": true,
+     "why": "the first 15m have passed"
     },
     "nq2h": {
      "none": true,
@@ -3649,54 +3659,7 @@
      "why": "too few tested calls"
     }
    },
-   "cool": {
-    "gold": {
-     "none": true,
-     "n": 150,
-     "why": "right less than 55% of the time on unseen releases"
-    },
-    "nq": {
-     "none": true,
-     "n": 16,
-     "why": "too few tested calls"
-    },
-    "usd": {
-     "none": true,
-     "n": 176,
-     "why": "not significant after correcting for the number of rules tested"
-    },
-    "y2": {
-     "none": true,
-     "n": 377,
-     "why": "Historical candidate; qualification suspended pending point-in-time and prospective validation"
-    },
-    "gold2h": {
-     "none": true,
-     "n": 31,
-     "why": "not significant after correcting for the number of rules tested"
-    },
-    "nq2h": {
-     "none": true,
-     "n": 5,
-     "why": "too few tested calls"
-    }
-   },
-   "hist": {
-    "hot": {},
-    "inline": {},
-    "cool": {
-     "usd": {
-      "dir": "down",
-      "p": 0.722,
-      "n": 36
-     },
-     "y2": {
-      "dir": "down",
-      "p": 0.647,
-      "n": 34
-     }
-    }
-   },
+   "hist": {},
    "move": {
     "gold": {
      "pct": 3.11,
@@ -4003,7 +3966,7 @@
    "basis": "consensus",
    "consensus": {
     "title": "Initial Jobless Claims",
-    "forecast": null,
+    "forecast": 190.0,
     "actual": null,
     "unit": null,
     "scale": "K"
@@ -5254,8 +5217,8 @@
   }
  },
  "log": [
-  "tv: 3 month(s) refreshed, 3602 releases with a consensus surprise",
+  "tv: 3 month(s) refreshed, 3603 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 1s; proven: labor:y2"
+  "model: fit in 2s; proven: labor:y2"
  ]
 }
