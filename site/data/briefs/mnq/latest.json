@@ -1,40 +1,27 @@
 {
-  "date": "2026-12-04",
-  "asof": "2026-12-03T22:25+00:00",
+  "date": "2026-12-07",
+  "asof": "2026-12-04T22:04+00:00",
   "session": {
-    "open": "2026-12-03T18:00:00-05:00",
-    "close": "2026-12-04T17:00:00-05:00",
+    "open": "2026-12-06T18:00:00-05:00",
+    "close": "2026-12-07T17:00:00-05:00",
     "halts": []
   },
   "range": {
-    "points": 625.292412,
-    "lo": 368.542625,
-    "hi": 1067.084349
+    "points": 638.111804,
+    "lo": 375.884116,
+    "hi": 1089.77252
   },
   "levels": {
     "high": {
-      "price": 27792.75,
-      "probability": 0.783
+      "price": 27737.0,
+      "probability": 0.195
     },
     "low": {
-      "price": 27012.0,
-      "probability": 0.342
+      "price": 26820.25,
+      "probability": 0.785
     }
   },
-  "news": [
-    {
-      "title": "Non-farm payrolls · Employment situation (Nov)",
-      "instant": "2026-12-04T08:30:00-05:00",
-      "time_ny": "08:30",
-      "impact": "high"
-    },
-    {
-      "title": "UMich consumer sentiment, preliminary (Dec)",
-      "instant": "2026-12-04T10:00:00-05:00",
-      "time_ny": "10:00",
-      "impact": "medium"
-    }
-  ],
-  "live_count": 6,
-  "forecast_id": "52ec5c838da273f42eb6a9b732d193c3afecfad618d90639c49eb722567530fb"
+  "news": [],
+  "live_count": 7,
+  "forecast_id": "da1e533252b2eaf743bc160f0606f1793d90fd25b2ef8e470b5af2c842f87630"
 }
