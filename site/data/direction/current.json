@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04T22:07-05:00",
+ "asof": "2026-12-04T22:44-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -963,7 +963,7 @@
   },
   "labor": {
    "gold": {
-    "b": 0.007,
+    "b": 0.0072,
     "k": 0.4,
     "n": 1223,
     "since": "2010-04-08",
@@ -987,7 +987,7 @@
     "historical_candidate": false
    },
    "nq": {
-    "b": -0.0217,
+    "b": -0.0219,
     "k": 0.0,
     "n": 1369,
     "since": "2010-04-01",
@@ -1011,7 +1011,7 @@
     "historical_candidate": false
    },
    "usd": {
-    "b": 0.0875,
+    "b": 0.0873,
     "k": 0.55,
     "n": 1367,
     "since": "2010-04-01",
@@ -1035,7 +1035,7 @@
     "historical_candidate": false
    },
    "y2": {
-    "b": 0.179,
+    "b": 0.1788,
     "k": 0.65,
     "n": 1102,
     "since": "2010-04-01",
@@ -1045,7 +1045,7 @@
      "rate": 0.581,
      "pval": 0.0009805865155501537,
      "brierSkill": 0.01,
-     "brierSkillBase": 0.012,
+     "brierSkillBase": 0.0119,
      "baseBrier": 0.250487,
      "halves": [
       0.628,
@@ -1059,7 +1059,7 @@
     "historical_candidate": true
    },
    "gold2h": {
-    "b": -0.5165,
+    "b": -0.515,
     "k": 1.4,
     "n": 210,
     "since": "2024-07-02",
@@ -1069,7 +1069,7 @@
      "rate": 0.594,
      "pval": 0.18854279373772442,
      "brierSkill": 0.018,
-     "brierSkillBase": 0.0427,
+     "brierSkillBase": 0.0424,
      "baseBrier": 0.256436,
      "halves": [
       0.438,
@@ -1083,7 +1083,7 @@
     "historical_candidate": false
    },
    "nq2h": {
-    "b": -0.2102,
+    "b": -0.2127,
     "k": 0.0,
     "n": 211,
     "since": "2024-07-02",
@@ -5017,6 +5017,6 @@
  "log": [
   "tv: 3 month(s) refreshed, 3604 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 1s; proven: labor:y2"
+  "model: fit in 2s; proven: labor:y2"
  ]
 }
