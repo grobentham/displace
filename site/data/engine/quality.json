@@ -1,10 +1,17 @@
 {
- "asof": "2026-12-04T22:50-05:00",
- "passed": 29,
+ "asof": "2026-12-05T16:43-05:00",
+ "passed": 28,
  "total": 29,
  "critical": 0,
  "rejected": [],
  "held": [],
  "droppedText": [],
- "failures": []
+ "failures": [
+  {
+   "name": "market: usd",
+   "ok": false,
+   "detail": "last data 2026-11-27 (8 days old)",
+   "critical": false
+  }
+ ]
 }

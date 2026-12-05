@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "through": "2027-04-29",
  "events": [
   {
@@ -213,30 +213,6 @@
     "The initial claims reading was the highest since week to Sep 5."
    ],
    "recap": "Jobless claims came in at 203K against a 198K forecast, above expectations. The previous reading was 200K, revised to 202K. 4-week average 198K (previous 196K); Continuing claims 1.76M (previous 1.69M). The initial claims reading was the highest since week to Sep 5."
-  },
-  {
-   "date": "2026-11-20",
-   "time": "10:00",
-   "title": "UMich consumer sentiment, final (Nov)",
-   "cur": "USD",
-   "impact": "medium",
-   "src": "University of Michigan",
-   "note": "",
-   "id": "20261120-umich-consumer-sentiment-final-nov",
-   "forecast": "51.7",
-   "fsrc": "ForexFactory consensus",
-   "previous": "48.0",
-   "metric": "UMich consumer sentiment index",
-   "components": [
-    {
-     "label": "Consumer sentiment",
-     "previous": "48.0"
-    },
-    {
-     "label": "1-yr inflation expectations",
-     "previous": "4.7%"
-    }
-   ]
   },
   {
    "date": "2026-11-24",

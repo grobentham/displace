@@ -1,12 +1,8 @@
 {
- "week": "Dec 4–11",
- "asof": "2026-12-04",
- "summary": "4 high-impact releases: Non-farm payrolls (Fri), FOMC rate decision + projections (Wed), FOMC press conference (Wed), CPI inflation (Thu). The next Fed decision is Dec 8–9, 5 days from today.",
+ "week": "Dec 7–11",
+ "asof": "2026-12-05",
+ "summary": "3 high-impact releases: FOMC rate decision + projections (Wed), FOMC press conference (Wed), CPI inflation (Thu). The next Fed decision is Dec 8–9, 4 days from today.",
  "days": [
-  {
-   "d": "Fri Dec 4",
-   "t": "Non-farm payrolls · Employment situation (Nov) at 08:30 NY (previous 165K, forecast 92K). Jobs and wages are half of the Fed's mandate, and payrolls are often the most volatile release of the month. UMich consumer sentiment, preliminary (Dec) at 10:00 NY (previous 48.0, forecast 53.4)."
-  },
   {
    "d": "Mon Dec 7",
    "t": "No major US releases scheduled."
