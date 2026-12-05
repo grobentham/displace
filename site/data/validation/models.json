@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asof": "2026-12-05T02:01:36.411552+00:00",
+  "asof": "2026-12-05T03:07:51.422451+00:00",
   "plan_hash": "883ea066e20c4960c2c8f5afcace0852441d07e6c1a18d1e0b1c45eba76618cc",
   "markets": {
     "nq": {
@@ -149,7 +149,7 @@
       "direction_rolling_skill": -0.0012471546329104743,
       "high_bin_skill": 0.1383373527401246,
       "low_bin_skill": 0.10005154711840603,
-      "dataset_hash": "6ac9f96f07c607e5cae7cdb9f4f5aa07c48984789f5604381a8e9c7e88fcf450",
+      "dataset_hash": "98bed5cedb587298a4c9c0e114070d12c6554c69d5f6745214dd0b72a87d1a7c",
       "raw_n": 2930,
       "invalid_ohlc": 0,
       "original_range_stats": {
@@ -213,7 +213,7 @@
       "direction_rolling_skill": -0.002797877743762056,
       "high_bin_skill": 0.19815613894651563,
       "low_bin_skill": 0.18220309502433907,
-      "dataset_hash": "d9814e128f67bf3bddf0a9a65b5c9fc08ec79f5dd8265940caa54109d949628b",
+      "dataset_hash": "906cd902dd5fe2938eb8d385cc01bc161e7e6cf286352a6e9f02f94085e7eca3",
       "raw_n": 5718,
       "invalid_ohlc": 0,
       "original_range_stats": {
@@ -245,7 +245,7 @@
       "direction_rolling_skill": -0.0009479731169534933,
       "high_bin_skill": 0.15501975466757967,
       "low_bin_skill": 0.12809623780138724,
-      "dataset_hash": "15a09b8d05feab65f8449b0c7e30101ef729191f1ba6c528a4430e0aa4db0cce",
+      "dataset_hash": "b7e0f89a5f6503e8bb4d14395d8f3ee640f979d9f7b4b23cdcdc8b06b36992ec",
       "raw_n": 1943,
       "invalid_ohlc": 0,
       "original_range_stats": {
