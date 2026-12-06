@@ -2,25 +2,23 @@
  "version": 2,
  "editions": [
   {
-   "date": "2026-12-06",
-   "opensAt": "2026-12-06T07:00+08:00",
-   "generatedAt": "2026-12-06T06:44:33+08:00",
+   "date": "2026-12-07",
+   "opensAt": "2026-12-07T07:00+08:00",
+   "generatedAt": "2026-12-07T06:44:48+08:00",
    "updates": [],
    "upcoming": [],
    "moreReleases": [],
    "focus": null,
    "nextFed": "Dec 8–9",
-   "otherCloses": [
-    "At the Tue Dec 1 close, WTI crude $86.72 (up 4.8%)."
-   ],
+   "otherCloses": [],
    "treasury": {
     "date": "2026-12-03",
     "yield": 4.86,
     "changeBp": 0
    },
    "outlook": {
-    "label": "No U.S. session",
-    "reason": "U.S. cash equities are closed during this edition’s window.",
+    "label": "Data pending",
+    "reason": "Waiting for both Treasury yields from the latest U.S. session.",
     "rates": null,
     "thresholdBp": 3
    },
@@ -35,20 +33,10 @@
    "feedIssues": false
   },
   {
-   "date": "2026-12-05",
-   "opensAt": "2026-12-05T07:00+08:00",
-   "generatedAt": "2026-12-05T10:01:13+08:00",
-   "updates": [
-    {
-     "id": "20261204-non-farm-payrolls-employment-situation-n",
-     "title": "Non-farm payrolls · Employment situation (Nov)",
-     "url": "https://alfred.stlouisfed.org/series?seid=PAYEMS&vintage_date=2026-12-04",
-     "source": "BLS",
-     "analysis": "Payrolls came in at -6K against a 92K forecast, below expectations. The previous reading was 165K, revised to 144K. Unemployment rate 4.0% (previous 4.1%); Avg hourly earnings m/m 0.2% (previous 0.4%); Avg hourly earnings y/y 3.0% (previous 3.2%). That's lower than 88% of readings over the past five years.",
-     "context": "Payrolls count jobs, while the unemployment rate comes from a separate household survey. The two measures can diverge.",
-     "published": "2026-12-04T21:30:00+08:00"
-    }
-   ],
+   "date": "2026-12-06",
+   "opensAt": "2026-12-06T07:00+08:00",
+   "generatedAt": "2026-12-06T06:44:33+08:00",
+   "updates": [],
    "upcoming": [],
    "moreReleases": [],
    "focus": null,
