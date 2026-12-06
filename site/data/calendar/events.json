@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "through": "2027-04-29",
  "events": [
   {
@@ -695,7 +695,7 @@
     "context": "The previous reading was 4.00%. The rate decision, statement and press conference can reprice every market at once."
    },
    "forecast": "4.25%",
-   "fsrc": "TradingView consensus"
+   "fsrc": "ForexFactory consensus"
   },
   {
    "id": "20261209-fomc-press-conference",
@@ -736,7 +736,7 @@
     "context": "The previous reading was 0.3%. Inflation decides whether the Fed can ease or must stay tight, so a surprise reprices rates, the dollar and stocks quickly. The next Fed decision is Dec 8–9."
    },
    "forecast": "0.2%",
-   "fsrc": "TradingView consensus"
+   "fsrc": "ForexFactory consensus"
   },
   {
    "date": "2026-12-10",
@@ -763,8 +763,8 @@
      "previous": "1.73M"
     }
    ],
-   "forecast": "190K",
-   "fsrc": "TradingView consensus"
+   "forecast": "193K",
+   "fsrc": "ForexFactory consensus"
   },
   {
    "date": "2026-12-15",
@@ -816,7 +816,11 @@
      "label": "Retail sales y/y",
      "previous": "6.8%"
     }
-   ]
+   ],
+   "brief": {
+    "asof": "2026-12-06",
+    "context": "The previous reading was 0.2%. Consumer spending is the biggest part of the US economy, so strong spending can keep rates higher for longer. The next Fed decision is Dec 8–9."
+   }
   },
   {
    "date": "2026-12-17",
