@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-07",
- "through": "2027-04-29",
+ "through": "2027-05-06",
  "events": [
   {
    "id": "20261104-adp-private-payrolls-oct",
@@ -763,7 +763,7 @@
      "previous": "1.73M"
     }
    ],
-   "forecast": "193K",
+   "forecast": "192K",
    "fsrc": "ForexFactory consensus"
   },
   {
@@ -1538,6 +1538,30 @@
    "auto": "rule"
   },
   {
+   "id": "20270304-initial-jobless-claims",
+   "date": "2027-03-04",
+   "time": "08:30",
+   "title": "Initial jobless claims",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "Dept. of Labor",
+   "note": "Scheduled one hour before the U.S. stock market opens.",
+   "auto": "public",
+   "metric": "Initial claims"
+  },
+  {
+   "id": "20270311-initial-jobless-claims",
+   "date": "2027-03-11",
+   "time": "08:30",
+   "title": "Initial jobless claims",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "Dept. of Labor",
+   "note": "Scheduled one hour before the U.S. stock market opens.",
+   "auto": "public",
+   "metric": "Initial claims"
+  },
+  {
    "id": "20270317-fomc-rate-decision-projections-dot-plot",
    "date": "2027-03-17",
    "time": "14:00",
@@ -1561,6 +1585,30 @@
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "note": "The Fed Chair speaks and takes questions following the rate decision.",
    "auto": "fomc-press"
+  },
+  {
+   "id": "20270318-initial-jobless-claims",
+   "date": "2027-03-18",
+   "time": "08:30",
+   "title": "Initial jobless claims",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "Dept. of Labor",
+   "note": "Scheduled one hour before the U.S. stock market opens.",
+   "auto": "public",
+   "metric": "Initial claims"
+  },
+  {
+   "id": "20270325-initial-jobless-claims",
+   "date": "2027-03-25",
+   "time": "08:30",
+   "title": "Initial jobless claims",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "Dept. of Labor",
+   "note": "Scheduled one hour before the U.S. stock market opens.",
+   "auto": "public",
+   "metric": "Initial claims"
   },
   {
    "id": "20270326-good-friday",
@@ -1609,6 +1657,18 @@
    "metric": "Core PCE m/m"
   },
   {
+   "id": "20270401-initial-jobless-claims",
+   "date": "2027-04-01",
+   "time": "08:30",
+   "title": "Initial jobless claims",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "Dept. of Labor",
+   "note": "Scheduled one hour before the U.S. stock market opens.",
+   "auto": "public",
+   "metric": "Initial claims"
+  },
+  {
    "id": "20270401-ism-manufacturing-pmi-mar",
    "date": "2027-04-01",
    "time": "10:00",
@@ -1642,6 +1702,18 @@
    "auto": "rule"
   },
   {
+   "id": "20270408-initial-jobless-claims",
+   "date": "2027-04-08",
+   "time": "08:30",
+   "title": "Initial jobless claims",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "Dept. of Labor",
+   "note": "Scheduled one hour before the U.S. stock market opens.",
+   "auto": "public",
+   "metric": "Initial claims"
+  },
+  {
    "id": "20270414-beige-book",
    "date": "2027-04-14",
    "time": "14:00",
@@ -1651,6 +1723,30 @@
    "src": "Federal Reserve",
    "note": "Usually two weeks before each Fed meeting; confirm on federalreserve.gov.",
    "auto": "rule"
+  },
+  {
+   "id": "20270415-initial-jobless-claims",
+   "date": "2027-04-15",
+   "time": "08:30",
+   "title": "Initial jobless claims",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "Dept. of Labor",
+   "note": "Scheduled one hour before the U.S. stock market opens.",
+   "auto": "public",
+   "metric": "Initial claims"
+  },
+  {
+   "id": "20270422-initial-jobless-claims",
+   "date": "2027-04-22",
+   "time": "08:30",
+   "title": "Initial jobless claims",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "Dept. of Labor",
+   "note": "Scheduled one hour before the U.S. stock market opens.",
+   "auto": "public",
+   "metric": "Initial claims"
   },
   {
    "id": "20270427-consumer-confidence-apr",
@@ -1701,6 +1797,18 @@
    "metric": "Real GDP, annualized"
   },
   {
+   "id": "20270429-initial-jobless-claims",
+   "date": "2027-04-29",
+   "time": "08:30",
+   "title": "Initial jobless claims",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "Dept. of Labor",
+   "note": "Scheduled one hour before the U.S. stock market opens.",
+   "auto": "public",
+   "metric": "Initial claims"
+  },
+  {
    "id": "20270429-pce-inflation-personal-income-and-outlay",
    "date": "2027-04-29",
    "time": "08:30",
@@ -1711,6 +1819,18 @@
    "note": "Scheduled one hour before the U.S. stock market opens.",
    "auto": "public",
    "metric": "Core PCE m/m"
+  },
+  {
+   "id": "20270506-initial-jobless-claims",
+   "date": "2027-05-06",
+   "time": "08:30",
+   "title": "Initial jobless claims",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "Dept. of Labor",
+   "note": "Scheduled one hour before the U.S. stock market opens.",
+   "auto": "public",
+   "metric": "Initial claims"
   }
  ]
 }
