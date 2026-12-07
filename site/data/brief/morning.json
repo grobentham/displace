@@ -2,6 +2,45 @@
  "version": 2,
  "editions": [
   {
+   "date": "2026-12-08",
+   "opensAt": "2026-12-08T07:00+08:00",
+   "generatedAt": "2026-12-08T06:44:41+08:00",
+   "updates": [],
+   "upcoming": [],
+   "moreReleases": [],
+   "focus": null,
+   "nextFed": "Dec 8–9",
+   "otherCloses": [
+    "At the Fri Dec 4 close, the Fed's broad dollar index 124.6 (little changed)."
+   ],
+   "treasury": {
+    "date": "2026-12-07",
+    "yield": 4.79,
+    "changeBp": 0
+   },
+   "outlook": {
+    "label": "Neutral",
+    "reason": "Neither yield moved by the 3 bp needed for a rates tilt.",
+    "rates": {
+     "date": "2026-12-07",
+     "twoYearBp": 0,
+     "tenYearBp": 0,
+     "twoYearYield": 4.79,
+     "tenYearYield": 5.01
+    },
+    "thresholdBp": 3
+   },
+   "earnings": {
+    "reports": [],
+    "upcoming": [],
+    "sourcesRead": 6,
+    "sourcesTotal": 6
+   },
+   "calendarCovered": true,
+   "feedsChecked": true,
+   "feedIssues": false
+  },
+  {
    "date": "2026-12-07",
    "opensAt": "2026-12-07T07:00+08:00",
    "generatedAt": "2026-12-07T06:44:48+08:00",
@@ -19,39 +58,6 @@
    "outlook": {
     "label": "Data pending",
     "reason": "Waiting for both Treasury yields from the latest U.S. session.",
-    "rates": null,
-    "thresholdBp": 3
-   },
-   "earnings": {
-    "reports": [],
-    "upcoming": [],
-    "sourcesRead": 6,
-    "sourcesTotal": 6
-   },
-   "calendarCovered": true,
-   "feedsChecked": true,
-   "feedIssues": false
-  },
-  {
-   "date": "2026-12-06",
-   "opensAt": "2026-12-06T07:00+08:00",
-   "generatedAt": "2026-12-06T06:44:33+08:00",
-   "updates": [],
-   "upcoming": [],
-   "moreReleases": [],
-   "focus": null,
-   "nextFed": "Dec 8–9",
-   "otherCloses": [
-    "At the Tue Dec 1 close, WTI crude $86.72 (up 4.8%)."
-   ],
-   "treasury": {
-    "date": "2026-12-03",
-    "yield": 4.86,
-    "changeBp": 0
-   },
-   "outlook": {
-    "label": "No U.S. session",
-    "reason": "U.S. cash equities are closed during this edition’s window.",
     "rates": null,
     "thresholdBp": 3
    },
