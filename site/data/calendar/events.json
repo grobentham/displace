@@ -790,7 +790,9 @@
      "label": "PPI final demand y/y",
      "previous": "6.5%"
     }
-   ]
+   ],
+   "forecast": "-0.1%",
+   "fsrc": "TradingView consensus"
   },
   {
    "date": "2026-12-16",
@@ -959,7 +961,9 @@
      "label": "Personal income m/m",
      "previous": "0.7%"
     }
-   ]
+   ],
+   "forecast": "0.2%",
+   "fsrc": "TradingView consensus"
   },
   {
    "date": "2026-12-23",
