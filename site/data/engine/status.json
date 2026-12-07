@@ -1,57 +1,57 @@
 {
- "lastRun": "2026-12-06T22:47-05:00",
+ "lastRun": "2026-12-07T06:48-05:00",
  "source": "public FRED and agency data",
- "fredCalls": 100,
+ "fredCalls": 77,
  "fred": true,
  "sources": {
   "fred": {
-   "state": "partial",
-   "checkedAt": "2026-12-06T22:47-05:00",
-   "lastSuccessAt": "2026-12-06T22:47-05:00"
+   "state": "available",
+   "checkedAt": "2026-12-07T06:48-05:00",
+   "lastSuccessAt": "2026-12-07T06:48-05:00"
   },
   "alfred": {
    "state": "available",
-   "checkedAt": "2026-12-06T22:47-05:00",
-   "lastSuccessAt": "2026-12-06T22:47-05:00"
+   "checkedAt": "2026-12-07T06:48-05:00",
+   "lastSuccessAt": "2026-12-07T06:48-05:00"
   },
   "bls": {
    "state": "available",
-   "checkedAt": "2026-12-06T22:47-05:00",
-   "lastSuccessAt": "2026-12-06T22:47-05:00"
+   "checkedAt": "2026-12-07T06:48-05:00",
+   "lastSuccessAt": "2026-12-07T06:48-05:00"
   },
   "bea": {
    "state": "partial",
-   "checkedAt": "2026-12-06T22:47-05:00",
-   "lastSuccessAt": "2026-12-06T22:47-05:00"
+   "checkedAt": "2026-12-07T06:48-05:00",
+   "lastSuccessAt": "2026-12-07T06:48-05:00"
   },
   "census": {
    "state": "available",
-   "checkedAt": "2026-12-06T22:47-05:00",
-   "lastSuccessAt": "2026-12-06T22:47-05:00"
+   "checkedAt": "2026-12-07T06:48-05:00",
+   "lastSuccessAt": "2026-12-07T06:48-05:00"
   },
   "treasury": {
    "state": "available",
-   "checkedAt": "2026-12-06T22:47-05:00",
-   "lastSuccessAt": "2026-12-06T22:47-05:00"
+   "checkedAt": "2026-12-07T06:48-05:00",
+   "lastSuccessAt": "2026-12-07T06:48-05:00"
   },
   "nyFed": {
    "state": "available",
-   "checkedAt": "2026-12-06T22:47-05:00",
-   "lastSuccessAt": "2026-12-06T22:47-05:00"
+   "checkedAt": "2026-12-07T06:48-05:00",
+   "lastSuccessAt": "2026-12-07T06:48-05:00"
   },
   "fedStatements": {
    "state": "available",
-   "checkedAt": "2026-12-06T22:47-05:00",
-   "lastSuccessAt": "2026-12-06T22:47-05:00"
+   "checkedAt": "2026-12-07T06:48-05:00",
+   "lastSuccessAt": "2026-12-07T06:48-05:00"
   },
   "nasdaqCalendar": {
    "state": "available",
-   "checkedAt": "2026-12-06T22:47-05:00",
-   "lastSuccessAt": "2026-12-06T22:47-05:00"
+   "checkedAt": "2026-12-07T06:48-05:00",
+   "lastSuccessAt": "2026-12-07T06:48-05:00"
   }
  },
  "freshness": {
-  "calendarUpdatedOn": "2026-12-06",
+  "calendarUpdatedOn": "2026-12-07",
   "latestActual": {
    "title": "Non-farm payrolls · Employment situation (Nov)",
    "date": "2026-12-04"
@@ -63,22 +63,21 @@
   }
  },
  "quality": {
-  "passed": 35,
-  "total": 36,
+  "passed": 28,
+  "total": 29,
   "held": 0,
   "rejected": 0,
   "critical": 0
  },
- "fredErrors": 6,
+ "fredErrors": 0,
  "calendarThrough": "2027-04-29",
  "events": 100,
  "upcoming": 76,
- "warnings": [
-  "Data source errors on 6 request(s): release 101, release 101, release 101, release 101, release 101, release 101"
- ],
+ "warnings": [],
  "log": [
-  "engine run 2026-12-06T22:47-05:00 using public FRED and agency data",
+  "engine run 2026-12-07T06:48-05:00 using public FRED and agency data",
   "calendar: 1 added, 0 removed",
-  "quality: 35/36 checks passed, 0 held, 0 rejected"
+  "calendar saved",
+  "quality: 28/29 checks passed, 0 held, 0 rejected"
  ]
 }

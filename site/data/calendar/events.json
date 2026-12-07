@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "through": "2027-04-29",
  "events": [
   {
@@ -832,7 +832,11 @@
    "note": "The decision is released at noon London time.",
    "id": "20261217-bank-of-england-rate-decision",
    "previous": "4.00%",
-   "metric": "Bank Rate"
+   "metric": "Bank Rate",
+   "brief": {
+    "asof": "2026-12-07",
+    "context": "The previous reading was 4.00%. It moves the pound; the vote split often matters as much as the decision. The next Fed decision is Dec 8–9."
+   }
   },
   {
    "date": "2026-12-17",
@@ -844,7 +848,11 @@
    "note": "The decision is scheduled for 14:15 Frankfurt time, followed by the press conference at 14:45.",
    "id": "20261217-ecb-rate-decision",
    "previous": "2.50%",
-   "metric": "deposit facility rate"
+   "metric": "deposit facility rate",
+   "brief": {
+    "asof": "2026-12-07",
+    "context": "The previous reading was 2.50%. It moves the euro and, through it, the dollar index. The next Fed decision is Dec 8–9."
+   }
   },
   {
    "date": "2026-12-17",

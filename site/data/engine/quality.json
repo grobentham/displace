@@ -1,7 +1,7 @@
 {
- "asof": "2026-12-06T22:47-05:00",
- "passed": 35,
- "total": 36,
+ "asof": "2026-12-07T06:48-05:00",
+ "passed": 28,
+ "total": 29,
  "critical": 0,
  "rejected": [],
  "held": [],
@@ -10,7 +10,7 @@
   {
    "name": "market: usd",
    "ok": false,
-   "detail": "last data 2026-11-27 (9 days old)",
+   "detail": "last data 2026-11-27 (10 days old)",
    "critical": false
   }
  ]
