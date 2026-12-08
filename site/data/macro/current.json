@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "asof": "2026-12-07",
+  "asof": "2026-12-08",
   "policy": "Current-vintage descriptive percentiles, not a point-in-time backtest or forecast. Equal-weight components; all required; each series in one index only. Daily and weekly scores compare with the prior 5 years of readings (credit spreads: 3 years, all FRED provides), monthly with the prior 10 years. A reading is stale when more than 10 (daily), 21 (weekly) or 75 (monthly) days have passed since the end of the period it covers. Higher scores represent more of the named condition, not universally good or bad. Review provider usage rights before commercial use.",
   "indices": [
     {
@@ -19,7 +19,7 @@
           "status": "available",
           "observation_date": "2026-10-01",
           "value": 1.6594,
-          "age_days": 37,
+          "age_days": 38,
           "history_n": 120
         },
         {
@@ -32,7 +32,7 @@
           "status": "available",
           "observation_date": "2026-09-01",
           "value": 2.7495,
-          "age_days": 68,
+          "age_days": 69,
           "history_n": 120
         }
       ]
@@ -53,7 +53,7 @@
           "status": "available",
           "observation_date": "2026-09-01",
           "value": 3.7173,
-          "age_days": 68,
+          "age_days": 69,
           "history_n": 120
         },
         {
@@ -66,7 +66,7 @@
           "status": "available",
           "observation_date": "2026-10-01",
           "value": 3.8446,
-          "age_days": 37,
+          "age_days": 38,
           "history_n": 120
         }
       ]
@@ -87,7 +87,7 @@
           "status": "available",
           "observation_date": "2026-11-27",
           "value": -0.407,
-          "age_days": 10,
+          "age_days": 11,
           "history_n": 260
         },
         {
@@ -100,7 +100,7 @@
           "status": "available",
           "observation_date": "2026-11-27",
           "value": -0.143,
-          "age_days": 10,
+          "age_days": 11,
           "history_n": 260
         }
       ]
@@ -108,7 +108,7 @@
     {
       "id": "D-LIQUIDITY",
       "name": "Monetary conditions proxy (easier = higher)",
-      "score": 34.51,
+      "score": 34.92,
       "status": "available",
       "components": [
         {
@@ -117,10 +117,10 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/DFII10",
-          "score": 0.04,
+          "score": 0.91,
           "status": "available",
-          "observation_date": "2026-12-03",
-          "value": 2.95,
+          "observation_date": "2026-12-04",
+          "value": 2.9,
           "age_days": 4,
           "history_n": 1260
         },
@@ -130,9 +130,9 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/DFF",
-          "score": 68.97,
+          "score": 68.93,
           "status": "available",
-          "observation_date": "2026-12-03",
+          "observation_date": "2026-12-04",
           "value": 3.89,
           "age_days": 4,
           "history_n": 1260
@@ -142,7 +142,7 @@
     {
       "id": "D-RISK",
       "name": "Risk appetite proxy (VIX, inverted)",
-      "score": 44.17,
+      "score": 25.52,
       "status": "available",
       "components": [
         {
@@ -151,10 +151,10 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/VIXCLS",
-          "score": 44.17,
+          "score": 25.52,
           "status": "available",
-          "observation_date": "2026-12-03",
-          "value": 18.46,
+          "observation_date": "2026-12-04",
+          "value": 21.67,
           "age_days": 4,
           "history_n": 1260
         }
@@ -163,7 +163,7 @@
     {
       "id": "D-CREDIT",
       "name": "Credit stress",
-      "score": 85.84,
+      "score": 88.27,
       "status": "available",
       "components": [
         {
@@ -173,10 +173,10 @@
           "sign": 1,
           "window": 750,
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "score": 93.4,
+          "score": 95.0,
           "status": "available",
-          "observation_date": "2026-12-03",
-          "value": 3.48,
+          "observation_date": "2026-12-04",
+          "value": 3.55,
           "age_days": 4,
           "history_n": 750
         },
@@ -187,10 +187,10 @@
           "sign": 1,
           "window": 750,
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-          "score": 78.27,
+          "score": 81.53,
           "status": "available",
-          "observation_date": "2026-12-03",
-          "value": 0.93,
+          "observation_date": "2026-12-04",
+          "value": 0.94,
           "age_days": 4,
           "history_n": 750
         }
