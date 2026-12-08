@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "through": "2027-05-06",
  "events": [
   {
@@ -661,10 +661,6 @@
    "metric": "UMich consumer sentiment index",
    "previous": "48.0",
    "components": [
-    {
-     "label": "Consumer sentiment",
-     "previous": "48.0"
-    },
     {
      "label": "1-yr inflation expectations",
      "previous": "4.7%"
