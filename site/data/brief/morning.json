@@ -2,6 +2,87 @@
  "version": 2,
  "editions": [
   {
+   "date": "2026-12-09",
+   "opensAt": "2026-12-09T07:00+08:00",
+   "generatedAt": "2026-12-09T06:41:46+08:00",
+   "updates": [],
+   "upcoming": [
+    {
+     "at": "2026-12-10T03:00+08:00",
+     "title": "FOMC rate decision + projections (dot plot)",
+     "watch": "Watch the policy decision, changes in the statement, and the chair’s explanation of what could move rates next.",
+     "source": "Federal Reserve",
+     "metric": "federal funds rate upper bound",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "forecastSource": "ForexFactory consensus"
+    },
+    {
+     "at": "2026-12-10T03:30+08:00",
+     "title": "FOMC press conference",
+     "source": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+   ],
+   "moreReleases": [],
+   "focus": {
+    "title": "FOMC rate decision + projections",
+    "at": "2026-12-10T03:00+08:00"
+   },
+   "nextFed": null,
+   "otherCloses": [
+    "At the Fri Dec 4 close, the Fed's broad dollar index 124.6 (little changed)."
+   ],
+   "treasury": {
+    "date": "2026-12-08",
+    "yield": 4.83,
+    "changeBp": 4
+   },
+   "outlook": {
+    "label": "Neutral",
+    "reason": "The 10-year yield moved by less than 3 bp. A tilt requires both yields to reach that threshold.",
+    "rates": {
+     "date": "2026-12-08",
+     "twoYearBp": 4,
+     "tenYearBp": 0,
+     "twoYearYield": 4.83,
+     "tenYearYield": 5.01
+    },
+    "thresholdBp": 3
+   },
+   "earnings": {
+    "reports": [],
+    "upcoming": [
+     {
+      "symbol": "AVGO",
+      "title": "Broadcom",
+      "session": "AMC",
+      "date": "2026-12-09",
+      "confirmed": true,
+      "source": "Company announcement",
+      "at": "2026-12-10T05:05+08:00",
+      "timeConfirmed": false,
+      "url": "https://investors.broadcom.com"
+     },
+     {
+      "symbol": "ADBE",
+      "title": "Adobe",
+      "session": "AMC",
+      "date": "2026-12-09",
+      "confirmed": false,
+      "source": "Nasdaq earnings calendar",
+      "at": "2026-12-10T05:05+08:00",
+      "timeConfirmed": false
+     }
+    ],
+    "sourcesRead": 6,
+    "sourcesTotal": 6
+   },
+   "calendarCovered": true,
+   "feedsChecked": true,
+   "feedIssues": false
+  },
+  {
    "date": "2026-12-08",
    "opensAt": "2026-12-08T07:00+08:00",
    "generatedAt": "2026-12-08T06:44:41+08:00",
@@ -28,37 +109,6 @@
      "twoYearYield": 4.79,
      "tenYearYield": 5.01
     },
-    "thresholdBp": 3
-   },
-   "earnings": {
-    "reports": [],
-    "upcoming": [],
-    "sourcesRead": 6,
-    "sourcesTotal": 6
-   },
-   "calendarCovered": true,
-   "feedsChecked": true,
-   "feedIssues": false
-  },
-  {
-   "date": "2026-12-07",
-   "opensAt": "2026-12-07T07:00+08:00",
-   "generatedAt": "2026-12-07T06:44:48+08:00",
-   "updates": [],
-   "upcoming": [],
-   "moreReleases": [],
-   "focus": null,
-   "nextFed": "Dec 8–9",
-   "otherCloses": [],
-   "treasury": {
-    "date": "2026-12-03",
-    "yield": 4.86,
-    "changeBp": 0
-   },
-   "outlook": {
-    "label": "Data pending",
-    "reason": "Waiting for both Treasury yields from the latest U.S. session.",
-    "rates": null,
     "thresholdBp": 3
    },
    "earnings": {
