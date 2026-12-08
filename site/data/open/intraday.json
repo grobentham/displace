@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-08T02:39:07+00:00",
- "last_seen": "2026-12-05T00:52:38+00:00",
+ "asof": "2026-12-08T03:16:02+00:00",
+ "last_seen": "2026-12-08T02:41:37+00:00",
  "limitations": [
   "The witness reads every 10 minutes from 09:20 to 13:00 New York, then hourly to 17:00; a trade that starts and finishes between two readings is unwitnessed, not counted.",
   "Lock and fill times are Iron Brain's own clock; the witness proves only that a decision was public no later than the commit that recorded it.",
@@ -8,6 +8,77 @@
  ],
  "policy": "A finished trade counts only if it was locked before entry, Displace saw it live before the result, and its locked levels never changed. Trades locked after their entry minute are scored separately, with the lag, because a follower could not have had that entry. Results in NQ points and R (points / locked risk), before costs. Fewer than 30 counted trades: no claim either way.",
  "records": [
+  {
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08T02:41:37+00:00",
+   "id": "orb-prop",
+   "lag": null,
+   "lock": {
+    "at": "10:00",
+    "buyStop": 26660.25,
+    "dir": "LONG",
+    "entry": 26660.25,
+    "filledAt": "2026-12-07 11:17",
+    "lockedAt": "2026-12-07 10:14",
+    "sellStop": 26410.25,
+    "stop": 26535.25
+   },
+   "market": "nq",
+   "name": "orb-prop",
+   "r": -1.0,
+   "result": {
+    "exit": 26535.25,
+    "resolvedAt": "2026-12-07 11:17",
+    "resultPts": -125.0,
+    "stage": "stopped"
+   },
+   "result_seen": "2026-12-08T02:41:37+00:00",
+   "state": "signal",
+   "status": "unwitnessed"
+  },
+  {
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08T02:41:37+00:00",
+   "id": "orb-0930",
+   "lag": null,
+   "lock": {
+    "at": "09:46",
+    "buyStop": 26634.0,
+    "dir": "LONG",
+    "entry": 26634.0,
+    "filledAt": "2026-12-07 09:59",
+    "lockedAt": "2026-12-07 09:52",
+    "sellStop": 26410.0,
+    "stop": 26536.61
+   },
+   "market": "nq",
+   "name": "ORB 09:30 (15-min range)",
+   "r": -1.0,
+   "result": {
+    "exit": 26536.61,
+    "resolvedAt": "2026-12-07 09:59",
+    "resultPts": -97.39,
+    "stage": "stopped"
+   },
+   "result_seen": "2026-12-08T02:41:37+00:00",
+   "state": "signal",
+   "status": "unwitnessed"
+  },
+  {
+   "date": "2026-12-07",
+   "first_seen": "2026-12-08T02:41:37+00:00",
+   "id": "drive-v2",
+   "lag": null,
+   "lock": {
+    "lockedAt": "2026-12-07 10:14"
+   },
+   "market": "nq",
+   "name": "drive-v2",
+   "note": "No trade today: the setup's conditions weren't met.",
+   "r": null,
+   "state": "none",
+   "status": "no_trade"
+  },
   {
    "date": "2026-12-04",
    "first_seen": "2026-12-04T21:16:39+00:00",
@@ -534,7 +605,7 @@
     "counted": 0,
     "expired": 0,
     "late_lock": 0,
-    "no_trade": 8,
+    "no_trade": 9,
     "pending": 0,
     "unwitnessed": 0
    },
@@ -562,7 +633,7 @@
     "late_lock": 0,
     "no_trade": 2,
     "pending": 0,
-    "unwitnessed": 4
+    "unwitnessed": 5
    },
    "late": {
     "mean_points": null,
@@ -588,7 +659,7 @@
     "late_lock": 0,
     "no_trade": 2,
     "pending": 0,
-    "unwitnessed": 5
+    "unwitnessed": 6
    },
    "late": {
     "mean_points": null,
