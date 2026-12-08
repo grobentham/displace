@@ -1,27 +1,40 @@
 {
-  "date": "2026-12-08",
-  "asof": "2026-12-07T22:25+00:00",
+  "date": "2026-12-09",
+  "asof": "2026-12-08T22:24+00:00",
   "session": {
-    "open": "2026-12-07T18:00:00-05:00",
-    "close": "2026-12-08T17:00:00-05:00",
+    "open": "2026-12-08T18:00:00-05:00",
+    "close": "2026-12-09T17:00:00-05:00",
     "halts": []
   },
   "range": {
-    "points": 645.912332,
-    "lo": 380.357823,
-    "hi": 1102.876332
+    "points": 621.637898,
+    "lo": 366.200087,
+    "hi": 1061.29631
   },
   "levels": {
     "high": {
-      "price": 27120.0,
-      "probability": 0.366
+      "price": 26821.5,
+      "probability": 0.769
     },
     "low": {
-      "price": 26373.5,
-      "probability": 0.722
+      "price": 26411.75,
+      "probability": 0.596
     }
   },
-  "news": [],
-  "live_count": 8,
-  "forecast_id": "44a5069e0600e0fa5ef9eca2051dbc373239dca4cc4b95f0b85e9b8bbfb68fd1"
+  "news": [
+    {
+      "title": "FOMC rate decision + projections (dot plot)",
+      "instant": "2026-12-09T14:00:00-05:00",
+      "time_ny": "14:00",
+      "impact": "high"
+    },
+    {
+      "title": "FOMC press conference",
+      "instant": "2026-12-09T14:30:00-05:00",
+      "time_ny": "14:30",
+      "impact": "high"
+    }
+  ],
+  "live_count": 9,
+  "forecast_id": "4121539ad3276b35c3d83f42a47cbcefa4682d23b86821021aadba82de5cde74"
 }
