@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08T20:23-05:00",
+ "asof": "2026-12-08T23:17-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -3738,7 +3738,7 @@
      "hi": 4.42,
      "normal": 2.26,
      "mult": 1.193,
-     "pts": 101.7,
+     "pts": 102.5,
      "n": 164,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3852,7 +3852,7 @@
      "hi": 4.35,
      "normal": 2.26,
      "mult": 1.029,
-     "pts": 87.8,
+     "pts": 88.4,
      "n": 838,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3972,7 +3972,7 @@
      "hi": 4.81,
      "normal": 2.26,
      "mult": 0.941,
-     "pts": 80.3,
+     "pts": 80.8,
      "n": 128,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4086,7 +4086,7 @@
      "hi": 3.65,
      "normal": 2.26,
      "mult": 1.016,
-     "pts": 86.6,
+     "pts": 87.3,
      "n": 159,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4200,7 +4200,7 @@
      "hi": 4.35,
      "normal": 2.26,
      "mult": 1.029,
-     "pts": 87.8,
+     "pts": 88.4,
      "n": 838,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4320,7 +4320,7 @@
      "hi": 4.65,
      "normal": 2.26,
      "mult": 1.01,
-     "pts": 86.1,
+     "pts": 86.8,
      "n": 92,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4356,7 +4356,7 @@
   "markets": {
    "gold": {
     "baseline": 2.258,
-    "close": 3777.0,
+    "close": 3804.300048828125,
     "asof": "2026-12-08"
    },
    "nq": {
