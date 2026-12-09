@@ -2,6 +2,22 @@
   "version": 1,
   "reports": [
     {
+      "id": "signal-c668aa9fc521a16dc61a5394134122d0878be678133be2d4fe7ebda3652fb3bf",
+      "kind": "signal",
+      "title": "Weak risk appetite proxy — activated",
+      "generated_at": "2026-12-09T00:52:48+00:00",
+      "sha256": "501aab3561d1d981b5ceeb00023aed9e7b725c45b86430a92c8b924c9a6a5794",
+      "path": "reports/signal-c668aa9fc521a16dc61a5394134122d0878be678133be2d4fe7ebda3652fb3bf.json"
+    },
+    {
+      "id": "signal-6c4be21782b6476db8a296e7bf90f2a108c96e4b2eebf89d2036922ecb39b2f0",
+      "kind": "signal",
+      "title": "Elevated credit stress — severity changed",
+      "generated_at": "2026-12-09T00:52:48+00:00",
+      "sha256": "30028a31c318ab8629d03f2b9c8c72aeaa0e0340a382b188172575e7797514b6",
+      "path": "reports/signal-6c4be21782b6476db8a296e7bf90f2a108c96e4b2eebf89d2036922ecb39b2f0.json"
+    },
+    {
       "id": "daily-2026-12-08",
       "kind": "daily",
       "title": "Daily financial intelligence — 2026-12-08",

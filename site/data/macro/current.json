@@ -108,7 +108,7 @@
     {
       "id": "D-LIQUIDITY",
       "name": "Monetary conditions proxy (easier = higher)",
-      "score": 34.92,
+      "score": 34.94,
       "status": "available",
       "components": [
         {
@@ -117,11 +117,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/DFII10",
-          "score": 0.91,
+          "score": 1.07,
           "status": "available",
-          "observation_date": "2026-12-04",
-          "value": 2.9,
-          "age_days": 5,
+          "observation_date": "2026-12-07",
+          "value": 2.89,
+          "age_days": 2,
           "history_n": 1260
         },
         {
@@ -130,11 +130,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/DFF",
-          "score": 68.93,
+          "score": 68.81,
           "status": "available",
-          "observation_date": "2026-12-04",
+          "observation_date": "2026-12-07",
           "value": 3.89,
-          "age_days": 5,
+          "age_days": 2,
           "history_n": 1260
         }
       ]
@@ -142,7 +142,7 @@
     {
       "id": "D-RISK",
       "name": "Risk appetite proxy (VIX, inverted)",
-      "score": 25.52,
+      "score": 19.84,
       "status": "available",
       "components": [
         {
@@ -151,11 +151,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/VIXCLS",
-          "score": 25.52,
+          "score": 19.84,
           "status": "available",
-          "observation_date": "2026-12-04",
-          "value": 21.67,
-          "age_days": 5,
+          "observation_date": "2026-12-07",
+          "value": 23.26,
+          "age_days": 2,
           "history_n": 1260
         }
       ]
@@ -163,7 +163,7 @@
     {
       "id": "D-CREDIT",
       "name": "Credit stress",
-      "score": 88.27,
+      "score": 91.03,
       "status": "available",
       "components": [
         {
@@ -173,11 +173,11 @@
           "sign": 1,
           "window": 750,
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "score": 95.0,
+          "score": 95.93,
           "status": "available",
-          "observation_date": "2026-12-04",
-          "value": 3.55,
-          "age_days": 5,
+          "observation_date": "2026-12-07",
+          "value": 3.63,
+          "age_days": 2,
           "history_n": 750
         },
         {
@@ -187,11 +187,11 @@
           "sign": 1,
           "window": 750,
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-          "score": 81.53,
+          "score": 86.13,
           "status": "available",
-          "observation_date": "2026-12-04",
-          "value": 0.94,
-          "age_days": 5,
+          "observation_date": "2026-12-07",
+          "value": 0.96,
+          "age_days": 2,
           "history_n": 750
         }
       ]

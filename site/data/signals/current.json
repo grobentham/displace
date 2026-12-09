@@ -1,7 +1,7 @@
 {
   "version": 1,
   "plan_hash": "0df5c39c6368d3795ef4e33ce5579e538d37614c520ed17d5c883231cfa8a93d",
-  "asof": "2026-12-09T00:24:51+00:00",
+  "asof": "2026-12-09T00:52:46+00:00",
   "macro_asof": "2026-12-09",
   "policy": "Descriptive monitoring only, not a forecast. Trigger on a fresh available macro index reaching a specified score; clear only after the separate exit threshold. First observation already beyond the threshold is an initial detection, not evidence of a new crossing. Missing or stale input suspends evaluation without clearing an active condition. All transitions recorded at observation time in UTC; current-vintage revisions can alter scores. Thresholds are policy choices, not empirically validated probabilities.",
   "states": [
@@ -115,24 +115,24 @@
       "extreme": 10,
       "active": false,
       "first_detected": null,
-      "last_evaluated": "2026-12-08T00:50:46+00:00",
-      "last_fingerprint": "6027a4d12960356f0082f6871a7758a80d50d57b5a5b4eacdb7ff10de318c198",
+      "last_evaluated": "2026-12-09T00:52:46+00:00",
+      "last_fingerprint": "9ca0c6a478166a5dc3301fe87ae4d0c4763aad12444dadc7b05e81112c5db595",
       "severity": null,
-      "score": 34.92,
+      "score": 34.94,
       "status": "normal",
       "evidence": [
         {
           "id": "DFII10",
-          "observation_date": "2026-12-04",
-          "value": 2.9,
-          "score": 0.91,
+          "observation_date": "2026-12-07",
+          "value": 2.89,
+          "score": 1.07,
           "source": "https://fred.stlouisfed.org/series/DFII10"
         },
         {
           "id": "DFF",
-          "observation_date": "2026-12-04",
+          "observation_date": "2026-12-07",
           "value": 3.89,
-          "score": 68.93,
+          "score": 68.81,
           "source": "https://fred.stlouisfed.org/series/DFF"
         }
       ]
@@ -147,24 +147,24 @@
       "extreme": 90,
       "active": false,
       "first_detected": null,
-      "last_evaluated": "2026-12-08T00:50:46+00:00",
-      "last_fingerprint": "6027a4d12960356f0082f6871a7758a80d50d57b5a5b4eacdb7ff10de318c198",
+      "last_evaluated": "2026-12-09T00:52:46+00:00",
+      "last_fingerprint": "9ca0c6a478166a5dc3301fe87ae4d0c4763aad12444dadc7b05e81112c5db595",
       "severity": null,
-      "score": 34.92,
+      "score": 34.94,
       "status": "normal",
       "evidence": [
         {
           "id": "DFII10",
-          "observation_date": "2026-12-04",
-          "value": 2.9,
-          "score": 0.91,
+          "observation_date": "2026-12-07",
+          "value": 2.89,
+          "score": 1.07,
           "source": "https://fred.stlouisfed.org/series/DFII10"
         },
         {
           "id": "DFF",
-          "observation_date": "2026-12-04",
+          "observation_date": "2026-12-07",
           "value": 3.89,
-          "score": 68.93,
+          "score": 68.81,
           "source": "https://fred.stlouisfed.org/series/DFF"
         }
       ]
@@ -177,19 +177,19 @@
       "enter": 20,
       "exit": 35,
       "extreme": 10,
-      "active": false,
-      "first_detected": null,
-      "last_evaluated": "2026-12-08T00:50:46+00:00",
-      "last_fingerprint": "6fc304d879cb4226d82952a04a254124e1f6f7f99e3fd2ccf92ea603b2987f49",
-      "severity": null,
-      "score": 25.52,
-      "status": "normal",
+      "active": true,
+      "first_detected": "2026-12-09T00:52:46+00:00",
+      "last_evaluated": "2026-12-09T00:52:46+00:00",
+      "last_fingerprint": "bd70ab31a40026ad6bbd5930ac44158c95e6ba65ebf198861c18f770f1fc79c1",
+      "severity": "elevated",
+      "score": 19.84,
+      "status": "active",
       "evidence": [
         {
           "id": "VIXCLS",
-          "observation_date": "2026-12-04",
-          "value": 21.67,
-          "score": 25.52,
+          "observation_date": "2026-12-07",
+          "value": 23.26,
+          "score": 19.84,
           "source": "https://fred.stlouisfed.org/series/VIXCLS"
         }
       ]
@@ -204,17 +204,17 @@
       "extreme": 90,
       "active": false,
       "first_detected": null,
-      "last_evaluated": "2026-12-08T00:50:46+00:00",
-      "last_fingerprint": "6fc304d879cb4226d82952a04a254124e1f6f7f99e3fd2ccf92ea603b2987f49",
+      "last_evaluated": "2026-12-09T00:52:46+00:00",
+      "last_fingerprint": "bd70ab31a40026ad6bbd5930ac44158c95e6ba65ebf198861c18f770f1fc79c1",
       "severity": null,
-      "score": 25.52,
+      "score": 19.84,
       "status": "normal",
       "evidence": [
         {
           "id": "VIXCLS",
-          "observation_date": "2026-12-04",
-          "value": 21.67,
-          "score": 25.52,
+          "observation_date": "2026-12-07",
+          "value": 23.26,
+          "score": 19.84,
           "source": "https://fred.stlouisfed.org/series/VIXCLS"
         }
       ]
@@ -229,24 +229,24 @@
       "extreme": 90,
       "active": true,
       "first_detected": "2026-11-24T11:22:57+00:00",
-      "last_evaluated": "2026-12-08T00:50:46+00:00",
-      "last_fingerprint": "a207a241dfc5efaf0237d0f15747157b10b6a6d28a3246bdbaf999ee66b2d15e",
-      "severity": "elevated",
-      "score": 88.27,
+      "last_evaluated": "2026-12-09T00:52:46+00:00",
+      "last_fingerprint": "a4453eeba9e1d8f95910fe6799e86cce52a44579eb140e9e5da19284a80f6a05",
+      "severity": "extreme",
+      "score": 91.03,
       "status": "active",
       "evidence": [
         {
           "id": "BAMLH0A0HYM2",
-          "observation_date": "2026-12-04",
-          "value": 3.55,
-          "score": 95.0,
+          "observation_date": "2026-12-07",
+          "value": 3.63,
+          "score": 95.93,
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
         },
         {
           "id": "BAMLC0A0CM",
-          "observation_date": "2026-12-04",
-          "value": 0.94,
-          "score": 81.53,
+          "observation_date": "2026-12-07",
+          "value": 0.96,
+          "score": 86.13,
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
         }
       ]
@@ -434,6 +434,55 @@
       "plan_hash": "0df5c39c6368d3795ef4e33ce5579e538d37614c520ed17d5c883231cfa8a93d",
       "input_hash": "15c09f27251fdd891144e1dd45d3d6aebff288de1e963e0e9be6e97109ec9d13",
       "id": "3117dc1a076c7b7e46c211e0b369f2a12be81abac5f199be238f1d219273206d"
+    },
+    {
+      "rule_id": "risk_low",
+      "index": "D-RISK",
+      "label": "Weak risk appetite proxy",
+      "type": "activated",
+      "observed_at": "2026-12-09T00:52:46+00:00",
+      "score": 19.84,
+      "severity": "elevated",
+      "evidence": [
+        {
+          "id": "VIXCLS",
+          "observation_date": "2026-12-07",
+          "value": 23.26,
+          "score": 19.84,
+          "source": "https://fred.stlouisfed.org/series/VIXCLS"
+        }
+      ],
+      "plan_hash": "0df5c39c6368d3795ef4e33ce5579e538d37614c520ed17d5c883231cfa8a93d",
+      "input_hash": "bd70ab31a40026ad6bbd5930ac44158c95e6ba65ebf198861c18f770f1fc79c1",
+      "id": "c668aa9fc521a16dc61a5394134122d0878be678133be2d4fe7ebda3652fb3bf"
+    },
+    {
+      "rule_id": "credit_high",
+      "index": "D-CREDIT",
+      "label": "Elevated credit stress",
+      "type": "severity_changed",
+      "observed_at": "2026-12-09T00:52:46+00:00",
+      "score": 91.03,
+      "severity": "extreme",
+      "evidence": [
+        {
+          "id": "BAMLH0A0HYM2",
+          "observation_date": "2026-12-07",
+          "value": 3.63,
+          "score": 95.93,
+          "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+        },
+        {
+          "id": "BAMLC0A0CM",
+          "observation_date": "2026-12-07",
+          "value": 0.96,
+          "score": 86.13,
+          "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+        }
+      ],
+      "plan_hash": "0df5c39c6368d3795ef4e33ce5579e538d37614c520ed17d5c883231cfa8a93d",
+      "input_hash": "a4453eeba9e1d8f95910fe6799e86cce52a44579eb140e9e5da19284a80f6a05",
+      "id": "6c4be21782b6476db8a296e7bf90f2a108c96e4b2eebf89d2036922ecb39b2f0"
     }
   ]
 }

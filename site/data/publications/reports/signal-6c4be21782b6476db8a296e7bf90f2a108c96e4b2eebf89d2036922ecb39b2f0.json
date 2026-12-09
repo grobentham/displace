@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "signal-6c4be21782b6476db8a296e7bf90f2a108c96e4b2eebf89d2036922ecb39b2f0",
+  "kind": "signal",
+  "title": "Elevated credit stress — severity changed",
+  "generated_at": "2026-12-09T00:52:48+00:00",
+  "sources": [
+    {
+      "path": "signals/current.json",
+      "asof": "2026-12-09T00:52:46+00:00",
+      "sha256": "ecebc6f1a196a93171a0d9844edd6cc4ee52a774b212feb8b6a91ba23a6eaf46"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Recorded transition",
+      "lines": [
+        "Elevated credit stress — severity changed.",
+        "Observed 2026-12-09T00:52:46+00:00; score 91.03/100.",
+        "Severity: extreme.",
+        "BAMLH0A0HYM2: 3.6300; observation 2026-12-07; score 95.93",
+        "BAMLC0A0CM: 0.9600; observation 2026-12-07; score 86.13"
+      ]
+    }
+  ],
+  "limitations": "Deterministic snapshot reports, not trading recommendations. Observation dates differ by source. Historical results and descriptive monitoring are not validated forecasts. Source hashes identify inputs at generation time; linked live data may later change."
+}
