@@ -5,17 +5,37 @@
    "date": "2026-12-09",
    "opensAt": "2026-12-09T07:00+08:00",
    "generatedAt": "2026-12-09T06:41:46+08:00",
-   "updates": [],
+   "updates": [
+    {
+     "id": "20261209-fomc-rate-decision-projections-dot-plot",
+     "title": "FOMC rate decision + projections (dot plot)",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "source": "Federal Reserve",
+     "analysis": "The Fed's rate decision came in at 4.25% against a 4.25% forecast, in line with expectations. The previous reading was 4.00%.",
+     "context": "The Fed sets a target range for overnight interest rates. The statement explains the committee's reasoning and any dissent.",
+     "published": "2026-12-10T03:00:00+08:00"
+    },
+    {
+     "title": "Federal Reserve issues FOMC statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "source": "Federal Reserve",
+     "analysis": "The Fed decided to raise its target range to 4% to 4-1/4%.",
+     "context": "The Fed sets a target range for overnight interest rates. The statement explains the committee's reasoning and any dissent.",
+     "published": "2026-12-10T03:00:00+08:00"
+    }
+   ],
    "upcoming": [
     {
      "at": "2026-12-10T03:00+08:00",
      "title": "FOMC rate decision + projections (dot plot)",
      "watch": "Watch the policy decision, changes in the statement, and the chair’s explanation of what could move rates next.",
      "source": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
      "metric": "federal funds rate upper bound",
      "forecast": "4.25%",
      "previous": "4.00%",
-     "forecastSource": "ForexFactory consensus"
+     "forecastSource": "ForexFactory consensus",
+     "actual": "4.25%"
     },
     {
      "at": "2026-12-10T03:30+08:00",
@@ -25,10 +45,7 @@
     }
    ],
    "moreReleases": [],
-   "focus": {
-    "title": "FOMC rate decision + projections",
-    "at": "2026-12-10T03:00+08:00"
-   },
+   "focus": null,
    "nextFed": null,
    "otherCloses": [
     "At the Fri Dec 4 close, the Fed's broad dollar index 124.6 (little changed)."
@@ -80,7 +97,8 @@
    },
    "calendarCovered": true,
    "feedsChecked": true,
-   "feedIssues": false
+   "feedIssues": false,
+   "refreshedAt": "2026-12-10T03:34:31+08:00"
   },
   {
    "date": "2026-12-08",

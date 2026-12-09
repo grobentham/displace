@@ -673,6 +673,7 @@
    "components": [
     {
      "label": "Fed funds target, upper bound",
+     "actual": "4.25%",
      "previous": "4.00%"
     }
    ],
@@ -681,7 +682,15 @@
     "context": "The previous reading was 4.00%. The rate decision, statement and press conference can reprice every market at once."
    },
    "forecast": "4.25%",
-   "fsrc": "ForexFactory consensus"
+   "fsrc": "ForexFactory consensus",
+   "actual": "4.25%",
+   "provenance": {
+    "via": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "published": "2026-12-09"
+   },
+   "facts": [],
+   "recap": "The Fed's rate decision came in at 4.25% against a 4.25% forecast, in line with expectations. The previous reading was 4.00%."
   },
   {
    "id": "20261209-fomc-press-conference",

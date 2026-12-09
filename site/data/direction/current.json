@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09T10:25-05:00",
+ "asof": "2026-12-09T14:34-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -3543,9 +3543,9 @@
     },
     "gold15m": {
      "hike": {
-      "n": 1,
+      "n": 2,
       "up": 0.0,
-      "med": -1.068
+      "med": -1.36
      },
      "hold": {
       "n": 1,
@@ -3572,9 +3572,9 @@
     },
     "nq15m": {
      "hike": {
-      "n": 1,
+      "n": 2,
       "up": 0.0,
-      "med": -0.032
+      "med": -0.387
      },
      "hold": {
       "n": 1,
@@ -3612,18 +3612,24 @@
    "consensus": {
     "title": "Interest Rate",
     "forecast": 4.25,
-    "actual": null,
+    "actual": 4.25,
     "unit": "%",
     "scale": null
    },
-   "stage": "pre",
-   "hot": {},
-   "cool": {},
-   "hist": {
-    "hot": {},
-    "inline": {},
-    "cool": {}
+   "stage": "post",
+   "z": 0.0,
+   "bin": "inline",
+   "calls": {
+    "gold15m": {
+     "none": true,
+     "why": "the first 15m have passed"
+    },
+    "nq15m": {
+     "none": true,
+     "why": "the first 15m have passed"
+    }
    },
+   "hist": {},
    "move": {}
   },
   "20261210-cpi-inflation-nov": {
@@ -5348,7 +5354,7 @@
   }
  },
  "log": [
-  "tv: 3 month(s) refreshed, 3604 releases with a consensus surprise",
+  "tv: 3 month(s) refreshed, 3605 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
   "model: fit in 2s; proven: labor:y2"
  ]

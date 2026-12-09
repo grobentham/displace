@@ -1,20 +1,25 @@
 {
  "date": "2026-12-09",
- "asof": "2026-12-09T10:23-05:00",
+ "asof": "2026-12-09T14:33-05:00",
  "headline": "FOMC rate decision + projections at 14:00 NY, plus 1 more",
- "overnight": "At the Tue Dec 8 close, the 10-year Treasury yield was 5.01% (unchanged), the 2-year 4.83% (up 4 bp), the Fed's broad dollar index 124.6 (little changed) and WTI crude $86.72 (up 4.8%).",
+ "overnight": "At the Tue Dec 8 close, the 10-year Treasury yield was 5.01% (unchanged), the 2-year 4.83% (up 4 bp), the Fed's broad dollar index 124.6 (little changed) and WTI crude $84.21 (up 0.8%).",
  "overnightLabel": "Latest close",
  "today": [
   {
    "time": "14:00",
-   "item": "FOMC rate decision + projections (dot plot) · forecast 4.25% · previous 4.00%"
+   "item": "FOMC rate decision + projections (dot plot) · actual 4.25% · forecast 4.25% · previous 4.00%"
   },
   {
    "time": "14:30",
    "item": "FOMC press conference"
   }
  ],
- "recent": [],
+ "recent": [
+  {
+   "title": "FOMC rate decision + projections (dot plot)",
+   "line": "The Fed's rate decision came in at 4.25% against a 4.25% forecast, in line with expectations. The previous reading was 4.00%."
+  }
+ ],
  "focus": "FOMC rate decision + projections: The rate decision, statement and press conference can reprice every market at once. The Fed decides today.",
  "note": "Built automatically from official release schedules and Federal Reserve data. Education only, not a forecast or financial advice."
 }
