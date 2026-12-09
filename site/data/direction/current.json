@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09T07:49-05:00",
+ "asof": "2026-12-09T08:54-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -865,7 +865,7 @@
     "historical_candidate": false
    },
    "usd": {
-    "b": 0.0761,
+    "b": 0.0762,
     "k": 0.0,
     "n": 376,
     "since": "2011-01-14",
@@ -937,7 +937,7 @@
     "historical_candidate": false
    },
    "nq2h": {
-    "b": -0.602,
+    "b": -0.6019,
     "k": 1.25,
     "n": 86,
     "since": "2024-06-28",
@@ -1157,7 +1157,7 @@
     "historical_candidate": false
    },
    "usd": {
-    "b": 0.1688,
+    "b": 0.1689,
     "k": 0.85,
     "n": 1179,
     "since": "2011-01-03",
@@ -1181,7 +1181,7 @@
     "historical_candidate": false
    },
    "y2": {
-    "b": 0.2433,
+    "b": 0.2434,
     "k": 0.8,
     "n": 941,
     "since": "2011-01-05",
@@ -1229,7 +1229,7 @@
     "historical_candidate": false
    },
    "nq2h": {
-    "b": -0.1247,
+    "b": -0.1246,
     "k": 0.05,
     "n": 183,
     "since": "2024-07-01",
@@ -5350,6 +5350,6 @@
  "log": [
   "tv: 3 month(s) refreshed, 3604 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 2s; proven: labor:y2"
+  "model: fit in 1s; proven: labor:y2"
  ]
 }
