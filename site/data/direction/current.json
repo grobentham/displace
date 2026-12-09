@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09T16:44-05:00",
+ "asof": "2026-12-09T17:24-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -3439,22 +3439,22 @@
   "fomc": {
    "name": "The Fed's rate decision",
    "metric": "Interest Rate",
-   "n": 135,
+   "n": 136,
    "since": "2010",
    "basis": "consensus",
    "assets": {
     "gold": {
      "inline": {
-      "n": 14,
-      "up": 0.429,
-      "med": -0.31
+      "n": 15,
+      "up": 0.4,
+      "med": -0.373
      }
     },
     "nq": {
      "inline": {
-      "n": 14,
-      "up": 0.5,
-      "med": -0.181
+      "n": 15,
+      "up": 0.467,
+      "med": -0.392
      }
     },
     "usd": {
@@ -3480,9 +3480,9 @@
       "med": 0.085
      },
      "hike": {
-      "n": 21,
-      "up": 0.762,
-      "med": 0.447
+      "n": 22,
+      "up": 0.727,
+      "med": 0.422
      },
      "cut": {
       "n": 11,
@@ -3497,9 +3497,9 @@
       "med": 0.286
      },
      "hike": {
-      "n": 21,
-      "up": 0.429,
-      "med": -0.054
+      "n": 22,
+      "up": 0.409,
+      "med": -0.175
      },
      "cut": {
       "n": 10,
@@ -3710,12 +3710,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.69,
-     "lo": 1.42,
-     "hi": 4.42,
-     "normal": 2.26,
+     "pct": 2.8,
+     "lo": 1.47,
+     "hi": 4.59,
+     "normal": 2.35,
      "mult": 1.193,
-     "pts": 102.3,
+     "pts": 104.9,
      "n": 164,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3726,7 +3726,7 @@
      "hi": 3.94,
      "normal": 1.76,
      "mult": 1.21,
-     "pts": 568.4,
+     "pts": 566.2,
      "n": 187,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3824,12 +3824,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.32,
-     "lo": 1.27,
-     "hi": 4.35,
-     "normal": 2.26,
+     "pct": 2.41,
+     "lo": 1.32,
+     "hi": 4.51,
+     "normal": 2.35,
      "mult": 1.029,
-     "pts": 88.2,
+     "pts": 90.5,
      "n": 838,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3840,7 +3840,7 @@
      "hi": 3.97,
      "normal": 1.76,
      "mult": 1.143,
-     "pts": 536.9,
+     "pts": 534.8,
      "n": 860,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3944,12 +3944,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.12,
-     "lo": 1.44,
-     "hi": 4.81,
-     "normal": 2.26,
+     "pct": 2.21,
+     "lo": 1.49,
+     "hi": 4.99,
+     "normal": 2.35,
      "mult": 0.941,
-     "pts": 80.7,
+     "pts": 82.8,
      "n": 128,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3960,7 +3960,7 @@
      "hi": 2.89,
      "normal": 1.76,
      "mult": 1.032,
-     "pts": 484.8,
+     "pts": 482.9,
      "n": 146,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4058,12 +4058,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.29,
-     "lo": 1.42,
-     "hi": 3.65,
-     "normal": 2.26,
+     "pct": 2.38,
+     "lo": 1.47,
+     "hi": 3.79,
+     "normal": 2.35,
      "mult": 1.016,
-     "pts": 87.1,
+     "pts": 89.4,
      "n": 159,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4074,7 +4074,7 @@
      "hi": 3.22,
      "normal": 1.76,
      "mult": 1.049,
-     "pts": 492.8,
+     "pts": 490.8,
      "n": 190,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4172,12 +4172,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.32,
-     "lo": 1.27,
-     "hi": 4.35,
-     "normal": 2.26,
+     "pct": 2.41,
+     "lo": 1.32,
+     "hi": 4.51,
+     "normal": 2.35,
      "mult": 1.029,
-     "pts": 88.2,
+     "pts": 90.5,
      "n": 838,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4188,7 +4188,7 @@
      "hi": 3.97,
      "normal": 1.76,
      "mult": 1.143,
-     "pts": 536.9,
+     "pts": 534.8,
      "n": 860,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4292,12 +4292,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.28,
-     "lo": 1.54,
-     "hi": 4.65,
-     "normal": 2.26,
+     "pct": 2.37,
+     "lo": 1.6,
+     "hi": 4.83,
+     "normal": 2.35,
      "mult": 1.01,
-     "pts": 86.6,
+     "pts": 88.8,
      "n": 92,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4308,7 +4308,7 @@
      "hi": 3.55,
      "normal": 1.76,
      "mult": 1.109,
-     "pts": 521.0,
+     "pts": 518.9,
      "n": 278,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4417,12 +4417,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.17,
-     "lo": 1.4,
-     "hi": 3.58,
-     "normal": 2.26,
+     "pct": 2.26,
+     "lo": 1.45,
+     "hi": 3.72,
+     "normal": 2.35,
      "mult": 0.962,
-     "pts": 82.5,
+     "pts": 84.6,
      "n": 166,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4433,7 +4433,7 @@
      "hi": 3.28,
      "normal": 1.76,
      "mult": 1.1,
-     "pts": 516.7,
+     "pts": 514.7,
      "n": 191,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4525,12 +4525,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.58,
-     "lo": 1.6,
-     "hi": 4.81,
-     "normal": 2.26,
+     "pct": 2.68,
+     "lo": 1.66,
+     "hi": 5.0,
+     "normal": 2.35,
      "mult": 1.141,
-     "pts": 97.8,
+     "pts": 100.4,
      "n": 19,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4541,7 +4541,7 @@
      "hi": 3.52,
      "normal": 1.76,
      "mult": 1.367,
-     "pts": 642.2,
+     "pts": 639.6,
      "n": 30,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4625,12 +4625,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.19,
-     "lo": 1.36,
-     "hi": 4.32,
-     "normal": 2.26,
+     "pct": 2.28,
+     "lo": 1.41,
+     "hi": 4.49,
+     "normal": 2.35,
      "mult": 0.972,
-     "pts": 83.3,
+     "pts": 85.5,
      "n": 171,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4641,7 +4641,7 @@
      "hi": 3.04,
      "normal": 1.76,
      "mult": 1.041,
-     "pts": 489.0,
+     "pts": 487.1,
      "n": 187,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4665,14 +4665,14 @@
   "asof": "2026-12-09",
   "markets": {
    "gold": {
-    "baseline": 2.258,
-    "close": 3797.10009765625,
-    "asof": "2026-12-08"
+    "baseline": 2.345,
+    "close": 3750.60009765625,
+    "asof": "2026-12-09"
    },
    "nq": {
     "baseline": 1.76,
-    "close": 26691.380859375,
-    "asof": "2026-12-08"
+    "close": 26585.125,
+    "asof": "2026-12-09"
    }
   },
   "kinds": {
@@ -5327,6 +5327,6 @@
  "log": [
   "tv: 3 month(s) refreshed, 3605 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 3s; proven: labor:y2"
+  "model: fit in 2s; proven: labor:y2"
  ]
 }

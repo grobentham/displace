@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "asof": "2026-12-09T16:43-05:00",
+ "asof": "2026-12-09T17:23-05:00",
  "headline": "CPI inflation at 08:30 NY, plus 1 more",
  "overnight": "At the Wed Dec 9 close, the 10-year Treasury yield was 4.92% (down 9 bp), the 2-year 4.78% (down 5 bp), the Fed's broad dollar index 124.6 (little changed) and WTI crude $84.21 (up 0.8%).",
  "overnightLabel": "Latest close",
@@ -20,6 +20,6 @@
    "line": "The Fed's rate decision came in at 4.25% against a 4.25% forecast, in line with expectations. The previous reading was 4.00%."
   }
  ],
- "focus": "CPI inflation: Inflation decides whether the Fed can ease or must stay tight, so a surprise reprices rates, the dollar and stocks quickly. The next Fed decision is Dec 8–9, -1 days away.",
+ "focus": "CPI inflation: Inflation decides whether the Fed can ease or must stay tight, so a surprise reprices rates, the dollar and stocks quickly. The next Fed decision is Jan 26–27, 48 days away.",
  "note": "Built automatically from official release schedules and Federal Reserve data. Education only, not a forecast or financial advice."
 }

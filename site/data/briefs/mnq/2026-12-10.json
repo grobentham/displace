@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-10",
+  "asof": "2026-12-09T22:24+00:00",
+  "session": {
+    "open": "2026-12-09T18:00:00-05:00",
+    "close": "2026-12-10T17:00:00-05:00",
+    "halts": []
+  },
+  "range": {
+    "points": 699.822256,
+    "lo": 411.818783,
+    "hi": 1195.439954
+  },
+  "levels": {
+    "high": {
+      "price": 27049.5,
+      "probability": 0.781
+    },
+    "low": {
+      "price": 26310.0,
+      "probability": 0.294
+    }
+  },
+  "news": [
+    {
+      "title": "CPI inflation (Nov)",
+      "instant": "2026-12-10T08:30:00-05:00",
+      "time_ny": "08:30",
+      "impact": "high"
+    },
+    {
+      "title": "Initial jobless claims",
+      "instant": "2026-12-10T08:30:00-05:00",
+      "time_ny": "08:30",
+      "impact": "medium"
+    }
+  ],
+  "live_count": 10,
+  "forecast_id": "cecaa40e608151f7843b5cd0636d98e06d6596c37ac5240e0c8bf93016092cb1"
+}
