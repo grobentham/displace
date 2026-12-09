@@ -2,6 +2,98 @@
  "version": 2,
  "editions": [
   {
+   "date": "2026-12-10",
+   "opensAt": "2026-12-10T07:00+08:00",
+   "generatedAt": "2026-12-10T06:44:38+08:00",
+   "updates": [
+    {
+     "id": "20261209-fomc-rate-decision-projections-dot-plot",
+     "title": "FOMC rate decision + projections (dot plot)",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "source": "Federal Reserve",
+     "analysis": "The Fed's rate decision came in at 4.25% against a 4.25% forecast, in line with expectations. The previous reading was 4.00%.",
+     "context": "The Fed sets a target range for overnight interest rates. The statement explains the committee's reasoning and any dissent.",
+     "published": "2026-12-10T03:00:00+08:00"
+    },
+    {
+     "title": "Federal Reserve issues FOMC statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "source": "Federal Reserve",
+     "analysis": "The Fed decided to raise its target range to 4% to 4-1/4%.",
+     "context": "The Fed sets a target range for overnight interest rates. The statement explains the committee's reasoning and any dissent.",
+     "published": "2026-12-10T03:00:00+08:00"
+    }
+   ],
+   "upcoming": [
+    {
+     "at": "2026-12-10T21:30+08:00",
+     "title": "CPI inflation (Nov)",
+     "watch": "Compare monthly core and headline inflation. Broad price pressure matters for Fed expectations and Treasury yields.",
+     "source": "BLS",
+     "metric": "core CPI month-on-month",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "forecastSource": "ForexFactory consensus"
+    },
+    {
+     "at": "2026-12-10T21:30+08:00",
+     "title": "Initial jobless claims",
+     "watch": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings.",
+     "source": "Dept. of Labor",
+     "metric": "initial claims",
+     "forecast": "192K",
+     "previous": "181K",
+     "forecastSource": "ForexFactory consensus"
+    }
+   ],
+   "moreReleases": [],
+   "focus": {
+    "title": "CPI inflation",
+    "at": "2026-12-10T21:30+08:00"
+   },
+   "nextFed": "Jan 26–27",
+   "otherCloses": [
+    "At the Tue Dec 8 close, WTI crude $84.21 (up 0.8%)."
+   ],
+   "treasury": {
+    "date": "2026-12-09",
+    "yield": 4.78,
+    "changeBp": -5
+   },
+   "outlook": {
+    "label": "Bullish tilt",
+    "reason": "Both yields fell by at least 3 bp, easing pressure on tech valuations.",
+    "rates": {
+     "date": "2026-12-09",
+     "twoYearBp": -5,
+     "tenYearBp": -9,
+     "twoYearYield": 4.78,
+     "tenYearYield": 4.92
+    },
+    "thresholdBp": 3
+   },
+   "earnings": {
+    "reports": [],
+    "upcoming": [
+     {
+      "symbol": "COST",
+      "title": "Costco",
+      "session": "AMC",
+      "date": "2026-12-10",
+      "confirmed": false,
+      "source": "Nasdaq earnings calendar",
+      "at": "2026-12-11T05:05+08:00",
+      "timeConfirmed": false
+     }
+    ],
+    "sourcesRead": 6,
+    "sourcesTotal": 6
+   },
+   "calendarCovered": true,
+   "feedsChecked": true,
+   "feedIssues": false
+  },
+  {
    "date": "2026-12-09",
    "opensAt": "2026-12-09T07:00+08:00",
    "generatedAt": "2026-12-09T06:41:46+08:00",
@@ -99,45 +191,6 @@
    "feedsChecked": true,
    "feedIssues": false,
    "refreshedAt": "2026-12-10T03:34:31+08:00"
-  },
-  {
-   "date": "2026-12-08",
-   "opensAt": "2026-12-08T07:00+08:00",
-   "generatedAt": "2026-12-08T06:44:41+08:00",
-   "updates": [],
-   "upcoming": [],
-   "moreReleases": [],
-   "focus": null,
-   "nextFed": "Dec 8–9",
-   "otherCloses": [
-    "At the Fri Dec 4 close, the Fed's broad dollar index 124.6 (little changed)."
-   ],
-   "treasury": {
-    "date": "2026-12-07",
-    "yield": 4.79,
-    "changeBp": 0
-   },
-   "outlook": {
-    "label": "Neutral",
-    "reason": "Neither yield moved by the 3 bp needed for a rates tilt.",
-    "rates": {
-     "date": "2026-12-07",
-     "twoYearBp": 0,
-     "tenYearBp": 0,
-     "twoYearYield": 4.79,
-     "tenYearYield": 5.01
-    },
-    "thresholdBp": 3
-   },
-   "earnings": {
-    "reports": [],
-    "upcoming": [],
-    "sourcesRead": 6,
-    "sourcesTotal": 6
-   },
-   "calendarCovered": true,
-   "feedsChecked": true,
-   "feedIssues": false
   }
  ]
 }
