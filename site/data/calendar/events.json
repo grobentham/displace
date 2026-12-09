@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "through": "2027-05-06",
  "events": [
   {
@@ -213,20 +213,6 @@
     "The initial claims reading was the highest since week to Sep 5."
    ],
    "recap": "Jobless claims came in at 203K against a 198K forecast, above expectations. The previous reading was 200K, revised to 202K. 4-week average 198K (previous 196K); Continuing claims 1.76M (previous 1.69M). The initial claims reading was the highest since week to Sep 5."
-  },
-  {
-   "date": "2026-11-24",
-   "time": "10:00",
-   "title": "Consumer confidence (Nov)",
-   "cur": "USD",
-   "impact": "medium",
-   "src": "Conference Board",
-   "note": "",
-   "previous": "91.7",
-   "id": "20261124-consumer-confidence-nov",
-   "metric": "Conference Board consumer confidence index",
-   "forecast": "92.4",
-   "fsrc": "ForexFactory consensus"
   },
   {
    "date": "2026-11-25",

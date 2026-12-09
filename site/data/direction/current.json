@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08T23:17-05:00",
+ "asof": "2026-12-09T01:12-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -4337,6 +4337,339 @@
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
     }
    }
+  },
+  "20261223-durable-goods-orders-nov": {
+   "kind": "durables",
+   "group": "activity",
+   "date": "2026-12-23",
+   "when": "2026-12-23T08:30:00-05:00",
+   "basis": "consensus",
+   "consensus": {
+    "title": "Durable Goods Orders MoM",
+    "forecast": null,
+    "actual": null,
+    "unit": "%",
+    "scale": null
+   },
+   "stage": "pre",
+   "hot": {
+    "gold": {
+     "none": true,
+     "n": 1,
+     "why": "too few tested calls"
+    },
+    "nq": {
+     "none": true,
+     "n": 66,
+     "why": "right less than 55% of the time on unseen releases"
+    },
+    "usd": {
+     "none": true,
+     "n": 130,
+     "why": "not significant after correcting for the number of rules tested"
+    },
+    "y2": {
+     "none": true,
+     "n": 159,
+     "why": "not significant after correcting for the number of rules tested"
+    },
+    "gold2h": {
+     "none": true,
+     "n": 51,
+     "why": "right less than 55% of the time on unseen releases"
+    },
+    "nq2h": {
+     "none": true,
+     "n": 16,
+     "why": "too few tested calls"
+    }
+   },
+   "cool": {
+    "gold": {
+     "none": true,
+     "n": 1,
+     "why": "too few tested calls"
+    },
+    "nq": {
+     "none": true,
+     "n": 66,
+     "why": "right less than 55% of the time on unseen releases"
+    },
+    "usd": {
+     "none": true,
+     "n": 130,
+     "why": "not significant after correcting for the number of rules tested"
+    },
+    "y2": {
+     "none": true,
+     "n": 159,
+     "why": "not significant after correcting for the number of rules tested"
+    },
+    "gold2h": {
+     "none": true,
+     "n": 51,
+     "why": "right less than 55% of the time on unseen releases"
+    },
+    "nq2h": {
+     "none": true,
+     "n": 16,
+     "why": "too few tested calls"
+    }
+   },
+   "hist": {
+    "hot": {
+     "nq": {
+      "dir": "up",
+      "p": 0.673,
+      "n": 55
+     }
+    },
+    "inline": {
+     "nq": {
+      "dir": "up",
+      "p": 0.62,
+      "n": 100
+     },
+     "y2": {
+      "dir": "up",
+      "p": 0.659,
+      "n": 82
+     }
+    },
+    "cool": {}
+   },
+   "move": {
+    "gold": {
+     "pct": 2.17,
+     "lo": 1.4,
+     "hi": 3.58,
+     "normal": 2.26,
+     "mult": 0.962,
+     "pts": 82.6,
+     "n": 166,
+     "proven": false,
+     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
+    },
+    "nq": {
+     "pct": 1.94,
+     "lo": 1.01,
+     "hi": 3.28,
+     "normal": 1.76,
+     "mult": 1.1,
+     "pts": 516.7,
+     "n": 191,
+     "proven": false,
+     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
+    }
+   }
+  },
+  "20261223-pce-inflation-personal-income-and-outlay": {
+   "kind": "pce",
+   "group": "inflation",
+   "date": "2026-12-23",
+   "when": "2026-12-23T08:30:00-05:00",
+   "basis": "consensus",
+   "consensus": {
+    "title": "Core PCE Price Index MoM",
+    "forecast": 0.2,
+    "actual": null,
+    "unit": "%",
+    "scale": null
+   },
+   "stage": "pre",
+   "hot": {
+    "gold": {
+     "none": true,
+     "n": 15,
+     "why": "too few tested calls"
+    },
+    "nq": {
+     "none": true,
+     "n": 1,
+     "why": "too few tested calls"
+    },
+    "usd": {
+     "none": true,
+     "n": 5,
+     "why": "too few tested calls"
+    },
+    "y2": {
+     "none": true,
+     "n": 17,
+     "why": "too few tested calls"
+    },
+    "gold2h": {
+     "none": true,
+     "n": 25,
+     "why": "not significant after correcting for the number of rules tested"
+    },
+    "nq2h": {
+     "none": true,
+     "n": 23,
+     "why": "not significant after correcting for the number of rules tested"
+    }
+   },
+   "cool": {
+    "gold": {
+     "none": true,
+     "n": 15,
+     "why": "too few tested calls"
+    },
+    "nq": {
+     "none": true,
+     "n": 1,
+     "why": "too few tested calls"
+    },
+    "usd": {
+     "none": true,
+     "n": 5,
+     "why": "too few tested calls"
+    },
+    "y2": {
+     "none": true,
+     "n": 17,
+     "why": "too few tested calls"
+    },
+    "gold2h": {
+     "none": true,
+     "n": 25,
+     "why": "not significant after correcting for the number of rules tested"
+    },
+    "nq2h": {
+     "none": true,
+     "n": 23,
+     "why": "not significant after correcting for the number of rules tested"
+    }
+   },
+   "hist": {
+    "hot": {},
+    "inline": {},
+    "cool": {}
+   },
+   "move": {
+    "gold": {
+     "pct": 2.58,
+     "lo": 1.6,
+     "hi": 4.81,
+     "normal": 2.26,
+     "mult": 1.141,
+     "pts": 98.0,
+     "n": 19,
+     "proven": false,
+     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
+    },
+    "nq": {
+     "pct": 2.41,
+     "lo": 1.13,
+     "hi": 3.52,
+     "normal": 1.76,
+     "mult": 1.367,
+     "pts": 642.2,
+     "n": 30,
+     "proven": false,
+     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
+    }
+   }
+  },
+  "20261223-new-home-sales-nov": {
+   "kind": "homes",
+   "group": "housing",
+   "date": "2026-12-23",
+   "when": "2026-12-23T10:00:00-05:00",
+   "basis": "consensus",
+   "consensus": {
+    "title": "New Home Sales",
+    "forecast": null,
+    "actual": null,
+    "unit": null,
+    "scale": "M"
+   },
+   "stage": "pre",
+   "hot": {
+    "gold": {
+     "none": true,
+     "n": 6,
+     "why": "too few tested calls"
+    },
+    "nq": {
+     "none": true,
+     "n": 3,
+     "why": "too few tested calls"
+    },
+    "usd": {
+     "none": true,
+     "n": 20,
+     "why": "too few tested calls"
+    },
+    "y2": {
+     "none": true,
+     "n": 5,
+     "why": "too few tested calls"
+    }
+   },
+   "cool": {
+    "gold": {
+     "none": true,
+     "n": 6,
+     "why": "too few tested calls"
+    },
+    "nq": {
+     "none": true,
+     "n": 3,
+     "why": "too few tested calls"
+    },
+    "usd": {
+     "none": true,
+     "n": 20,
+     "why": "too few tested calls"
+    },
+    "y2": {
+     "none": true,
+     "n": 5,
+     "why": "too few tested calls"
+    }
+   },
+   "hist": {
+    "hot": {},
+    "inline": {
+     "gold": {
+      "dir": "up",
+      "p": 0.642,
+      "n": 53
+     }
+    },
+    "cool": {
+     "y2": {
+      "dir": "down",
+      "p": 0.615,
+      "n": 52
+     }
+    }
+   },
+   "move": {
+    "gold": {
+     "pct": 2.19,
+     "lo": 1.36,
+     "hi": 4.32,
+     "normal": 2.26,
+     "mult": 0.972,
+     "pts": 83.5,
+     "n": 171,
+     "proven": false,
+     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
+    },
+    "nq": {
+     "pct": 1.83,
+     "lo": 0.87,
+     "hi": 3.04,
+     "normal": 1.76,
+     "mult": 1.041,
+     "pts": 489.0,
+     "n": 187,
+     "proven": false,
+     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
+    }
+   }
   }
  },
  "disclaimer": "Historical current-vintage research, under methodological review. No event rule is prospectively validated. Release-window movements can begin before the actual surprise is known; no trading recommendations.",
@@ -4352,7 +4685,7 @@
   ]
  },
  "moves": {
-  "asof": "2026-12-08",
+  "asof": "2026-12-09",
   "markets": {
    "gold": {
     "baseline": 2.258,
@@ -5017,6 +5350,6 @@
  "log": [
   "tv: 3 month(s) refreshed, 3604 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 2s; proven: labor:y2"
+  "model: fit in 3s; proven: labor:y2"
  ]
 }
