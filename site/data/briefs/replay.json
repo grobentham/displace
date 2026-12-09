@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "id": "20261209-fomc-rate-decision-projections-dot-plot",
+      "title": "FOMC rate decision + projections (dot plot)",
+      "at": "2026-12-09T14:00:00-05:00",
+      "start": 1796841000,
+      "end": 1796850000
+    },
+    {
       "id": "20261204-non-farm-payrolls-employment-situation-n",
       "title": "Non-farm payrolls · Employment situation (Nov)",
       "at": "2026-12-04T08:30:00-05:00",
