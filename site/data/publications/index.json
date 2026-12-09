@@ -2,6 +2,14 @@
   "version": 1,
   "reports": [
     {
+      "id": "daily-2026-12-09",
+      "kind": "daily",
+      "title": "Daily financial intelligence — 2026-12-09",
+      "generated_at": "2026-12-09T12:50:00+00:00",
+      "sha256": "0dfb14d07e5c0622262eb757274c6f317f8fb1d89a887f593d7e531b26ef5538",
+      "path": "reports/daily-2026-12-09.json"
+    },
+    {
       "id": "signal-c668aa9fc521a16dc61a5394134122d0878be678133be2d4fe7ebda3652fb3bf",
       "kind": "signal",
       "title": "Weak risk appetite proxy — activated",
