@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "id": "20261210-cpi-inflation-nov",
+      "title": "CPI inflation (Nov)",
+      "at": "2026-12-10T08:30:00-05:00",
+      "start": 1796907600,
+      "end": 1796916600
+    },
+    {
       "id": "20261209-fomc-rate-decision-projections-dot-plot",
       "title": "FOMC rate decision + projections (dot plot)",
       "at": "2026-12-09T14:00:00-05:00",
