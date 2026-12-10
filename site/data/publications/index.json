@@ -2,6 +2,14 @@
   "version": 1,
   "reports": [
     {
+      "id": "daily-2026-12-10",
+      "kind": "daily",
+      "title": "Daily financial intelligence — 2026-12-10",
+      "generated_at": "2026-12-10T12:50:04+00:00",
+      "sha256": "2b2d17c3d6eb353b8c8b55af96b098a86489b21037907ed246c425ec25b148d6",
+      "path": "reports/daily-2026-12-10.json"
+    },
+    {
       "id": "signal-8b965fcc1e9a528db36e3812fd5217fb16a9bd50bcb3ca05318376a21d8c8a32",
       "kind": "signal",
       "title": "Elevated credit stress — severity changed",
