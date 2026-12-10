@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10T00:08-05:00",
+ "asof": "2026-12-10T00:52-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -3710,12 +3710,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.69,
-     "lo": 1.42,
-     "hi": 4.42,
-     "normal": 2.26,
+     "pct": 2.8,
+     "lo": 1.47,
+     "hi": 4.59,
+     "normal": 2.35,
      "mult": 1.193,
-     "pts": 102.5,
+     "pts": 106.4,
      "n": 164,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3824,12 +3824,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.32,
-     "lo": 1.27,
-     "hi": 4.35,
-     "normal": 2.26,
+     "pct": 2.41,
+     "lo": 1.32,
+     "hi": 4.51,
+     "normal": 2.35,
      "mult": 1.029,
-     "pts": 88.4,
+     "pts": 91.7,
      "n": 838,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3944,12 +3944,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.12,
-     "lo": 1.44,
-     "hi": 4.81,
-     "normal": 2.26,
+     "pct": 2.21,
+     "lo": 1.49,
+     "hi": 4.99,
+     "normal": 2.35,
      "mult": 0.941,
-     "pts": 80.8,
+     "pts": 83.9,
      "n": 128,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4058,12 +4058,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.29,
-     "lo": 1.42,
-     "hi": 3.65,
-     "normal": 2.26,
+     "pct": 2.38,
+     "lo": 1.47,
+     "hi": 3.79,
+     "normal": 2.35,
      "mult": 1.016,
-     "pts": 87.3,
+     "pts": 90.6,
      "n": 159,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4172,12 +4172,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.32,
-     "lo": 1.27,
-     "hi": 4.35,
-     "normal": 2.26,
+     "pct": 2.41,
+     "lo": 1.32,
+     "hi": 4.51,
+     "normal": 2.35,
      "mult": 1.029,
-     "pts": 88.4,
+     "pts": 91.7,
      "n": 838,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4292,12 +4292,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.28,
-     "lo": 1.54,
-     "hi": 4.65,
-     "normal": 2.26,
+     "pct": 2.37,
+     "lo": 1.6,
+     "hi": 4.83,
+     "normal": 2.35,
      "mult": 1.01,
-     "pts": 86.8,
+     "pts": 90.0,
      "n": 92,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4417,12 +4417,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.17,
-     "lo": 1.4,
-     "hi": 3.58,
-     "normal": 2.26,
+     "pct": 2.26,
+     "lo": 1.45,
+     "hi": 3.72,
+     "normal": 2.35,
      "mult": 0.962,
-     "pts": 82.6,
+     "pts": 85.8,
      "n": 166,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4525,12 +4525,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.58,
-     "lo": 1.6,
-     "hi": 4.81,
-     "normal": 2.26,
+     "pct": 2.68,
+     "lo": 1.66,
+     "hi": 5.0,
+     "normal": 2.35,
      "mult": 1.141,
-     "pts": 98.0,
+     "pts": 101.7,
      "n": 19,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4625,12 +4625,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.19,
-     "lo": 1.36,
-     "hi": 4.32,
-     "normal": 2.26,
+     "pct": 2.28,
+     "lo": 1.41,
+     "hi": 4.49,
+     "normal": 2.35,
      "mult": 0.972,
-     "pts": 83.5,
+     "pts": 86.7,
      "n": 171,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4739,12 +4739,12 @@
    },
    "move": {
     "gold": {
-     "pct": 2.32,
-     "lo": 1.27,
-     "hi": 4.35,
-     "normal": 2.26,
+     "pct": 2.41,
+     "lo": 1.32,
+     "hi": 4.51,
+     "normal": 2.35,
      "mult": 1.029,
-     "pts": 88.4,
+     "pts": 91.7,
      "n": 838,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4779,8 +4779,8 @@
   "asof": "2026-12-10",
   "markets": {
    "gold": {
-    "baseline": 2.258,
-    "close": 3804.800048828125,
+    "baseline": 2.345,
+    "close": 3801.800048828125,
     "asof": "2026-12-09"
    },
    "nq": {
@@ -5441,6 +5441,6 @@
  "log": [
   "tv: 3 month(s) refreshed, 3605 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 2s; proven: labor:y2"
+  "model: fit in 3s; proven: labor:y2"
  ]
 }
