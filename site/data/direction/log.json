@@ -219,6 +219,36 @@
    "evaluation_basis": "release-window historical observation",
    "move": -7.0,
    "hit": false
+  },
+  {
+   "id": "20261210-cpi-inflation-nov",
+   "date": "2026-12-10",
+   "when": "2026-12-10T08:30:00-05:00",
+   "kind": "cpi",
+   "group": "inflation",
+   "asset": "nq",
+   "dir": "up",
+   "p": 0.602,
+   "z": 0.0,
+   "tier": "hist",
+   "logged": "2026-12-10T08:55-05:00",
+   "eligible": false,
+   "evaluation_basis": "release-window historical observation"
+  },
+  {
+   "id": "20261210-cpi-inflation-nov",
+   "date": "2026-12-10",
+   "when": "2026-12-10T08:30:00-05:00",
+   "kind": "cpi",
+   "group": "inflation",
+   "asset": "nq2h",
+   "dir": "up",
+   "p": 0.722,
+   "z": 0.0,
+   "tier": "hist",
+   "logged": "2026-12-10T08:55-05:00",
+   "eligible": false,
+   "evaluation_basis": "release-window historical observation"
   }
  ]
 }

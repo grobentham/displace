@@ -1,23 +1,31 @@
 {
  "date": "2026-12-10",
- "asof": "2026-12-10T07:48-05:00",
+ "asof": "2026-12-10T08:53-05:00",
  "headline": "CPI inflation at 08:30 NY, plus 1 more",
  "overnight": "At the Wed Dec 9 close, the 10-year Treasury yield was 4.92% (down 9 bp), the 2-year 4.78% (down 5 bp), the Fed's broad dollar index 124.6 (little changed) and WTI crude $84.21 (up 0.8%).",
  "overnightLabel": "Latest close",
  "today": [
   {
    "time": "08:30",
-   "item": "CPI inflation (Nov) · forecast 0.2% · previous 0.3%"
+   "item": "CPI inflation (Nov) · actual 0.2% · forecast 0.2% · previous 0.3%"
   },
   {
    "time": "08:30",
-   "item": "Initial jobless claims · forecast 192K · previous 181K"
+   "item": "Initial jobless claims · actual 193K · forecast 192K · previous 181K"
   }
  ],
  "recent": [
   {
    "title": "FOMC rate decision + projections (dot plot)",
    "line": "The Fed's rate decision came in at 4.25% against a 4.25% forecast, in line with expectations. The previous reading was 4.00%."
+  },
+  {
+   "title": "CPI inflation (Nov)",
+   "line": "Core CPI came in at 0.2% against a 0.2% forecast, in line with expectations. The previous reading was 0.3%. CPI m/m -0.1% (previous 0.4%); Core CPI y/y 2.9% (previous 2.6%); CPI y/y 3.7% (previous 3.7%)."
+  },
+  {
+   "title": "Initial jobless claims",
+   "line": "Jobless claims came in at 193K against a 192K forecast, above expectations. The previous reading was 181K. 4-week average 192K (previous 194K); Continuing claims 1.66M (previous 1.71M). That's lower than 98% of readings over the past five years."
   }
  ],
  "focus": "CPI inflation: Inflation decides whether the Fed can ease or must stay tight, so a surprise reprices rates, the dollar and stocks quickly. The next Fed decision is Jan 26–27, 48 days away.",

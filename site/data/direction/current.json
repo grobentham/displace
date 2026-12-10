@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10T07:49-05:00",
+ "asof": "2026-12-10T08:55-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -865,7 +865,7 @@
     "historical_candidate": false
    },
    "usd": {
-    "b": 0.0761,
+    "b": 0.0762,
     "k": 0.0,
     "n": 376,
     "since": "2011-01-14",
@@ -1157,7 +1157,7 @@
     "historical_candidate": false
    },
    "usd": {
-    "b": 0.1688,
+    "b": 0.1689,
     "k": 0.85,
     "n": 1179,
     "since": "2011-01-03",
@@ -1181,7 +1181,7 @@
     "historical_candidate": false
    },
    "y2": {
-    "b": 0.2433,
+    "b": 0.2434,
     "k": 0.8,
     "n": 941,
     "since": "2011-01-05",
@@ -1229,7 +1229,7 @@
     "historical_candidate": false
    },
    "nq2h": {
-    "b": -0.1247,
+    "b": -0.1246,
     "k": 0.05,
     "n": 183,
     "since": "2024-07-01",
@@ -1514,7 +1514,7 @@
    "calls": 0,
    "hits": 0,
    "open": 0,
-   "historicalOnly": 13,
+   "historicalOnly": 15,
    "byAsset": {},
    "recent": []
   }
@@ -2157,9 +2157,9 @@
       "med": -0.461
      },
      "inline": {
-      "n": 9,
-      "up": 0.444,
-      "med": -0.002
+      "n": 10,
+      "up": 0.4,
+      "med": -0.108
      },
      "cool": {
       "n": 1,
@@ -2191,9 +2191,9 @@
       "med": -0.012
      },
      "inline": {
-      "n": 9,
-      "up": 0.222,
-      "med": -0.062
+      "n": 10,
+      "up": 0.2,
+      "med": -0.08
      },
      "cool": {
       "n": 1,
@@ -3612,12 +3612,14 @@
    "consensus": {
     "title": "Core Inflation Rate MoM",
     "forecast": 0.2,
-    "actual": null,
+    "actual": 0.2,
     "unit": "%",
     "scale": null
    },
-   "stage": "pre",
-   "hot": {
+   "stage": "post",
+   "z": 0.0,
+   "bin": "inline",
+   "calls": {
     "gold": {
      "none": true,
      "n": 15,
@@ -3638,42 +3640,18 @@
      "n": 17,
      "why": "too few tested calls"
     },
-    "gold2h": {
+    "gold15m": {
      "none": true,
-     "n": 25,
-     "why": "not significant after correcting for the number of rules tested"
-    },
-    "nq2h": {
-     "none": true,
-     "n": 23,
-     "why": "not significant after correcting for the number of rules tested"
-    }
-   },
-   "cool": {
-    "gold": {
-     "none": true,
-     "n": 15,
-     "why": "too few tested calls"
-    },
-    "nq": {
-     "none": true,
-     "n": 1,
-     "why": "too few tested calls"
-    },
-    "usd": {
-     "none": true,
-     "n": 5,
-     "why": "too few tested calls"
-    },
-    "y2": {
-     "none": true,
-     "n": 17,
-     "why": "too few tested calls"
+     "why": "the first 15m have passed"
     },
     "gold2h": {
      "none": true,
      "n": 25,
      "why": "not significant after correcting for the number of rules tested"
+    },
+    "nq15m": {
+     "none": true,
+     "why": "the first 15m have passed"
     },
     "nq2h": {
      "none": true,
@@ -3682,30 +3660,15 @@
     }
    },
    "hist": {
-    "hot": {},
-    "inline": {
-     "nq": {
-      "dir": "up",
-      "p": 0.602,
-      "n": 88
-     },
-     "nq2h": {
-      "dir": "up",
-      "p": 0.722,
-      "n": 18
-     }
+    "nq": {
+     "dir": "up",
+     "p": 0.602,
+     "n": 88
     },
-    "cool": {
-     "usd": {
-      "dir": "down",
-      "p": 0.733,
-      "n": 45
-     },
-     "y2": {
-      "dir": "down",
-      "p": 0.667,
-      "n": 36
-     }
+    "nq2h": {
+     "dir": "up",
+     "p": 0.722,
+     "n": 18
     }
    },
    "move": {
@@ -3742,12 +3705,14 @@
    "consensus": {
     "title": "Initial Jobless Claims",
     "forecast": 191.0,
-    "actual": null,
+    "actual": 193.0,
     "unit": null,
     "scale": "K"
    },
-   "stage": "pre",
-   "hot": {
+   "stage": "post",
+   "z": -0.15,
+   "bin": "inline",
+   "calls": {
     "gold": {
      "none": true,
      "n": 150,
@@ -3768,10 +3733,18 @@
      "n": 377,
      "why": "Historical candidate; qualification suspended pending point-in-time and prospective validation"
     },
+    "gold15m": {
+     "none": true,
+     "why": "the first 15m have passed"
+    },
     "gold2h": {
      "none": true,
      "n": 25,
      "why": "right less than 55% of the time on unseen releases"
+    },
+    "nq15m": {
+     "none": true,
+     "why": "the first 15m have passed"
     },
     "nq2h": {
      "none": true,
@@ -3779,49 +3752,7 @@
      "why": "too few tested calls"
     }
    },
-   "cool": {
-    "gold": {
-     "none": true,
-     "n": 150,
-     "why": "right less than 55% of the time on unseen releases"
-    },
-    "nq": {
-     "none": true,
-     "n": 16,
-     "why": "too few tested calls"
-    },
-    "usd": {
-     "none": true,
-     "n": 176,
-     "why": "not significant after correcting for the number of rules tested"
-    },
-    "y2": {
-     "none": true,
-     "n": 377,
-     "why": "Historical candidate; qualification suspended pending point-in-time and prospective validation"
-    },
-    "gold2h": {
-     "none": true,
-     "n": 25,
-     "why": "right less than 55% of the time on unseen releases"
-    },
-    "nq2h": {
-     "none": true,
-     "n": 5,
-     "why": "too few tested calls"
-    }
-   },
-   "hist": {
-    "hot": {
-     "nq2h": {
-      "dir": "down",
-      "p": 0.714,
-      "n": 35
-     }
-    },
-    "inline": {},
-    "cool": {}
-   },
+   "hist": {},
    "move": {
     "gold": {
      "pct": 2.41,
@@ -5439,8 +5370,8 @@
   }
  },
  "log": [
-  "tv: 3 month(s) refreshed, 3605 releases with a consensus surprise",
+  "tv: 3 month(s) refreshed, 3607 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 2s; proven: labor:y2"
+  "model: fit in 3s; proven: labor:y2"
  ]
 }

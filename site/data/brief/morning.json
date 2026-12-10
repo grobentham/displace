@@ -7,6 +7,24 @@
    "generatedAt": "2026-12-10T06:44:38+08:00",
    "updates": [
     {
+     "id": "20261210-cpi-inflation-nov",
+     "title": "CPI inflation (Nov)",
+     "url": "https://data.bls.gov/timeseries/CUSR0000SA0L1E",
+     "source": "BLS",
+     "analysis": "Core CPI came in at 0.2% against a 0.2% forecast, in line with expectations. The previous reading was 0.3%. CPI m/m -0.1% (previous 0.4%); Core CPI y/y 2.9% (previous 2.6%); CPI y/y 3.7% (previous 3.7%).",
+     "context": "Core CPI excludes food and energy. Comparing it with headline CPI helps identify where prices changed.",
+     "published": "2026-12-10T21:30:00+08:00"
+    },
+    {
+     "id": "20261210-initial-jobless-claims",
+     "title": "Initial jobless claims",
+     "url": "https://alfred.stlouisfed.org/series?seid=ICSA&vintage_date=2026-12-10",
+     "source": "Dept. of Labor",
+     "analysis": "Jobless claims came in at 193K against a 192K forecast, above expectations. The previous reading was 181K. 4-week average 192K (previous 194K); Continuing claims 1.66M (previous 1.71M). That's lower than 98% of readings over the past five years.",
+     "context": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings.",
+     "published": "2026-12-10T21:30:00+08:00"
+    },
+    {
      "id": "20261209-fomc-rate-decision-projections-dot-plot",
      "title": "FOMC rate decision + projections (dot plot)",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -30,10 +48,29 @@
      "title": "CPI inflation (Nov)",
      "watch": "Compare monthly core and headline inflation. Broad price pressure matters for Fed expectations and Treasury yields.",
      "source": "BLS",
+     "url": "https://data.bls.gov/timeseries/CUSR0000SA0L1E",
      "metric": "core CPI month-on-month",
      "forecast": "0.2%",
      "previous": "0.3%",
-     "forecastSource": "ForexFactory consensus"
+     "forecastSource": "ForexFactory consensus",
+     "actual": "0.2%",
+     "components": [
+      {
+       "label": "CPI m/m",
+       "actual": "-0.1%",
+       "previous": "0.4%"
+      },
+      {
+       "label": "Core CPI y/y",
+       "actual": "2.9%",
+       "previous": "2.6%"
+      },
+      {
+       "label": "CPI y/y",
+       "actual": "3.7%",
+       "previous": "3.7%"
+      }
+     ]
     },
     {
      "at": "2026-12-10T21:30+08:00",
@@ -43,14 +80,24 @@
      "metric": "initial claims",
      "forecast": "192K",
      "previous": "181K",
-     "forecastSource": "ForexFactory consensus"
+     "forecastSource": "ForexFactory consensus",
+     "actual": "193K",
+     "components": [
+      {
+       "label": "4-week average",
+       "actual": "192K",
+       "previous": "194K"
+      },
+      {
+       "label": "Continuing claims",
+       "actual": "1.66M",
+       "previous": "1.71M"
+      }
+     ]
     }
    ],
    "moreReleases": [],
-   "focus": {
-    "title": "CPI inflation",
-    "at": "2026-12-10T21:30+08:00"
-   },
+   "focus": null,
    "nextFed": "Jan 26–27",
    "otherCloses": [
     "At the Tue Dec 8 close, WTI crude $84.21 (up 0.8%)."
@@ -91,7 +138,8 @@
    },
    "calendarCovered": true,
    "feedsChecked": true,
-   "feedIssues": false
+   "feedIssues": false,
+   "refreshedAt": "2026-12-10T21:55:00+08:00"
   },
   {
    "date": "2026-12-09",

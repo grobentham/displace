@@ -709,11 +709,23 @@
    "components": [
     {
      "label": "Core CPI m/m",
+     "actual": "0.2%",
      "previous": "0.3%"
     },
     {
      "label": "CPI m/m",
+     "actual": "-0.1%",
      "previous": "0.4%"
+    },
+    {
+     "label": "Core CPI y/y",
+     "actual": "2.9%",
+     "previous": "2.6%"
+    },
+    {
+     "label": "CPI y/y",
+     "actual": "3.7%",
+     "previous": "3.7%"
     }
    ],
    "brief": {
@@ -721,7 +733,16 @@
     "context": "The previous reading was 0.3%. Inflation decides whether the Fed can ease or must stay tight, so a surprise reprices rates, the dollar and stocks quickly. The next Fed decision is Dec 8–9."
    },
    "forecast": "0.2%",
-   "fsrc": "ForexFactory consensus"
+   "fsrc": "ForexFactory consensus",
+   "actual": "0.2%",
+   "provenance": {
+    "via": "BLS",
+    "series": "CUSR0000SA0L1E",
+    "asof": "2026-12-10",
+    "url": "https://data.bls.gov/timeseries/CUSR0000SA0L1E"
+   },
+   "facts": [],
+   "recap": "Core CPI came in at 0.2% against a 0.2% forecast, in line with expectations. The previous reading was 0.3%. CPI m/m -0.1% (previous 0.4%); Core CPI y/y 2.9% (previous 2.6%); CPI y/y 3.7% (previous 3.7%)."
   },
   {
    "date": "2026-12-10",
@@ -737,19 +758,32 @@
    "components": [
     {
      "label": "Initial claims",
+     "actual": "193K",
      "previous": "181K"
     },
     {
      "label": "4-week average",
+     "actual": "192K",
      "previous": "194K"
     },
     {
      "label": "Continuing claims",
-     "previous": "1.73M"
+     "actual": "1.66M",
+     "previous": "1.71M"
     }
    ],
    "forecast": "192K",
-   "fsrc": "ForexFactory consensus"
+   "fsrc": "ForexFactory consensus",
+   "actual": "193K",
+   "provenance": {
+    "via": "ALFRED",
+    "series": "ICSA",
+    "asof": "2026-12-10"
+   },
+   "facts": [
+    "That's lower than 98% of readings over the past five years."
+   ],
+   "recap": "Jobless claims came in at 193K against a 192K forecast, above expectations. The previous reading was 181K. 4-week average 192K (previous 194K); Continuing claims 1.66M (previous 1.71M). That's lower than 98% of readings over the past five years."
   },
   {
    "date": "2026-12-15",
@@ -850,7 +884,8 @@
    "src": "Dept. of Labor",
    "note": "Weekly initial claims for unemployment insurance.",
    "id": "20261217-initial-jobless-claims",
-   "metric": "initial claims"
+   "metric": "initial claims",
+   "previous": "193K"
   },
   {
    "date": "2026-12-18",
@@ -1157,7 +1192,26 @@
    "src": "BLS",
    "note": "Scheduled one hour before the U.S. stock market opens.",
    "id": "20270113-cpi-inflation-dec",
-   "metric": "core CPI month-on-month"
+   "metric": "core CPI month-on-month",
+   "previous": "0.2%",
+   "components": [
+    {
+     "label": "Core CPI m/m",
+     "previous": "0.2%"
+    },
+    {
+     "label": "CPI m/m",
+     "previous": "-0.1%"
+    },
+    {
+     "label": "Core CPI y/y",
+     "previous": "2.9%"
+    },
+    {
+     "label": "CPI y/y",
+     "previous": "3.7%"
+    }
+   ]
   },
   {
    "date": "2027-01-13",
