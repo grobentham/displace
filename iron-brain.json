@@ -1,5 +1,5 @@
 {
- "last_seen": "2026-12-09T03:38:56+00:00",
+ "last_seen": "2026-12-10T03:48:28+00:00",
  "records": {
   "2026-11-25|nq|drive-v2": {
    "date": "2026-11-25",
@@ -566,6 +566,78 @@
     "stage": "stopped"
    },
    "result_seen": "2026-12-08T23:50:12+00:00",
+   "state": "signal"
+  },
+  "2026-12-09|nq|drive-v2": {
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10T03:48:28+00:00",
+   "id": "drive-v2",
+   "lock": {
+    "at": "10:00",
+    "dir": "LONG",
+    "entry": 26870.0,
+    "lockedAt": "2026-12-09 10:13",
+    "stop": 26543.84
+   },
+   "market": "nq",
+   "name": "drive-v2",
+   "result": {
+    "exit": 26543.84,
+    "resolvedAt": "2026-12-09 15:17",
+    "resultPts": -326.16,
+    "stage": "stopped"
+   },
+   "result_seen": "2026-12-10T03:48:28+00:00",
+   "state": "signal"
+  },
+  "2026-12-09|nq|orb-0930": {
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10T03:48:28+00:00",
+   "id": "orb-0930",
+   "lock": {
+    "at": "09:54",
+    "buyStop": 26860.75,
+    "dir": "LONG",
+    "entry": 26860.75,
+    "filledAt": "2026-12-09 10:08",
+    "lockedAt": "2026-12-09 09:56",
+    "sellStop": 26580.25,
+    "stop": 26768.45
+   },
+   "market": "nq",
+   "name": "ORB 09:30 (15-min range)",
+   "result": {
+    "exit": 26768.45,
+    "resolvedAt": "2026-12-09 10:43",
+    "resultPts": -92.3,
+    "stage": "stopped"
+   },
+   "result_seen": "2026-12-10T03:48:28+00:00",
+   "state": "signal"
+  },
+  "2026-12-09|nq|orb-prop": {
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10T03:48:28+00:00",
+   "id": "orb-prop",
+   "lock": {
+    "at": "10:00",
+    "buyStop": 26891.75,
+    "dir": "LONG",
+    "entry": 26891.75,
+    "filledAt": "2026-12-09 11:12",
+    "lockedAt": "2026-12-09 10:13",
+    "sellStop": 26580.5,
+    "stop": 26736.12
+   },
+   "market": "nq",
+   "name": "orb-prop",
+   "result": {
+    "exit": 26736.12,
+    "resolvedAt": "2026-12-09 12:16",
+    "resultPts": -155.62,
+    "stage": "stopped"
+   },
+   "result_seen": "2026-12-10T03:48:28+00:00",
    "state": "signal"
   }
  },
