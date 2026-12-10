@@ -74,7 +74,7 @@
     {
       "id": "D-STRESS",
       "name": "Financial stress",
-      "score": 70.96,
+      "score": 55.86,
       "status": "available",
       "components": [
         {
@@ -83,11 +83,11 @@
           "frequency": "weekly",
           "sign": 1,
           "source": "https://fred.stlouisfed.org/series/NFCI",
-          "score": 54.23,
+          "score": 49.04,
           "status": "available",
-          "observation_date": "2026-11-27",
-          "value": -0.407,
-          "age_days": 13,
+          "observation_date": "2026-12-04",
+          "value": -0.422,
+          "age_days": 6,
           "history_n": 260
         },
         {
@@ -96,11 +96,11 @@
           "frequency": "weekly",
           "sign": 1,
           "source": "https://fred.stlouisfed.org/series/STLFSI4",
-          "score": 87.69,
+          "score": 62.69,
           "status": "available",
-          "observation_date": "2026-11-27",
-          "value": -0.143,
-          "age_days": 13,
+          "observation_date": "2026-12-04",
+          "value": -0.4519,
+          "age_days": 6,
           "history_n": 260
         }
       ]
@@ -108,7 +108,7 @@
     {
       "id": "D-LIQUIDITY",
       "name": "Monetary conditions proxy (easier = higher)",
-      "score": 34.94,
+      "score": 35.08,
       "status": "available",
       "components": [
         {
@@ -117,11 +117,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/DFII10",
-          "score": 1.07,
+          "score": 1.39,
           "status": "available",
-          "observation_date": "2026-12-07",
-          "value": 2.89,
-          "age_days": 3,
+          "observation_date": "2026-12-08",
+          "value": 2.88,
+          "age_days": 2,
           "history_n": 1260
         },
         {
@@ -130,11 +130,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/DFF",
-          "score": 68.81,
+          "score": 68.77,
           "status": "available",
-          "observation_date": "2026-12-07",
+          "observation_date": "2026-12-08",
           "value": 3.89,
-          "age_days": 3,
+          "age_days": 2,
           "history_n": 1260
         }
       ]
@@ -142,7 +142,7 @@
     {
       "id": "D-RISK",
       "name": "Risk appetite proxy (VIX, inverted)",
-      "score": 19.84,
+      "score": 24.68,
       "status": "available",
       "components": [
         {
@@ -151,11 +151,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/VIXCLS",
-          "score": 19.84,
+          "score": 24.68,
           "status": "available",
-          "observation_date": "2026-12-07",
-          "value": 23.26,
-          "age_days": 3,
+          "observation_date": "2026-12-08",
+          "value": 21.83,
+          "age_days": 2,
           "history_n": 1260
         }
       ]
@@ -163,7 +163,7 @@
     {
       "id": "D-CREDIT",
       "name": "Credit stress",
-      "score": 91.03,
+      "score": 89.56,
       "status": "available",
       "components": [
         {
@@ -173,11 +173,11 @@
           "sign": 1,
           "window": 750,
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "score": 95.93,
+          "score": 95.53,
           "status": "available",
-          "observation_date": "2026-12-07",
-          "value": 3.63,
-          "age_days": 3,
+          "observation_date": "2026-12-08",
+          "value": 3.6,
+          "age_days": 2,
           "history_n": 750
         },
         {
@@ -187,11 +187,11 @@
           "sign": 1,
           "window": 750,
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-          "score": 86.13,
+          "score": 83.6,
           "status": "available",
-          "observation_date": "2026-12-07",
-          "value": 0.96,
-          "age_days": 3,
+          "observation_date": "2026-12-08",
+          "value": 0.95,
+          "age_days": 2,
           "history_n": 750
         }
       ]
