@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "through": "2027-05-06",
  "events": [
   {
@@ -410,16 +410,6 @@
    "facts": [
     "The new home sales reading was the highest since Dec 2025."
    ]
-  },
-  {
-   "date": "2026-11-25",
-   "time": "14:00",
-   "title": "Beige Book",
-   "cur": "USD",
-   "impact": "medium",
-   "src": "Federal Reserve",
-   "note": "",
-   "id": "20261125-beige-book"
   },
   {
    "date": "2026-11-26",

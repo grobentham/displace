@@ -1,57 +1,57 @@
 {
- "lastRun": "2026-12-09T23:40-05:00",
+ "lastRun": "2026-12-10T00:07-05:00",
  "source": "public FRED and agency data",
  "fredCalls": 75,
  "fred": true,
  "sources": {
   "fred": {
    "state": "available",
-   "checkedAt": "2026-12-09T23:40-05:00",
-   "lastSuccessAt": "2026-12-09T23:40-05:00"
+   "checkedAt": "2026-12-10T00:07-05:00",
+   "lastSuccessAt": "2026-12-10T00:07-05:00"
   },
   "alfred": {
    "state": "available",
-   "checkedAt": "2026-12-09T23:40-05:00",
-   "lastSuccessAt": "2026-12-09T23:40-05:00"
+   "checkedAt": "2026-12-10T00:07-05:00",
+   "lastSuccessAt": "2026-12-10T00:07-05:00"
   },
   "bls": {
    "state": "available",
-   "checkedAt": "2026-12-09T23:40-05:00",
-   "lastSuccessAt": "2026-12-09T23:40-05:00"
+   "checkedAt": "2026-12-10T00:07-05:00",
+   "lastSuccessAt": "2026-12-10T00:07-05:00"
   },
   "bea": {
    "state": "partial",
-   "checkedAt": "2026-12-09T23:40-05:00",
-   "lastSuccessAt": "2026-12-09T23:40-05:00"
+   "checkedAt": "2026-12-10T00:07-05:00",
+   "lastSuccessAt": "2026-12-10T00:07-05:00"
   },
   "census": {
    "state": "available",
-   "checkedAt": "2026-12-09T23:40-05:00",
-   "lastSuccessAt": "2026-12-09T23:40-05:00"
+   "checkedAt": "2026-12-10T00:07-05:00",
+   "lastSuccessAt": "2026-12-10T00:07-05:00"
   },
   "treasury": {
    "state": "available",
-   "checkedAt": "2026-12-09T23:40-05:00",
-   "lastSuccessAt": "2026-12-09T23:40-05:00"
+   "checkedAt": "2026-12-10T00:07-05:00",
+   "lastSuccessAt": "2026-12-10T00:07-05:00"
   },
   "nyFed": {
    "state": "available",
-   "checkedAt": "2026-12-09T23:40-05:00",
-   "lastSuccessAt": "2026-12-09T23:40-05:00"
+   "checkedAt": "2026-12-10T00:07-05:00",
+   "lastSuccessAt": "2026-12-10T00:07-05:00"
   },
   "fedStatements": {
    "state": "available",
-   "checkedAt": "2026-12-09T23:40-05:00",
-   "lastSuccessAt": "2026-12-09T23:40-05:00"
+   "checkedAt": "2026-12-10T00:07-05:00",
+   "lastSuccessAt": "2026-12-10T00:07-05:00"
   },
   "nasdaqCalendar": {
    "state": "available",
-   "checkedAt": "2026-12-09T23:40-05:00",
-   "lastSuccessAt": "2026-12-09T23:40-05:00"
+   "checkedAt": "2026-12-10T00:07-05:00",
+   "lastSuccessAt": "2026-12-10T00:07-05:00"
   }
  },
  "freshness": {
-  "calendarUpdatedOn": "2026-12-09",
+  "calendarUpdatedOn": "2026-12-10",
   "latestActual": {
    "title": "FOMC rate decision + projections (dot plot)",
    "date": "2026-12-09"
@@ -71,12 +71,14 @@
  },
  "fredErrors": 0,
  "calendarThrough": "2027-04-29",
- "events": 109,
- "upcoming": 86,
+ "events": 108,
+ "upcoming": 84,
  "warnings": [],
  "log": [
-  "engine run 2026-12-09T23:40-05:00 using public FRED and agency data",
+  "engine run 2026-12-10T00:07-05:00 using public FRED and agency data",
   "calendar: 1 added, 0 removed",
+  "calendar saved",
+  "earnings: 5 dates saved",
   "quality: 29/29 checks passed, 0 held, 0 rejected"
  ]
 }

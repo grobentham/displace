@@ -1,20 +1,8 @@
 {
- "week": "Dec 7–11",
- "asof": "2026-12-09",
- "summary": "3 high-impact releases: FOMC rate decision + projections (Wed), FOMC press conference (Wed), CPI inflation (Thu). The next Fed decision is Jan 26–27, 49 days from today.",
+ "week": "Dec 10–18",
+ "asof": "2026-12-10",
+ "summary": "4 high-impact releases: CPI inflation (Thu), Retail sales (Wed), Bank of England rate decision (Thu), ECB rate decision (Thu). The next Fed decision is Jan 26–27, 48 days from today.",
  "days": [
-  {
-   "d": "Mon Dec 7",
-   "t": "No major US releases scheduled."
-  },
-  {
-   "d": "Tue Dec 8",
-   "t": "No major US releases scheduled."
-  },
-  {
-   "d": "Wed Dec 9",
-   "t": "FOMC rate decision + projections (dot plot) at 14:00 NY (previous 4.00%, forecast 4.25%). The rate decision, statement and press conference can reprice every market at once. FOMC press conference at 14:30 NY."
-  },
   {
    "d": "Thu Dec 10",
    "t": "CPI inflation (Nov) at 08:30 NY (previous 0.3%, forecast 0.2%). Inflation decides whether the Fed can ease or must stay tight, so a surprise reprices rates, the dollar and stocks quickly. Initial jobless claims at 08:30 NY (previous 181K, forecast 192K)."
@@ -22,6 +10,26 @@
   {
    "d": "Fri Dec 11",
    "t": "No major US releases scheduled."
+  },
+  {
+   "d": "Mon Dec 14",
+   "t": "No major US releases scheduled."
+  },
+  {
+   "d": "Tue Dec 15",
+   "t": "PPI producer prices (Nov) at 08:30 NY (previous 0.3%, forecast -0.1%)."
+  },
+  {
+   "d": "Wed Dec 16",
+   "t": "Retail sales (Nov) at 08:30 NY (previous 0.2%). Consumer spending is the biggest part of the US economy, so strong spending can keep rates higher for longer."
+  },
+  {
+   "d": "Thu Dec 17",
+   "t": "Bank of England rate decision at 07:00 NY (previous 4.00%). It moves the pound; the vote split often matters as much as the decision. ECB rate decision at 08:15 NY (previous 2.50%). Initial jobless claims at 08:30 NY."
+  },
+  {
+   "d": "Fri Dec 18",
+   "t": "UMich consumer sentiment, final (Dec) at 10:00 NY (previous 48.0)."
   }
  ]
 }

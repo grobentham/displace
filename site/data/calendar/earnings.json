@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-10",
  "events": [
   {
    "id": "20261202-earn-crm",
@@ -14,19 +14,6 @@
    "session": "AMC",
    "note": "Results scheduled after the U.S. stock market closes. Date confirmed by the company.",
    "url": "https://investor.salesforce.com"
-  },
-  {
-   "id": "20261209-earn-adbe",
-   "date": "2026-12-09",
-   "time": "16:05",
-   "title": "Adobe (ADBE) earnings · quarter ending Nov 2026",
-   "cur": "USD",
-   "impact": "earnings",
-   "src": "Nasdaq earnings calendar",
-   "tier": "notable",
-   "status": "scheduled",
-   "session": "AMC",
-   "note": "Results scheduled after the U.S. stock market closes. Date from the Nasdaq calendar. Check the company's investor relations page for changes."
   },
   {
    "id": "20261209-earn-avgo",
