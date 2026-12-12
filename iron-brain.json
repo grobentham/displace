@@ -1,5 +1,5 @@
 {
- "last_seen": "2026-12-11T09:08:31+00:00",
+ "last_seen": "2026-12-12T06:14:02+00:00",
  "records": {
   "2026-11-25|nq|drive-v2": {
    "date": "2026-11-25",
@@ -698,6 +698,68 @@
    "name": "orb-prop",
    "note": "No trade today: the opening range was too wide.",
    "state": "none"
+  },
+  "2026-12-11|nq|drive-v2": {
+   "date": "2026-12-11",
+   "first_seen": "2026-12-12T06:14:02+00:00",
+   "id": "drive-v2",
+   "lock": {
+    "lockedAt": "2026-12-11 10:13"
+   },
+   "market": "nq",
+   "name": "drive-v2",
+   "note": "No trade today: the setup's conditions weren't met.",
+   "state": "none"
+  },
+  "2026-12-11|nq|orb-0930": {
+   "date": "2026-12-11",
+   "first_seen": "2026-12-12T06:14:02+00:00",
+   "id": "orb-0930",
+   "lock": {
+    "at": "10:00",
+    "buyStop": 26164.5,
+    "dir": "SHORT",
+    "entry": 25964.75,
+    "filledAt": "2026-12-11 10:13",
+    "lockedAt": "2026-12-11 09:58",
+    "sellStop": 25964.75,
+    "stop": 26055.55
+   },
+   "market": "nq",
+   "name": "ORB 09:30 (15-min range)",
+   "result": {
+    "exit": 26055.55,
+    "resolvedAt": "2026-12-11 10:13",
+    "resultPts": -90.8,
+    "stage": "stopped"
+   },
+   "result_seen": "2026-12-12T06:14:02+00:00",
+   "state": "signal"
+  },
+  "2026-12-11|nq|orb-prop": {
+   "date": "2026-12-11",
+   "first_seen": "2026-12-12T06:14:02+00:00",
+   "id": "orb-prop",
+   "lock": {
+    "at": "10:00",
+    "buyStop": 26164.25,
+    "dir": "SHORT",
+    "entry": 25965.0,
+    "filledAt": "2026-12-11 11:12",
+    "lockedAt": "2026-12-11 10:13",
+    "sellStop": 25965.0,
+    "stop": 26064.62
+   },
+   "market": "nq",
+   "name": "orb-prop",
+   "result": {
+    "exit": 26064.62,
+    "resolvedAt": "2026-12-11 11:12",
+    "resultPts": -99.62,
+    "stage": "stopped"
+   },
+   "result_seen": "2026-12-12T06:14:02+00:00",
+   "state": "signal"
   }
  },
  "source": "https://grobentham.github.io/iron-brain/data/desk.json",
