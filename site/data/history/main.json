@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10",
+ "asof": "2026-12-18",
  "series": {
   "cpi": {
    "name": "Core CPI",
@@ -162,12 +162,6 @@
    "metric": "headline retail sales month-on-month",
    "rows": [
     {
-     "period": "Nov 2025",
-     "date": "2026-01-14",
-     "actual": "0.6%",
-     "forecast": "0.4%"
-    },
-    {
      "period": "Dec 2025",
      "date": "2026-02-10",
      "actual": "0.0%",
@@ -232,6 +226,12 @@
      "date": "2026-11-17",
      "actual": "0.2%",
      "forecast": "0.2%"
+    },
+    {
+     "period": "Nov 2026",
+     "date": "2026-12-16",
+     "actual": "0.0%",
+     "forecast": "0.0%"
     }
    ]
   },

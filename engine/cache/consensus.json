@@ -169,5 +169,41 @@
   "seen": "2026-12-06T16:43-05:00",
   "forecast": "192K",
   "last": "2026-12-10T10:23-05:00"
+ },
+ "20261215-ppi-producer-prices-nov": {
+  "kind": "ppi",
+  "date": "2026-12-15",
+  "title": "PPI m/m",
+  "first": "-0.1%",
+  "seen": "2026-12-18T17:23-05:00",
+  "forecast": "-0.1%",
+  "last": "2026-12-18T17:23-05:00"
+ },
+ "20261216-retail-sales-nov": {
+  "kind": "retail",
+  "date": "2026-12-16",
+  "title": "Retail Sales m/m",
+  "first": "0.0%",
+  "seen": "2026-12-18T17:23-05:00",
+  "forecast": "0.0%",
+  "last": "2026-12-18T17:23-05:00"
+ },
+ "20261217-initial-jobless-claims": {
+  "kind": "claims",
+  "date": "2026-12-17",
+  "title": "Unemployment Claims",
+  "first": "195K",
+  "seen": "2026-12-18T17:23-05:00",
+  "forecast": "195K",
+  "last": "2026-12-18T17:23-05:00"
+ },
+ "20261218-umich-consumer-sentiment-final-dec": {
+  "kind": "umich",
+  "date": "2026-12-18",
+  "title": "Revised UoM Consumer Sentiment",
+  "first": "55.8",
+  "seen": "2026-12-18T17:23-05:00",
+  "forecast": "55.8",
+  "last": "2026-12-18T17:23-05:00"
  }
 }

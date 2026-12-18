@@ -1,82 +1,89 @@
 {
- "lastRun": "2026-12-10T10:23-05:00",
- "source": "public FRED and agency data",
- "fredCalls": 75,
- "fred": true,
+ "lastRun": "2026-12-18T17:23-05:00",
+ "source": "direct public agencies",
+ "fredCalls": 23,
+ "fred": false,
  "sources": {
   "fred": {
-   "state": "available",
-   "checkedAt": "2026-12-10T10:23-05:00",
+   "state": "unavailable",
+   "checkedAt": "2026-12-18T17:23-05:00",
    "lastSuccessAt": "2026-12-10T10:23-05:00"
   },
   "alfred": {
    "state": "available",
-   "checkedAt": "2026-12-10T10:23-05:00",
-   "lastSuccessAt": "2026-12-10T10:23-05:00"
+   "checkedAt": "2026-12-18T17:23-05:00",
+   "lastSuccessAt": "2026-12-18T17:23-05:00"
   },
   "bls": {
    "state": "available",
-   "checkedAt": "2026-12-10T10:23-05:00",
-   "lastSuccessAt": "2026-12-10T10:23-05:00"
+   "checkedAt": "2026-12-18T17:23-05:00",
+   "lastSuccessAt": "2026-12-18T17:23-05:00"
   },
   "bea": {
    "state": "partial",
-   "checkedAt": "2026-12-10T10:23-05:00",
-   "lastSuccessAt": "2026-12-10T10:23-05:00"
+   "checkedAt": "2026-12-18T17:23-05:00",
+   "lastSuccessAt": "2026-12-18T17:23-05:00"
   },
   "census": {
-   "state": "available",
-   "checkedAt": "2026-12-10T10:23-05:00",
+   "state": "unavailable",
+   "checkedAt": "2026-12-18T17:23-05:00",
    "lastSuccessAt": "2026-12-10T10:23-05:00"
   },
   "treasury": {
    "state": "available",
-   "checkedAt": "2026-12-10T10:23-05:00",
-   "lastSuccessAt": "2026-12-10T10:23-05:00"
+   "checkedAt": "2026-12-18T17:23-05:00",
+   "lastSuccessAt": "2026-12-18T17:23-05:00"
   },
   "nyFed": {
    "state": "available",
-   "checkedAt": "2026-12-10T10:23-05:00",
-   "lastSuccessAt": "2026-12-10T10:23-05:00"
+   "checkedAt": "2026-12-18T17:23-05:00",
+   "lastSuccessAt": "2026-12-18T17:23-05:00"
   },
   "fedStatements": {
    "state": "available",
-   "checkedAt": "2026-12-10T10:23-05:00",
-   "lastSuccessAt": "2026-12-10T10:23-05:00"
+   "checkedAt": "2026-12-18T17:23-05:00",
+   "lastSuccessAt": "2026-12-18T17:23-05:00"
   },
   "nasdaqCalendar": {
    "state": "available",
-   "checkedAt": "2026-12-10T10:23-05:00",
-   "lastSuccessAt": "2026-12-10T10:23-05:00"
+   "checkedAt": "2026-12-18T17:23-05:00",
+   "lastSuccessAt": "2026-12-18T17:23-05:00"
   }
  },
  "freshness": {
-  "calendarUpdatedOn": "2026-12-10",
+  "calendarUpdatedOn": "2026-12-18",
   "latestActual": {
-   "title": "CPI inflation (Nov)",
-   "date": "2026-12-10"
+   "title": "Initial jobless claims",
+   "date": "2026-12-17"
   },
   "marketDates": {
-   "y2": "2026-12-09",
-   "y10": "2026-12-09",
-   "effr": "2026-12-09"
+   "y2": "2026-12-18",
+   "y10": "2026-12-18",
+   "effr": "2026-12-17"
   }
  },
  "quality": {
   "passed": 29,
-  "total": 29,
+  "total": 33,
   "held": 0,
   "rejected": 0,
   "critical": 0
  },
  "fredErrors": 0,
  "calendarThrough": "2027-04-29",
- "events": 108,
- "upcoming": 84,
+ "events": 104,
+ "upcoming": 77,
  "warnings": [],
  "log": [
-  "engine run 2026-12-10T10:23-05:00 using public FRED and agency data",
-  "calendar: 1 added, 0 removed",
-  "quality: 29/29 checks passed, 0 held, 0 rejected"
+  "Public FRED downloads unavailable; using direct agency sources",
+  "engine run 2026-12-18T17:23-05:00 using direct public agencies",
+  "consensus: 4 forecast(s) filled from ForexFactory",
+  "consensus: 4 forecast(s) filled from TradingView",
+  "actual 20261215-ppi-producer-prices-nov -0.1%",
+  "actual 20261216-retail-sales-nov 0.0%",
+  "actual 20261217-initial-jobless-claims 181K",
+  "calendar saved",
+  "earnings: 2 dates saved",
+  "quality: 29/33 checks passed, 0 held, 0 rejected"
  ]
 }

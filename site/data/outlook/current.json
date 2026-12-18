@@ -1,35 +1,31 @@
 {
- "week": "Dec 10–18",
- "asof": "2026-12-10",
- "summary": "4 high-impact releases: CPI inflation (Thu), Retail sales (Wed), Bank of England rate decision (Thu), ECB rate decision (Thu). The next Fed decision is Jan 26–27, 48 days from today.",
+ "week": "Dec 18–25",
+ "asof": "2026-12-18",
+ "summary": "1 high-impact release: PCE inflation (Wed). The next Fed decision is Jan 26–27, 40 days from today.",
  "days": [
   {
-   "d": "Thu Dec 10",
-   "t": "CPI inflation (Nov) at 08:30 NY (previous 0.3%, forecast 0.2%). Inflation decides whether the Fed can ease or must stay tight, so a surprise reprices rates, the dollar and stocks quickly. Initial jobless claims at 08:30 NY (previous 181K, forecast 192K)."
-  },
-  {
-   "d": "Fri Dec 11",
-   "t": "No major US releases scheduled."
-  },
-  {
-   "d": "Mon Dec 14",
-   "t": "No major US releases scheduled."
-  },
-  {
-   "d": "Tue Dec 15",
-   "t": "PPI producer prices (Nov) at 08:30 NY (previous 0.3%, forecast -0.1%)."
-  },
-  {
-   "d": "Wed Dec 16",
-   "t": "Retail sales (Nov) at 08:30 NY (previous 0.2%). Consumer spending is the biggest part of the US economy, so strong spending can keep rates higher for longer."
-  },
-  {
-   "d": "Thu Dec 17",
-   "t": "Bank of England rate decision at 07:00 NY (previous 4.00%). It moves the pound; the vote split often matters as much as the decision. ECB rate decision at 08:15 NY (previous 2.50%). Initial jobless claims at 08:30 NY (previous 193K)."
-  },
-  {
    "d": "Fri Dec 18",
-   "t": "UMich consumer sentiment, final (Dec) at 10:00 NY (previous 48.0)."
+   "t": "UMich consumer sentiment, final (Dec) at 10:00 NY (previous 48.0, forecast 55.8)."
+  },
+  {
+   "d": "Mon Dec 21",
+   "t": "No major US releases scheduled."
+  },
+  {
+   "d": "Tue Dec 22",
+   "t": "No major US releases scheduled."
+  },
+  {
+   "d": "Wed Dec 23",
+   "t": "Durable goods orders (Nov) at 08:30 NY (previous 0.2%, forecast -0.5%). GDP, third estimate (Q3) at 08:30 NY (previous 2.2%, forecast 4.3%). PCE inflation · Personal income and outlays (Nov) at 08:30 NY (previous 0.3%, forecast 0.2%). PCE is the Fed's preferred inflation gauge, measured against its 2% target. New home sales (Nov) at 10:00 NY (previous 701K, forecast 650K)."
+  },
+  {
+   "d": "Thu Dec 24",
+   "t": "Christmas Eve: shortened session. Initial jobless claims at 08:30 NY (previous 181K)."
+  },
+  {
+   "d": "Fri Dec 25",
+   "t": "Christmas Day: US markets closed."
   }
  ]
 }

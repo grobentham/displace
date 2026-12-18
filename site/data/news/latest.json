@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-10T15:25:01+00:00",
+ "checkedAt": "2026-12-18T22:25:00+00:00",
  "sources": {
   "Federal Reserve": true,
   "European Central Bank": true,
@@ -8,21 +8,72 @@
  "sourceHealth": {
   "Federal Reserve": {
    "state": "available",
-   "checkedAt": "2026-12-10T15:25:01+00:00",
-   "lastSuccessAt": "2026-12-10T15:25:01+00:00"
+   "checkedAt": "2026-12-18T22:25:00+00:00",
+   "lastSuccessAt": "2026-12-18T22:25:00+00:00"
   },
   "European Central Bank": {
    "state": "available",
-   "checkedAt": "2026-12-10T15:25:01+00:00",
-   "lastSuccessAt": "2026-12-10T15:25:01+00:00"
+   "checkedAt": "2026-12-18T22:25:00+00:00",
+   "lastSuccessAt": "2026-12-18T22:25:00+00:00"
   },
   "Bank of England": {
    "state": "available",
-   "checkedAt": "2026-12-10T15:25:01+00:00",
-   "lastSuccessAt": "2026-12-10T15:25:01+00:00"
+   "checkedAt": "2026-12-18T22:25:00+00:00",
+   "lastSuccessAt": "2026-12-18T22:25:00+00:00"
   }
  },
  "items": [
+  {
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "source": "European Central Bank",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "published": "2026-12-18T09:00:00+00:00",
+   "context": "The ECB wage tracker follows negotiated pay, which can move differently from average earnings across the economy.",
+   "analysis": ""
+  },
+  {
+   "id": "20261217-initial-jobless-claims",
+   "title": "Initial jobless claims",
+   "source": "Dept. of Labor",
+   "url": "https://alfred.stlouisfed.org/series?seid=ICSA&vintage_date=2026-12-18",
+   "published": "2026-12-17T13:30:00+00:00",
+   "analysis": "Jobless claims came in at 181K against a 195K forecast, below expectations. The previous reading was 193K, revised to 195K. 4-week average 187K (previous 192K); Continuing claims 1.68M (previous 1.65M). That's lower than 100% of readings over the past five years.",
+   "context": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings."
+  },
+  {
+   "title": "Monetary policy decisions",
+   "source": "European Central Bank",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "published": "2026-12-17T13:15:00+00:00",
+   "context": "The deposit facility rate is a key benchmark for overnight euro-area rates. The statement explains the Governing Council's decision.",
+   "analysis": "The ECB reported a deposit facility rate of 2.75%."
+  },
+  {
+   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+   "source": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "published": "2026-12-17T12:00:00+00:00",
+   "context": "Bank Rate is the UK policy rate. The vote split shows how much agreement there was on the decision.",
+   "analysis": "Bank Rate was maintained at 4%."
+  },
+  {
+   "id": "20261216-retail-sales-nov",
+   "title": "Retail sales (Nov)",
+   "source": "Census Bureau",
+   "url": "https://alfred.stlouisfed.org/series?seid=RSAFS&vintage_date=2026-12-17",
+   "published": "2026-12-16T13:30:00+00:00",
+   "analysis": "Retail sales came in at 0.0% against a 0.0% forecast, in line with expectations. The previous reading was 0.2%, revised to 0.3%. Ex autos m/m 0.0% (previous 0.6%); Retail sales y/y 6.2% (previous 6.9%). It was the fourth monthly increase in a row.",
+   "context": "Retail sales are reported in dollars. Changes can reflect prices as well as the volume of goods sold."
+  },
+  {
+   "id": "20261215-ppi-producer-prices-nov",
+   "title": "PPI producer prices (Nov)",
+   "source": "BLS",
+   "url": "https://alfred.stlouisfed.org/series?seid=PPIFIS&vintage_date=2026-12-16",
+   "published": "2026-12-15T13:30:00+00:00",
+   "analysis": "PPI came in at -0.1% against a -0.1% forecast, in line with expectations. The previous reading was 0.3%, revised to 0.1%. PPI ex food & energy m/m 0.4% (previous 0.0%); PPI final demand y/y 5.7% (previous 6.3%). That's lower than 87% of readings over the past five years.",
+   "context": "PPI tracks prices received by producers. Some components feed into the PCE inflation calculation."
+  },
   {
    "id": "20261210-cpi-inflation-nov",
    "title": "CPI inflation (Nov)",
@@ -86,33 +137,6 @@
    "context": "Job openings and the quits rate capture different aspects of labor demand and workers' willingness to change jobs."
   },
   {
-   "id": "20261125-gdp-second-estimate-q3",
-   "title": "GDP, second estimate (Q3)",
-   "source": "BEA",
-   "url": "https://alfred.stlouisfed.org/series?seid=A191RL1Q225SBEA&vintage_date=2026-11-25",
-   "published": "2026-11-25T13:30:00+00:00",
-   "analysis": "GDP came in at 4.3% against a 3.5% forecast, above expectations. The previous reading was 3.4%. The real GDP, annualized reading was the highest since Q3 2023.",
-   "context": "Headline U.S. GDP growth is annualized. Subsequent estimates add data and may revise the same quarter."
-  },
-  {
-   "id": "20261125-initial-jobless-claims-moved-to-wednesda",
-   "title": "Initial jobless claims (moved to Wednesday for Thanksgiving)",
-   "source": "Dept. of Labor",
-   "url": "https://alfred.stlouisfed.org/series?seid=ICSA&vintage_date=2026-11-25",
-   "published": "2026-11-25T13:30:00+00:00",
-   "analysis": "Jobless claims came in at 189K against a 201K forecast, below expectations. The previous reading was 203K, revised to 202K. 4-week average 196K (previous 198K); Continuing claims 1.70M (previous 1.79M). The initial claims reading was the lowest since week to Jul 18.",
-   "context": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings."
-  },
-  {
-   "id": "20261125-pce-inflation-personal-income-and-outlay",
-   "title": "PCE inflation · Personal income and outlays (Oct)",
-   "source": "BEA",
-   "url": "https://alfred.stlouisfed.org/series?seid=PCEPILFE&vintage_date=2026-11-25",
-   "published": "2026-11-25T13:30:00+00:00",
-   "analysis": "Core PCE came in at 0.3% against a 0.3% forecast, in line with expectations. The previous reading was 0.3%. PCE m/m 0.3% (previous 0.5%); Core PCE y/y 3.3% (previous 3.1%); Personal spending m/m 0.3% (previous 0.6%).",
-   "context": "The Fed measures its inflation target using headline PCE. Core PCE helps identify the underlying trend."
-  },
-  {
    "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
    "source": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
@@ -143,14 +167,6 @@
    "published": "2026-11-04T00:00:00+00:00",
    "context": "The ECB wage tracker follows negotiated pay, which can move differently from average earnings across the economy.",
    "analysis": ""
-  },
-  {
-   "title": "Federal Reserve issues FOMC statement",
-   "source": "Federal Reserve",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-   "published": "2026-10-28T18:00:00+00:00",
-   "context": "The Fed sets a target range for overnight interest rates. The statement explains the committee's reasoning and any dissent.",
-   "analysis": "The Fed decided to maintain its target range at 3-3/4% to 4%."
   }
  ]
 }

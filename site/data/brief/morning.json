@@ -2,6 +2,77 @@
  "version": 2,
  "editions": [
   {
+   "date": "2026-12-18",
+   "opensAt": "2026-12-18T07:00+08:00",
+   "generatedAt": "2026-12-19T06:25:03+08:00",
+   "updates": [
+    {
+     "title": "ECB wage tracker at 2.7% in 2027",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+     "source": "European Central Bank",
+     "context": "The ECB wage tracker follows negotiated pay, which can move differently from average earnings across the economy.",
+     "published": "2026-12-18T17:00:00+08:00"
+    },
+    {
+     "id": "20261217-initial-jobless-claims",
+     "title": "Initial jobless claims",
+     "url": "https://alfred.stlouisfed.org/series?seid=ICSA&vintage_date=2026-12-18",
+     "source": "Dept. of Labor",
+     "analysis": "Jobless claims came in at 181K against a 195K forecast, below expectations. The previous reading was 193K, revised to 195K. 4-week average 187K (previous 192K); Continuing claims 1.68M (previous 1.65M). That's lower than 100% of readings over the past five years.",
+     "context": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings.",
+     "published": "2026-12-17T21:30:00+08:00"
+    },
+    {
+     "title": "Monetary policy decisions",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+     "source": "European Central Bank",
+     "analysis": "The ECB reported a deposit facility rate of 2.75%.",
+     "context": "The deposit facility rate is a key benchmark for overnight euro-area rates. The statement explains the Governing Council's decision.",
+     "published": "2026-12-17T21:15:00+08:00"
+    },
+    {
+     "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+     "source": "Bank of England",
+     "analysis": "Bank Rate was maintained at 4%.",
+     "context": "Bank Rate is the UK policy rate. The vote split shows how much agreement there was on the decision.",
+     "published": "2026-12-17T20:00:00+08:00"
+    }
+   ],
+   "upcoming": [
+    {
+     "at": "2026-12-18T23:00+08:00",
+     "title": "UMich consumer sentiment, final (Dec)",
+     "source": "University of Michigan",
+     "metric": "UMich consumer sentiment index",
+     "forecast": "55.8",
+     "previous": "48.0",
+     "forecastSource": "ForexFactory consensus"
+    }
+   ],
+   "moreReleases": [],
+   "focus": null,
+   "nextFed": "Jan 26–27",
+   "otherCloses": [],
+   "treasury": null,
+   "outlook": {
+    "label": "Data pending",
+    "reason": "Waiting for both Treasury yields from the latest U.S. session.",
+    "rates": null,
+    "thresholdBp": 3
+   },
+   "earnings": {
+    "reports": [],
+    "upcoming": [],
+    "sourcesRead": 6,
+    "sourcesTotal": 6
+   },
+   "calendarCovered": true,
+   "feedsChecked": true,
+   "feedIssues": false,
+   "refreshedAt": "2026-12-19T06:25:03+08:00"
+  },
+  {
    "date": "2026-12-10",
    "opensAt": "2026-12-10T07:00+08:00",
    "generatedAt": "2026-12-10T06:44:38+08:00",
@@ -140,105 +211,6 @@
    "feedsChecked": true,
    "feedIssues": false,
    "refreshedAt": "2026-12-10T21:55:00+08:00"
-  },
-  {
-   "date": "2026-12-09",
-   "opensAt": "2026-12-09T07:00+08:00",
-   "generatedAt": "2026-12-09T06:41:46+08:00",
-   "updates": [
-    {
-     "id": "20261209-fomc-rate-decision-projections-dot-plot",
-     "title": "FOMC rate decision + projections (dot plot)",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-     "source": "Federal Reserve",
-     "analysis": "The Fed's rate decision came in at 4.25% against a 4.25% forecast, in line with expectations. The previous reading was 4.00%.",
-     "context": "The Fed sets a target range for overnight interest rates. The statement explains the committee's reasoning and any dissent.",
-     "published": "2026-12-10T03:00:00+08:00"
-    },
-    {
-     "title": "Federal Reserve issues FOMC statement",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-     "source": "Federal Reserve",
-     "analysis": "The Fed decided to raise its target range to 4% to 4-1/4%.",
-     "context": "The Fed sets a target range for overnight interest rates. The statement explains the committee's reasoning and any dissent.",
-     "published": "2026-12-10T03:00:00+08:00"
-    }
-   ],
-   "upcoming": [
-    {
-     "at": "2026-12-10T03:00+08:00",
-     "title": "FOMC rate decision + projections (dot plot)",
-     "watch": "Watch the policy decision, changes in the statement, and the chair’s explanation of what could move rates next.",
-     "source": "Federal Reserve",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-     "metric": "federal funds rate upper bound",
-     "forecast": "4.25%",
-     "previous": "4.00%",
-     "forecastSource": "ForexFactory consensus",
-     "actual": "4.25%"
-    },
-    {
-     "at": "2026-12-10T03:30+08:00",
-     "title": "FOMC press conference",
-     "source": "Federal Reserve",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    }
-   ],
-   "moreReleases": [],
-   "focus": null,
-   "nextFed": null,
-   "otherCloses": [
-    "At the Fri Dec 4 close, the Fed's broad dollar index 124.6 (little changed)."
-   ],
-   "treasury": {
-    "date": "2026-12-08",
-    "yield": 4.83,
-    "changeBp": 4
-   },
-   "outlook": {
-    "label": "Neutral",
-    "reason": "The 10-year yield moved by less than 3 bp. A tilt requires both yields to reach that threshold.",
-    "rates": {
-     "date": "2026-12-08",
-     "twoYearBp": 4,
-     "tenYearBp": 0,
-     "twoYearYield": 4.83,
-     "tenYearYield": 5.01
-    },
-    "thresholdBp": 3
-   },
-   "earnings": {
-    "reports": [],
-    "upcoming": [
-     {
-      "symbol": "AVGO",
-      "title": "Broadcom",
-      "session": "AMC",
-      "date": "2026-12-09",
-      "confirmed": true,
-      "source": "Company announcement",
-      "at": "2026-12-10T05:05+08:00",
-      "timeConfirmed": false,
-      "url": "https://investors.broadcom.com"
-     },
-     {
-      "symbol": "ADBE",
-      "title": "Adobe",
-      "session": "AMC",
-      "date": "2026-12-09",
-      "confirmed": false,
-      "source": "Nasdaq earnings calendar",
-      "at": "2026-12-10T05:05+08:00",
-      "timeConfirmed": false
-     }
-    ],
-    "sourcesRead": 6,
-    "sourcesTotal": 6
-   },
-   "calendarCovered": true,
-   "feedsChecked": true,
-   "feedIssues": false,
-   "refreshedAt": "2026-12-10T03:34:31+08:00"
   }
  ]
 }

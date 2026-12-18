@@ -2,6 +2,22 @@
   "version": 1,
   "reports": [
     {
+      "id": "weekly-2026-12-07",
+      "kind": "weekly",
+      "title": "Weekly accountability review — 2026-12-07",
+      "generated_at": "2026-12-18T22:27:29+00:00",
+      "sha256": "3a20d6e4675f01acaed289080e315286c84241fc389ffa1253648fe5d71232e9",
+      "path": "reports/weekly-2026-12-07.json"
+    },
+    {
+      "id": "daily-2026-12-18",
+      "kind": "daily",
+      "title": "Daily financial intelligence — 2026-12-18",
+      "generated_at": "2026-12-18T22:27:29+00:00",
+      "sha256": "862bd4ba73c25e95232578d25d4d10ac5593b7868373d9fc9138f962443dd74b",
+      "path": "reports/daily-2026-12-18.json"
+    },
+    {
       "id": "daily-2026-12-10",
       "kind": "daily",
       "title": "Daily financial intelligence — 2026-12-10",

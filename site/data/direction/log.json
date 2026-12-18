@@ -233,7 +233,9 @@
    "tier": "hist",
    "logged": "2026-12-10T08:55-05:00",
    "eligible": false,
-   "evaluation_basis": "release-window historical observation"
+   "evaluation_basis": "release-window historical observation",
+   "move": -3.249,
+   "hit": false
   },
   {
    "id": "20261210-cpi-inflation-nov",
@@ -248,7 +250,9 @@
    "tier": "hist",
    "logged": "2026-12-10T08:55-05:00",
    "eligible": false,
-   "evaluation_basis": "release-window historical observation"
+   "evaluation_basis": "release-window historical observation",
+   "move": -0.827,
+   "hit": false
   }
  ]
 }

@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-18",
  "events": [
-  {
-   "id": "20261202-earn-crm",
-   "date": "2026-12-02",
-   "time": "16:05",
-   "title": "Salesforce (CRM) earnings · Q3 FY27",
-   "cur": "USD",
-   "impact": "earnings",
-   "src": "Company announcement",
-   "tier": "notable",
-   "status": "confirmed",
-   "session": "AMC",
-   "note": "Results scheduled after the U.S. stock market closes. Date confirmed by the company.",
-   "url": "https://investor.salesforce.com"
-  },
   {
    "id": "20261209-earn-avgo",
    "date": "2026-12-09",
@@ -30,36 +16,10 @@
    "url": "https://investors.broadcom.com"
   },
   {
-   "id": "20261210-earn-cost",
-   "date": "2026-12-10",
+   "id": "20270121-earn-nflx",
+   "date": "2027-01-21",
    "time": "16:05",
-   "title": "Costco (COST) earnings · quarter ending Nov 2026",
-   "cur": "USD",
-   "impact": "earnings",
-   "src": "Nasdaq earnings calendar",
-   "tier": "notable",
-   "status": "scheduled",
-   "session": "AMC",
-   "note": "Results scheduled after the U.S. stock market closes. Date from the Nasdaq calendar. Check the company's investor relations page for changes."
-  },
-  {
-   "id": "20261214-earn-orcl",
-   "date": "2026-12-14",
-   "time": "16:05",
-   "title": "Oracle (ORCL) earnings · quarter ending Nov 2026",
-   "cur": "USD",
-   "impact": "earnings",
-   "src": "Nasdaq earnings calendar",
-   "tier": "notable",
-   "status": "scheduled",
-   "session": "AMC",
-   "note": "Results scheduled after the U.S. stock market closes. Date from the Nasdaq calendar. Check the company's investor relations page for changes."
-  },
-  {
-   "id": "20261217-earn-mu",
-   "date": "2026-12-17",
-   "time": "16:05",
-   "title": "Micron (MU) earnings · quarter ending Nov 2026",
+   "title": "Netflix (NFLX) earnings · quarter ending Dec 2026",
    "cur": "USD",
    "impact": "earnings",
    "src": "Nasdaq earnings calendar",

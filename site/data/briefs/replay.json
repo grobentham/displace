@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "id": "20261216-retail-sales-nov",
+      "title": "Retail sales (Nov)",
+      "at": "2026-12-16T08:30:00-05:00",
+      "start": 1797426000,
+      "end": 1797435000
+    },
+    {
       "id": "20261210-cpi-inflation-nov",
       "title": "CPI inflation (Nov)",
       "at": "2026-12-10T08:30:00-05:00",

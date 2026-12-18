@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-18",
  "through": "2027-05-06",
  "events": [
   {
@@ -412,44 +412,6 @@
    ]
   },
   {
-   "date": "2026-11-26",
-   "time": "",
-   "title": "Thanksgiving: US markets closed",
-   "cur": "USD",
-   "impact": "holiday",
-   "src": "NYSE / CME",
-   "note": "U.S. stock markets are closed. Futures may trade shortened hours.",
-   "id": "20261126-thanksgiving-us-markets-closed"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "Day after Thanksgiving: shortened session",
-   "cur": "USD",
-   "impact": "holiday",
-   "src": "NYSE / CME",
-   "note": "The U.S. stock market closes at 13:00 New York time.",
-   "id": "20261127-day-after-thanksgiving-shortened-session"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "10:00",
-   "title": "ISM Manufacturing PMI (Nov)",
-   "cur": "USD",
-   "impact": "high",
-   "src": "ISM",
-   "note": "",
-   "id": "20261201-ism-manufacturing-pmi-nov",
-   "previous": "55.5",
-   "metric": "ISM manufacturing index",
-   "brief": {
-    "asof": "2026-11-21",
-    "context": "The previous reading was 55.5. Factory activity is one of the first readings of each month. The next Fed decision is Dec 8–9."
-   },
-   "forecast": "55.0",
-   "fsrc": "ForexFactory consensus"
-  },
-  {
    "date": "2026-12-01",
    "time": "10:00",
    "title": "JOLTS job openings (Oct)",
@@ -557,24 +519,6 @@
    "recap": "Jobless claims came in at 181K against a 192K forecast, below expectations. The previous reading was 189K, revised to 191K. 4-week average 194K (previous 196K); Continuing claims 1.73M (previous 1.69M). The initial claims reading was the lowest since at least week to Jan 4."
   },
   {
-   "date": "2026-12-03",
-   "time": "10:00",
-   "title": "ISM Services PMI (Nov)",
-   "cur": "USD",
-   "impact": "high",
-   "src": "ISM",
-   "note": "",
-   "id": "20261203-ism-services-pmi-nov",
-   "previous": "54.5",
-   "metric": "ISM services index",
-   "brief": {
-    "asof": "2026-11-23",
-    "context": "The previous reading was 54.5. Services make up most of the US economy, and its prices index tracks sticky inflation. The next Fed decision is Dec 8–9."
-   },
-   "forecast": "54.6",
-   "fsrc": "ForexFactory consensus"
-  },
-  {
    "date": "2026-12-04",
    "time": "08:30",
    "title": "Non-farm payrolls · Employment situation (Nov)",
@@ -639,11 +583,11 @@
    "components": [
     {
      "label": "Consumer sentiment",
-     "previous": "48.0"
+     "previous": "51.5"
     },
     {
      "label": "1-yr inflation expectations",
-     "previous": "4.7%"
+     "previous": "3.7%"
     }
    ],
    "forecast": "53.4",
@@ -799,19 +743,33 @@
    "components": [
     {
      "label": "PPI final demand m/m",
-     "previous": "0.3%"
+     "actual": "-0.1%",
+     "previous": "0.1%"
     },
     {
      "label": "PPI ex food & energy m/m",
-     "previous": "0.3%"
+     "actual": "0.4%",
+     "previous": "0.0%"
     },
     {
      "label": "PPI final demand y/y",
-     "previous": "6.5%"
+     "actual": "5.7%",
+     "previous": "6.3%"
     }
    ],
    "forecast": "-0.1%",
-   "fsrc": "TradingView consensus"
+   "fsrc": "ForexFactory consensus",
+   "revised": "0.1%",
+   "actual": "-0.1%",
+   "provenance": {
+    "via": "ALFRED",
+    "series": "PPIFIS",
+    "asof": "2026-12-16"
+   },
+   "facts": [
+    "That's lower than 87% of readings over the past five years."
+   ],
+   "recap": "PPI came in at -0.1% against a -0.1% forecast, in line with expectations. The previous reading was 0.3%, revised to 0.1%. PPI ex food & energy m/m 0.4% (previous 0.0%); PPI final demand y/y 5.7% (previous 6.3%). That's lower than 87% of readings over the past five years."
   },
   {
    "date": "2026-12-16",
@@ -827,21 +785,37 @@
    "components": [
     {
      "label": "Retail sales m/m",
-     "previous": "0.2%"
+     "actual": "0.0%",
+     "previous": "0.3%"
     },
     {
      "label": "Ex autos m/m",
+     "actual": "0.0%",
      "previous": "0.6%"
     },
     {
      "label": "Retail sales y/y",
-     "previous": "6.8%"
+     "actual": "6.2%",
+     "previous": "6.9%"
     }
    ],
    "brief": {
     "asof": "2026-12-06",
     "context": "The previous reading was 0.2%. Consumer spending is the biggest part of the US economy, so strong spending can keep rates higher for longer. The next Fed decision is Dec 8–9."
-   }
+   },
+   "forecast": "0.0%",
+   "fsrc": "ForexFactory consensus",
+   "revised": "0.3%",
+   "actual": "0.0%",
+   "provenance": {
+    "via": "ALFRED",
+    "series": "RSAFS",
+    "asof": "2026-12-17"
+   },
+   "facts": [
+    "It was the fourth monthly increase in a row."
+   ],
+   "recap": "Retail sales came in at 0.0% against a 0.0% forecast, in line with expectations. The previous reading was 0.2%, revised to 0.3%. Ex autos m/m 0.0% (previous 0.6%); Retail sales y/y 6.2% (previous 6.9%). It was the fourth monthly increase in a row."
   },
   {
    "date": "2026-12-17",
@@ -889,17 +863,33 @@
    "components": [
     {
      "label": "Initial claims",
-     "previous": "193K"
+     "actual": "181K",
+     "previous": "195K"
     },
     {
      "label": "4-week average",
+     "actual": "187K",
      "previous": "192K"
     },
     {
      "label": "Continuing claims",
-     "previous": "1.66M"
+     "actual": "1.68M",
+     "previous": "1.65M"
     }
-   ]
+   ],
+   "forecast": "195K",
+   "fsrc": "ForexFactory consensus",
+   "revised": "195K",
+   "actual": "181K",
+   "provenance": {
+    "via": "ALFRED",
+    "series": "ICSA",
+    "asof": "2026-12-18"
+   },
+   "facts": [
+    "That's lower than 100% of readings over the past five years."
+   ],
+   "recap": "Jobless claims came in at 181K against a 195K forecast, below expectations. The previous reading was 193K, revised to 195K. 4-week average 187K (previous 192K); Continuing claims 1.68M (previous 1.65M). That's lower than 100% of readings over the past five years."
   },
   {
    "date": "2026-12-18",
@@ -915,13 +905,15 @@
    "components": [
     {
      "label": "Consumer sentiment",
-     "previous": "48.0"
+     "previous": "51.5"
     },
     {
      "label": "1-yr inflation expectations",
-     "previous": "4.7%"
+     "previous": "3.7%"
     }
-   ]
+   ],
+   "forecast": "55.8",
+   "fsrc": "ForexFactory consensus"
   },
   {
    "date": "2026-12-23",
@@ -938,12 +930,10 @@
     {
      "label": "Durable goods m/m",
      "previous": "0.2%"
-    },
-    {
-     "label": "Ex transportation m/m",
-     "previous": "0.5%"
     }
-   ]
+   ],
+   "forecast": "-0.5%",
+   "fsrc": "TradingView consensus"
   },
   {
    "date": "2026-12-23",
@@ -961,7 +951,9 @@
      "label": "Real GDP, annualized",
      "previous": "2.2%"
     }
-   ]
+   ],
+   "forecast": "4.3%",
+   "fsrc": "TradingView consensus"
   },
   {
    "date": "2026-12-23",
@@ -978,26 +970,14 @@
     {
      "label": "Core PCE m/m",
      "previous": "0.3%"
-    },
-    {
-     "label": "PCE m/m",
-     "previous": "0.3%"
-    },
-    {
-     "label": "Core PCE y/y",
-     "previous": "3.3%"
-    },
-    {
-     "label": "Personal spending m/m",
-     "previous": "0.3%"
-    },
-    {
-     "label": "Personal income m/m",
-     "previous": "0.7%"
     }
    ],
    "forecast": "0.2%",
-   "fsrc": "TradingView consensus"
+   "fsrc": "TradingView consensus",
+   "brief": {
+    "asof": "2026-12-18",
+    "context": "The previous reading was 0.3%. PCE is the Fed's preferred inflation gauge, measured against its 2% target. The next Fed decision is Jan 26–27."
+   }
   },
   {
    "date": "2026-12-23",
@@ -1015,7 +995,9 @@
      "label": "New home sales",
      "previous": "701K"
     }
-   ]
+   ],
+   "forecast": "650K",
+   "fsrc": "TradingView consensus"
   },
   {
    "date": "2026-12-24",
@@ -1036,7 +1018,8 @@
    "src": "Dept. of Labor",
    "note": "Weekly initial claims for unemployment insurance.",
    "id": "20261224-initial-jobless-claims",
-   "metric": "initial claims"
+   "metric": "initial claims",
+   "previous": "181K"
   },
   {
    "date": "2026-12-25",
@@ -1173,7 +1156,9 @@
      "label": "Avg hourly earnings y/y",
      "previous": "3.0%"
     }
-   ]
+   ],
+   "forecast": "75K",
+   "fsrc": "TradingView consensus"
   },
   {
    "date": "2027-01-08",
@@ -1257,7 +1242,18 @@
    "src": "BLS",
    "note": "Scheduled one hour before the U.S. stock market opens.",
    "id": "20270114-ppi-producer-prices-dec",
-   "metric": "final demand PPI month-on-month"
+   "metric": "final demand PPI month-on-month",
+   "previous": "-0.1%",
+   "components": [
+    {
+     "label": "PPI final demand m/m",
+     "previous": "-0.1%"
+    },
+    {
+     "label": "PPI final demand y/y",
+     "previous": "5.7%"
+    }
+   ]
   },
   {
    "date": "2027-01-15",
@@ -1268,7 +1264,14 @@
    "src": "Census Bureau",
    "note": "Scheduled one hour before the U.S. stock market opens.",
    "id": "20270115-retail-sales-dec",
-   "metric": "headline retail sales month-on-month"
+   "metric": "headline retail sales month-on-month",
+   "previous": "0.0%",
+   "components": [
+    {
+     "label": "Retail sales m/m",
+     "previous": "0.0%"
+    }
+   ]
   },
   {
    "date": "2027-01-18",
@@ -1344,7 +1347,14 @@
    "src": "Federal Reserve",
    "note": "The statement is scheduled for 14:00 New York time, followed by the press conference at 14:30. Date is the Fed's tentative schedule.",
    "id": "20270127-fomc-rate-decision",
-   "metric": "federal funds rate upper bound"
+   "metric": "federal funds rate upper bound",
+   "previous": "4.25%",
+   "components": [
+    {
+     "label": "Fed funds target, upper bound",
+     "previous": "4.25%"
+    }
+   ]
   },
   {
    "id": "20270127-fomc-press-conference",
