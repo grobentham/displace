@@ -1,5 +1,5 @@
 {
- "last_seen": "2026-12-18T17:56:03+00:00",
+ "last_seen": "2026-12-18T21:52:15+00:00",
  "records": {
   "2026-11-25|nq|drive-v2": {
    "date": "2026-11-25",
@@ -1072,6 +1072,13 @@
    "market": "nq",
    "name": "orb-prop",
    "open_seen": "2026-12-18T17:56:03+00:00",
+   "result": {
+    "exit": 28130.0,
+    "resolvedAt": "2026-12-18 16:13",
+    "resultPts": 369.75,
+    "stage": "closed"
+   },
+   "result_seen": "2026-12-18T21:52:15+00:00",
    "state": "signal"
   }
  },
