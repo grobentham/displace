@@ -1,53 +1,53 @@
 {
- "lastRun": "2026-12-18T17:23-05:00",
+ "lastRun": "2026-12-18T17:43-05:00",
  "source": "direct public agencies",
- "fredCalls": 23,
+ "fredCalls": 9,
  "fred": false,
  "sources": {
   "fred": {
    "state": "unavailable",
-   "checkedAt": "2026-12-18T17:23-05:00",
+   "checkedAt": "2026-12-18T17:43-05:00",
    "lastSuccessAt": "2026-12-10T10:23-05:00"
   },
   "alfred": {
    "state": "available",
-   "checkedAt": "2026-12-18T17:23-05:00",
-   "lastSuccessAt": "2026-12-18T17:23-05:00"
+   "checkedAt": "2026-12-18T17:43-05:00",
+   "lastSuccessAt": "2026-12-18T17:43-05:00"
   },
   "bls": {
    "state": "available",
-   "checkedAt": "2026-12-18T17:23-05:00",
-   "lastSuccessAt": "2026-12-18T17:23-05:00"
+   "checkedAt": "2026-12-18T17:43-05:00",
+   "lastSuccessAt": "2026-12-18T17:43-05:00"
   },
   "bea": {
    "state": "partial",
-   "checkedAt": "2026-12-18T17:23-05:00",
-   "lastSuccessAt": "2026-12-18T17:23-05:00"
+   "checkedAt": "2026-12-18T17:43-05:00",
+   "lastSuccessAt": "2026-12-18T17:43-05:00"
   },
   "census": {
    "state": "unavailable",
-   "checkedAt": "2026-12-18T17:23-05:00",
+   "checkedAt": "2026-12-18T17:43-05:00",
    "lastSuccessAt": "2026-12-10T10:23-05:00"
   },
   "treasury": {
    "state": "available",
-   "checkedAt": "2026-12-18T17:23-05:00",
-   "lastSuccessAt": "2026-12-18T17:23-05:00"
+   "checkedAt": "2026-12-18T17:43-05:00",
+   "lastSuccessAt": "2026-12-18T17:43-05:00"
   },
   "nyFed": {
    "state": "available",
-   "checkedAt": "2026-12-18T17:23-05:00",
-   "lastSuccessAt": "2026-12-18T17:23-05:00"
+   "checkedAt": "2026-12-18T17:43-05:00",
+   "lastSuccessAt": "2026-12-18T17:43-05:00"
   },
   "fedStatements": {
    "state": "available",
-   "checkedAt": "2026-12-18T17:23-05:00",
-   "lastSuccessAt": "2026-12-18T17:23-05:00"
+   "checkedAt": "2026-12-18T17:43-05:00",
+   "lastSuccessAt": "2026-12-18T17:43-05:00"
   },
   "nasdaqCalendar": {
    "state": "available",
-   "checkedAt": "2026-12-18T17:23-05:00",
-   "lastSuccessAt": "2026-12-18T17:23-05:00"
+   "checkedAt": "2026-12-18T17:43-05:00",
+   "lastSuccessAt": "2026-12-18T17:43-05:00"
   }
  },
  "freshness": {
@@ -63,8 +63,8 @@
   }
  },
  "quality": {
-  "passed": 29,
-  "total": 33,
+  "passed": 14,
+  "total": 18,
   "held": 0,
   "rejected": 0,
   "critical": 0
@@ -76,14 +76,7 @@
  "warnings": [],
  "log": [
   "Public FRED downloads unavailable; using direct agency sources",
-  "engine run 2026-12-18T17:23-05:00 using direct public agencies",
-  "consensus: 4 forecast(s) filled from ForexFactory",
-  "consensus: 4 forecast(s) filled from TradingView",
-  "actual 20261215-ppi-producer-prices-nov -0.1%",
-  "actual 20261216-retail-sales-nov 0.0%",
-  "actual 20261217-initial-jobless-claims 181K",
-  "calendar saved",
-  "earnings: 2 dates saved",
-  "quality: 29/33 checks passed, 0 held, 0 rejected"
+  "engine run 2026-12-18T17:43-05:00 using direct public agencies",
+  "quality: 14/18 checks passed, 0 held, 0 rejected"
  ]
 }
