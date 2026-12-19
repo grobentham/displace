@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-18T19:55-05:00",
+ "asof": "2026-12-18T20:27-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -4762,8 +4762,7 @@
  },
  "log": [
   "tv: 3 month(s) refreshed, 3613 releases with a consensus surprise",
-  "history: no source answered for DTWEXBGS; using cached history",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 2s; proven: labor:y2"
+  "model: fit in 3s; proven: labor:y2"
  ]
 }
