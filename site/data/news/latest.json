@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-18T23:00:02+00:00",
+ "checkedAt": "2026-12-19T00:55:25+00:00",
  "sources": {
   "Federal Reserve": true,
   "European Central Bank": true,
@@ -8,18 +8,18 @@
  "sourceHealth": {
   "Federal Reserve": {
    "state": "available",
-   "checkedAt": "2026-12-18T23:00:02+00:00",
-   "lastSuccessAt": "2026-12-18T23:00:02+00:00"
+   "checkedAt": "2026-12-19T00:55:25+00:00",
+   "lastSuccessAt": "2026-12-19T00:55:25+00:00"
   },
   "European Central Bank": {
    "state": "available",
-   "checkedAt": "2026-12-18T23:00:02+00:00",
-   "lastSuccessAt": "2026-12-18T23:00:02+00:00"
+   "checkedAt": "2026-12-19T00:55:25+00:00",
+   "lastSuccessAt": "2026-12-19T00:55:25+00:00"
   },
   "Bank of England": {
    "state": "available",
-   "checkedAt": "2026-12-18T23:00:02+00:00",
-   "lastSuccessAt": "2026-12-18T23:00:02+00:00"
+   "checkedAt": "2026-12-19T00:55:25+00:00",
+   "lastSuccessAt": "2026-12-19T00:55:25+00:00"
   }
  },
  "items": [
@@ -159,14 +159,6 @@
    "published": "2026-11-05T12:00:00+00:00",
    "context": "Bank Rate is the UK policy rate. The vote split shows how much agreement there was on the decision.",
    "analysis": "Bank Rate was increased to 4%."
-  },
-  {
-   "title": "ECB wage tracker suggests slightly higher wage growth in first three quarters of 2027 compared with the full year of 2026",
-   "source": "European Central Bank",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261104~caf181d7ac.en.html",
-   "published": "2026-11-04T00:00:00+00:00",
-   "context": "The ECB wage tracker follows negotiated pay, which can move differently from average earnings across the economy.",
-   "analysis": ""
   }
  ]
 }
