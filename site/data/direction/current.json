@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-18T20:41-05:00",
+ "asof": "2026-12-19T16:44-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -3744,7 +3744,7 @@
      "hi": 3.89,
      "normal": 2.45,
      "mult": 0.962,
-     "pts": 86.7,
+     "pts": 86.8,
      "n": 166,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3952,7 +3952,7 @@
      "hi": 4.7,
      "normal": 2.45,
      "mult": 0.972,
-     "pts": 87.6,
+     "pts": 87.7,
      "n": 171,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4098,16 +4098,16 @@
   ]
  },
  "moves": {
-  "asof": "2026-12-18",
+  "asof": "2026-12-19",
   "markets": {
    "gold": {
     "baseline": 2.453,
-    "close": 3675.10009765625,
+    "close": 3677.89990234375,
     "asof": "2026-12-18"
    },
    "nq": {
     "baseline": 2.083,
-    "close": 27826.76171875,
+    "close": 27826.759765625,
     "asof": "2026-12-18"
    }
   },
@@ -4762,7 +4762,8 @@
  },
  "log": [
   "tv: 3 month(s) refreshed, 3613 releases with a consensus surprise",
+  "history: no source answered for DTWEXBGS; using cached history",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 2s; proven: labor:y2"
+  "model: fit in 3s; proven: labor:y2"
  ]
 }

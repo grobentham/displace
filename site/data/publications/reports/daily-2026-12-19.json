@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "id": "daily-2026-12-19",
+  "kind": "daily",
+  "title": "Daily financial intelligence — 2026-12-19",
+  "generated_at": "2026-12-19T21:46:32+00:00",
+  "sources": [
+    {
+      "path": "macro/current.json",
+      "asof": "2026-12-19",
+      "sha256": "44977ce23ab2cb7a67ececd38cd7edab7ec0390a614a03d332a51ea3b177e0b3"
+    },
+    {
+      "path": "signals/current.json",
+      "asof": "2026-12-19T21:46:30+00:00",
+      "sha256": "4b46a041933b9ddd1116fd5b0f344f9280b19ca071556ee4df46e506270bcff9"
+    },
+    {
+      "path": "relationships/current.json",
+      "asof": "2026-12-19",
+      "sha256": "18b85ca1fd20730f001db1f1e6b590cb21570458210fe22f5509023f8c8067d1"
+    },
+    {
+      "path": "open/current.json",
+      "asof": "2026-12-19T21:46:31.951683+00:00",
+      "sha256": "fcd835b41ebc473e64d2802705da8b27ceeadadee2bc4d9af643a2f323627d0b"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Macroeconomic conditions — 2026-12-19",
+      "lines": [
+        "D-GROWTH — unavailable. RRSFS (stale).",
+        "D-INFLATION — unavailable. CPIAUCSL (stale).",
+        "D-STRESS — Financial stress: 55.86/100. Observations: NFCI 2026-12-04, STLFSI4 2026-12-04.",
+        "D-LIQUIDITY — unavailable. DFII10 (stale), DFF (stale).",
+        "D-RISK — unavailable. VIXCLS (stale).",
+        "D-CREDIT — unavailable. BAMLH0A0HYM2 (stale), BAMLC0A0CM (stale)."
+      ]
+    },
+    {
+      "title": "Statistical early warnings",
+      "lines": [
+        "0 active monitoring conditions; 9 unavailable rules. A threshold alert is not a prediction."
+      ]
+    },
+    {
+      "title": "Cross-market relationships",
+      "lines": [
+        "36 of 66 pairs available; 1 available pairs have monitoring flags.",
+        "Dow futures / Russell 2000 futures: unusual residual; 60-observation correlation 0.85; shift 0.08; residual z -2.54; latest matched end 2026-12-18."
+      ]
+    },
+    {
+      "title": "Forecast accountability",
+      "lines": [
+        "128 recorded daily forecasts in scope; 87 verified resolved. Counts are not a measure of all possible scheduled forecasts.",
+        "late: 9",
+        "unverified: 22",
+        "verified pending: 8",
+        "verified resolved: 87",
+        "void: 2",
+        "6E: verified N=11; Brier 0.2500; baseline 0.2500; Brier skill 0.0000.",
+        "BTC: verified N=10; Brier 0.2457; baseline 0.2457; Brier skill 0.0000.",
+        "CL: verified N=11; Brier 0.2583; baseline 0.2583; Brier skill 0.0000.",
+        "ES: verified N=11; Brier 0.2479; baseline 0.2479; Brier skill 0.0000.",
+        "GOLD: verified N=11; Brier 0.2492; baseline 0.2492; Brier skill 0.0000.",
+        "NQ: verified N=11; Brier 0.2480; baseline 0.2480; Brier skill 0.0000.",
+        "RTY: verified N=11; Brier 0.2485; baseline 0.2485; Brier skill 0.0000.",
+        "YM: verified N=11; Brier 0.2394; baseline 0.2394; Brier skill 0.0000."
+      ]
+    }
+  ],
+  "limitations": "Deterministic snapshot reports, not trading recommendations. Observation dates differ by source. Historical results and descriptive monitoring are not validated forecasts. Source hashes identify inputs at generation time; linked live data may later change."
+}

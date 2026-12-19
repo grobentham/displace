@@ -1,12 +1,8 @@
 {
- "week": "Dec 18–25",
- "asof": "2026-12-18",
- "summary": "1 high-impact release: PCE inflation (Wed). The next Fed decision is Jan 26–27, 40 days from today.",
+ "week": "Dec 21–25",
+ "asof": "2026-12-19",
+ "summary": "1 high-impact release: PCE inflation (Wed). The next Fed decision is Jan 26–27, 39 days from today.",
  "days": [
-  {
-   "d": "Fri Dec 18",
-   "t": "UMich consumer sentiment, final (Dec) at 10:00 NY (previous 48.0, forecast 55.8)."
-  },
   {
    "d": "Mon Dec 21",
    "t": "No major US releases scheduled."

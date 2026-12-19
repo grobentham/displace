@@ -1,57 +1,57 @@
 {
- "lastRun": "2026-12-18T20:40-05:00",
+ "lastRun": "2026-12-19T16:43-05:00",
  "source": "direct public agencies",
- "fredCalls": 9,
+ "fredCalls": 5,
  "fred": false,
  "sources": {
   "fred": {
    "state": "unavailable",
-   "checkedAt": "2026-12-18T20:40-05:00",
+   "checkedAt": "2026-12-19T16:43-05:00",
    "lastSuccessAt": "2026-12-10T10:23-05:00"
   },
   "alfred": {
    "state": "available",
-   "checkedAt": "2026-12-18T20:40-05:00",
-   "lastSuccessAt": "2026-12-18T20:40-05:00"
+   "checkedAt": "2026-12-19T16:43-05:00",
+   "lastSuccessAt": "2026-12-19T16:43-05:00"
   },
   "bls": {
    "state": "available",
-   "checkedAt": "2026-12-18T20:40-05:00",
-   "lastSuccessAt": "2026-12-18T20:40-05:00"
+   "checkedAt": "2026-12-19T16:43-05:00",
+   "lastSuccessAt": "2026-12-19T16:43-05:00"
   },
   "bea": {
    "state": "partial",
-   "checkedAt": "2026-12-18T20:40-05:00",
-   "lastSuccessAt": "2026-12-18T20:40-05:00"
+   "checkedAt": "2026-12-19T16:43-05:00",
+   "lastSuccessAt": "2026-12-19T16:43-05:00"
   },
   "census": {
    "state": "unavailable",
-   "checkedAt": "2026-12-18T20:40-05:00",
+   "checkedAt": "2026-12-19T16:43-05:00",
    "lastSuccessAt": "2026-12-10T10:23-05:00"
   },
   "treasury": {
    "state": "available",
-   "checkedAt": "2026-12-18T20:40-05:00",
-   "lastSuccessAt": "2026-12-18T20:40-05:00"
+   "checkedAt": "2026-12-19T16:43-05:00",
+   "lastSuccessAt": "2026-12-19T16:43-05:00"
   },
   "nyFed": {
    "state": "available",
-   "checkedAt": "2026-12-18T20:40-05:00",
-   "lastSuccessAt": "2026-12-18T20:40-05:00"
+   "checkedAt": "2026-12-19T16:43-05:00",
+   "lastSuccessAt": "2026-12-19T16:43-05:00"
   },
   "fedStatements": {
    "state": "available",
-   "checkedAt": "2026-12-18T20:40-05:00",
-   "lastSuccessAt": "2026-12-18T20:40-05:00"
+   "checkedAt": "2026-12-19T16:43-05:00",
+   "lastSuccessAt": "2026-12-19T16:43-05:00"
   },
   "nasdaqCalendar": {
    "state": "available",
-   "checkedAt": "2026-12-18T20:40-05:00",
-   "lastSuccessAt": "2026-12-18T20:40-05:00"
+   "checkedAt": "2026-12-19T16:43-05:00",
+   "lastSuccessAt": "2026-12-19T16:43-05:00"
   }
  },
  "freshness": {
-  "calendarUpdatedOn": "2026-12-18",
+  "calendarUpdatedOn": "2026-12-19",
   "latestActual": {
    "title": "Initial jobless claims",
    "date": "2026-12-17"
@@ -71,12 +71,13 @@
  },
  "fredErrors": 0,
  "calendarThrough": "2027-04-29",
- "events": 104,
- "upcoming": 77,
+ "events": 103,
+ "upcoming": 76,
  "warnings": [],
  "log": [
   "Public FRED downloads unavailable; using direct agency sources",
-  "engine run 2026-12-18T20:40-05:00 using direct public agencies",
+  "engine run 2026-12-19T16:43-05:00 using direct public agencies",
+  "calendar saved",
   "quality: 14/18 checks passed, 0 held, 0 rejected"
  ]
 }

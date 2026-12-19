@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "through": "2027-05-06",
  "events": [
   {
@@ -568,30 +568,6 @@
     "That's lower than 88% of readings over the past five years."
    ],
    "recap": "Payrolls came in at -6K against a 92K forecast, below expectations. The previous reading was 165K, revised to 144K. Unemployment rate 4.0% (previous 4.1%); Avg hourly earnings m/m 0.2% (previous 0.4%); Avg hourly earnings y/y 3.0% (previous 3.2%). That's lower than 88% of readings over the past five years."
-  },
-  {
-   "date": "2026-12-04",
-   "time": "10:00",
-   "title": "UMich consumer sentiment, preliminary (Dec)",
-   "cur": "USD",
-   "impact": "medium",
-   "src": "University of Michigan",
-   "note": "",
-   "id": "20261204-umich-consumer-sentiment-preliminary-dec",
-   "metric": "UMich consumer sentiment index",
-   "previous": "48.0",
-   "components": [
-    {
-     "label": "Consumer sentiment",
-     "previous": "51.5"
-    },
-    {
-     "label": "1-yr inflation expectations",
-     "previous": "3.7%"
-    }
-   ],
-   "forecast": "53.4",
-   "fsrc": "ForexFactory consensus"
   },
   {
    "date": "2026-12-09",
