@@ -2,6 +2,37 @@
  "version": 2,
  "editions": [
   {
+   "date": "2026-12-20",
+   "opensAt": "2026-12-20T07:00+08:00",
+   "generatedAt": "2026-12-20T06:44:04+08:00",
+   "updates": [],
+   "upcoming": [],
+   "moreReleases": [],
+   "focus": null,
+   "nextFed": "Jan 26–27",
+   "otherCloses": [],
+   "treasury": {
+    "date": "2026-12-18",
+    "yield": 4.81,
+    "changeBp": 0
+   },
+   "outlook": {
+    "label": "No U.S. session",
+    "reason": "U.S. cash equities are closed during this edition’s window.",
+    "rates": null,
+    "thresholdBp": 3
+   },
+   "earnings": {
+    "reports": [],
+    "upcoming": [],
+    "sourcesRead": 6,
+    "sourcesTotal": 6
+   },
+   "calendarCovered": true,
+   "feedsChecked": true,
+   "feedIssues": false
+  },
+  {
    "date": "2026-12-19",
    "opensAt": "2026-12-19T07:00+08:00",
    "generatedAt": "2026-12-19T06:44:03+08:00",
@@ -39,77 +70,6 @@
    "calendarCovered": true,
    "feedsChecked": true,
    "feedIssues": false
-  },
-  {
-   "date": "2026-12-18",
-   "opensAt": "2026-12-18T07:00+08:00",
-   "generatedAt": "2026-12-19T06:25:03+08:00",
-   "updates": [
-    {
-     "title": "ECB wage tracker at 2.7% in 2027",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-     "source": "European Central Bank",
-     "context": "The ECB wage tracker follows negotiated pay, which can move differently from average earnings across the economy.",
-     "published": "2026-12-18T17:00:00+08:00"
-    },
-    {
-     "id": "20261217-initial-jobless-claims",
-     "title": "Initial jobless claims",
-     "url": "https://alfred.stlouisfed.org/series?seid=ICSA&vintage_date=2026-12-18",
-     "source": "Dept. of Labor",
-     "analysis": "Jobless claims came in at 181K against a 195K forecast, below expectations. The previous reading was 193K, revised to 195K. 4-week average 187K (previous 192K); Continuing claims 1.68M (previous 1.65M). That's lower than 100% of readings over the past five years.",
-     "context": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings.",
-     "published": "2026-12-17T21:30:00+08:00"
-    },
-    {
-     "title": "Monetary policy decisions",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-     "source": "European Central Bank",
-     "analysis": "The ECB reported a deposit facility rate of 2.75%.",
-     "context": "The deposit facility rate is a key benchmark for overnight euro-area rates. The statement explains the Governing Council's decision.",
-     "published": "2026-12-17T21:15:00+08:00"
-    },
-    {
-     "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-     "source": "Bank of England",
-     "analysis": "Bank Rate was maintained at 4%.",
-     "context": "Bank Rate is the UK policy rate. The vote split shows how much agreement there was on the decision.",
-     "published": "2026-12-17T20:00:00+08:00"
-    }
-   ],
-   "upcoming": [
-    {
-     "at": "2026-12-18T23:00+08:00",
-     "title": "UMich consumer sentiment, final (Dec)",
-     "source": "University of Michigan",
-     "metric": "UMich consumer sentiment index",
-     "forecast": "55.8",
-     "previous": "48.0",
-     "forecastSource": "ForexFactory consensus"
-    }
-   ],
-   "moreReleases": [],
-   "focus": null,
-   "nextFed": "Jan 26–27",
-   "otherCloses": [],
-   "treasury": null,
-   "outlook": {
-    "label": "Data pending",
-    "reason": "Waiting for both Treasury yields from the latest U.S. session.",
-    "rates": null,
-    "thresholdBp": 3
-   },
-   "earnings": {
-    "reports": [],
-    "upcoming": [],
-    "sourcesRead": 6,
-    "sourcesTotal": 6
-   },
-   "calendarCovered": true,
-   "feedsChecked": true,
-   "feedIssues": false,
-   "refreshedAt": "2026-12-19T06:25:03+08:00"
   }
  ]
 }
