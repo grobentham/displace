@@ -2,9 +2,9 @@
  "version": 2,
  "editions": [
   {
-   "date": "2026-12-20",
-   "opensAt": "2026-12-20T07:00+08:00",
-   "generatedAt": "2026-12-20T06:44:04+08:00",
+   "date": "2026-12-21",
+   "opensAt": "2026-12-21T07:00+08:00",
+   "generatedAt": "2026-12-21T06:44:16+08:00",
    "updates": [],
    "upcoming": [],
    "moreReleases": [],
@@ -17,9 +17,15 @@
     "changeBp": 0
    },
    "outlook": {
-    "label": "No U.S. session",
-    "reason": "U.S. cash equities are closed during this edition’s window.",
-    "rates": null,
+    "label": "Neutral",
+    "reason": "Neither yield moved by the 3 bp needed for a rates tilt.",
+    "rates": {
+     "date": "2026-12-18",
+     "twoYearBp": 0,
+     "tenYearBp": -1,
+     "twoYearYield": 4.81,
+     "tenYearYield": 4.98
+    },
     "thresholdBp": 3
    },
    "earnings": {
@@ -33,18 +39,10 @@
    "feedIssues": false
   },
   {
-   "date": "2026-12-19",
-   "opensAt": "2026-12-19T07:00+08:00",
-   "generatedAt": "2026-12-19T06:44:03+08:00",
-   "updates": [
-    {
-     "title": "ECB wage tracker at 2.7% in 2027",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-     "source": "European Central Bank",
-     "context": "The ECB wage tracker follows negotiated pay, which can move differently from average earnings across the economy.",
-     "published": "2026-12-18T17:00:00+08:00"
-    }
-   ],
+   "date": "2026-12-20",
+   "opensAt": "2026-12-20T07:00+08:00",
+   "generatedAt": "2026-12-20T06:44:04+08:00",
+   "updates": [],
    "upcoming": [],
    "moreReleases": [],
    "focus": null,
