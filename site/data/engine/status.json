@@ -1,53 +1,53 @@
 {
- "lastRun": "2026-12-19T17:43-05:00",
+ "lastRun": "2026-12-19T19:01-05:00",
  "source": "direct public agencies",
  "fredCalls": 5,
  "fred": false,
  "sources": {
   "fred": {
    "state": "unavailable",
-   "checkedAt": "2026-12-19T17:43-05:00",
+   "checkedAt": "2026-12-19T19:01-05:00",
    "lastSuccessAt": "2026-12-10T10:23-05:00"
   },
   "alfred": {
    "state": "available",
-   "checkedAt": "2026-12-19T17:43-05:00",
-   "lastSuccessAt": "2026-12-19T17:43-05:00"
+   "checkedAt": "2026-12-19T19:01-05:00",
+   "lastSuccessAt": "2026-12-19T19:01-05:00"
   },
   "bls": {
    "state": "available",
-   "checkedAt": "2026-12-19T17:43-05:00",
-   "lastSuccessAt": "2026-12-19T17:43-05:00"
+   "checkedAt": "2026-12-19T19:01-05:00",
+   "lastSuccessAt": "2026-12-19T19:01-05:00"
   },
   "bea": {
    "state": "partial",
-   "checkedAt": "2026-12-19T17:43-05:00",
-   "lastSuccessAt": "2026-12-19T17:43-05:00"
+   "checkedAt": "2026-12-19T19:01-05:00",
+   "lastSuccessAt": "2026-12-19T19:01-05:00"
   },
   "census": {
    "state": "unavailable",
-   "checkedAt": "2026-12-19T17:43-05:00",
+   "checkedAt": "2026-12-19T19:01-05:00",
    "lastSuccessAt": "2026-12-10T10:23-05:00"
   },
   "treasury": {
    "state": "available",
-   "checkedAt": "2026-12-19T17:43-05:00",
-   "lastSuccessAt": "2026-12-19T17:43-05:00"
+   "checkedAt": "2026-12-19T19:01-05:00",
+   "lastSuccessAt": "2026-12-19T19:01-05:00"
   },
   "nyFed": {
    "state": "available",
-   "checkedAt": "2026-12-19T17:43-05:00",
-   "lastSuccessAt": "2026-12-19T17:43-05:00"
+   "checkedAt": "2026-12-19T19:01-05:00",
+   "lastSuccessAt": "2026-12-19T19:01-05:00"
   },
   "fedStatements": {
    "state": "available",
-   "checkedAt": "2026-12-19T17:43-05:00",
-   "lastSuccessAt": "2026-12-19T17:43-05:00"
+   "checkedAt": "2026-12-19T19:01-05:00",
+   "lastSuccessAt": "2026-12-19T19:01-05:00"
   },
   "nasdaqCalendar": {
    "state": "available",
-   "checkedAt": "2026-12-19T17:43-05:00",
-   "lastSuccessAt": "2026-12-19T17:43-05:00"
+   "checkedAt": "2026-12-19T19:01-05:00",
+   "lastSuccessAt": "2026-12-19T19:01-05:00"
   }
  },
  "freshness": {
@@ -76,7 +76,7 @@
  "warnings": [],
  "log": [
   "Public FRED downloads unavailable; using direct agency sources",
-  "engine run 2026-12-19T17:43-05:00 using direct public agencies",
+  "engine run 2026-12-19T19:01-05:00 using direct public agencies",
   "quality: 14/18 checks passed, 0 held, 0 rejected"
  ]
 }
