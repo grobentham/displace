@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-19",
+  "asof": "2026-12-20",
   "days": [
     {
       "date": "2026-12-24",
@@ -41,6 +41,12 @@
       "date": "2027-05-31",
       "status": "halt",
       "name": "Memorial Day",
+      "hours": "Holiday halt begins 13:00 New York"
+    },
+    {
+      "date": "2027-06-18",
+      "status": "halt",
+      "name": "Juneteenth",
       "hours": "Holiday halt begins 13:00 New York"
     }
   ]

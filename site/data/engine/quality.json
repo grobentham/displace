@@ -1,7 +1,7 @@
 {
- "asof": "2026-12-19T20:26-05:00",
- "passed": 14,
- "total": 18,
+ "asof": "2026-12-20T16:43-05:00",
+ "passed": 21,
+ "total": 26,
  "critical": 0,
  "rejected": [],
  "held": [],
@@ -10,25 +10,31 @@
   {
    "name": "market: be10",
    "ok": false,
-   "detail": "last data 2026-12-09 (10 days old)",
+   "detail": "last data 2026-12-09 (11 days old)",
    "critical": false
   },
   {
    "name": "market: real10",
    "ok": false,
-   "detail": "last data 2026-12-08 (11 days old)",
+   "detail": "last data 2026-12-08 (12 days old)",
    "critical": false
   },
   {
    "name": "market: usd",
    "ok": false,
-   "detail": "last data 2026-12-04 (15 days old)",
+   "detail": "last data 2026-12-04 (16 days old)",
    "critical": false
   },
   {
    "name": "market: oil",
    "ok": false,
-   "detail": "last data 2026-12-08 (11 days old)",
+   "detail": "last data 2026-12-08 (12 days old)",
+   "critical": false
+  },
+  {
+   "name": "market: mort",
+   "ok": false,
+   "detail": "last data 2026-12-03 (17 days old)",
    "critical": false
   }
  ]

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-20T01:26:37+00:00",
+ "checkedAt": "2026-12-20T21:43:57+00:00",
  "sources": {
   "Federal Reserve": true,
   "European Central Bank": true,
@@ -8,18 +8,18 @@
  "sourceHealth": {
   "Federal Reserve": {
    "state": "available",
-   "checkedAt": "2026-12-20T01:26:37+00:00",
-   "lastSuccessAt": "2026-12-20T01:26:37+00:00"
+   "checkedAt": "2026-12-20T21:43:57+00:00",
+   "lastSuccessAt": "2026-12-20T21:43:57+00:00"
   },
   "European Central Bank": {
    "state": "available",
-   "checkedAt": "2026-12-20T01:26:37+00:00",
-   "lastSuccessAt": "2026-12-20T01:26:37+00:00"
+   "checkedAt": "2026-12-20T21:43:57+00:00",
+   "lastSuccessAt": "2026-12-20T21:43:57+00:00"
   },
   "Bank of England": {
    "state": "available",
-   "checkedAt": "2026-12-20T01:26:37+00:00",
-   "lastSuccessAt": "2026-12-20T01:26:37+00:00"
+   "checkedAt": "2026-12-20T21:43:57+00:00",
+   "lastSuccessAt": "2026-12-20T21:43:57+00:00"
   }
  },
  "items": [
@@ -151,14 +151,6 @@
    "published": "2026-11-12T17:45:00+00:00",
    "context": "The published meeting calendar gives the timing of policy decisions and minutes.",
    "analysis": ""
-  },
-  {
-   "title": "Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
-   "source": "Bank of England",
-   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-   "published": "2026-11-05T12:00:00+00:00",
-   "context": "Bank Rate is the UK policy rate. The vote split shows how much agreement there was on the decision.",
-   "analysis": "Bank Rate was increased to 4%."
   }
  ]
 }

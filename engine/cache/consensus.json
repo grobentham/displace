@@ -205,5 +205,50 @@
   "seen": "2026-12-18T17:23-05:00",
   "forecast": "55.8",
   "last": "2026-12-19T20:26-05:00"
+ },
+ "20261223-durable-goods-orders-nov": {
+  "kind": "durables",
+  "date": "2026-12-23",
+  "title": "Durable Goods Orders m/m",
+  "first": "-0.5%",
+  "seen": "2026-12-20T16:43-05:00",
+  "forecast": "-0.5%",
+  "last": "2026-12-20T16:43-05:00"
+ },
+ "20261223-gdp-third-estimate-q3": {
+  "kind": "gdp",
+  "date": "2026-12-23",
+  "title": "Final GDP q/q",
+  "first": "4.3%",
+  "seen": "2026-12-20T16:43-05:00",
+  "forecast": "4.3%",
+  "last": "2026-12-20T16:43-05:00"
+ },
+ "20261223-new-home-sales-nov": {
+  "kind": "homes",
+  "date": "2026-12-23",
+  "title": "New Home Sales",
+  "first": "655K",
+  "seen": "2026-12-20T16:43-05:00",
+  "forecast": "655K",
+  "last": "2026-12-20T16:43-05:00"
+ },
+ "20261223-pce-inflation-personal-income-and-outlay": {
+  "kind": "pce",
+  "date": "2026-12-23",
+  "title": "Core PCE Price Index m/m",
+  "first": "0.2%",
+  "seen": "2026-12-20T16:43-05:00",
+  "forecast": "0.2%",
+  "last": "2026-12-20T16:43-05:00"
+ },
+ "20261224-initial-jobless-claims": {
+  "kind": "claims",
+  "date": "2026-12-24",
+  "title": "Unemployment Claims",
+  "first": "190K",
+  "seen": "2026-12-20T16:43-05:00",
+  "forecast": "190K",
+  "last": "2026-12-20T16:43-05:00"
  }
 }

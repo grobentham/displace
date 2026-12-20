@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "events": [
-  {
-   "id": "20261209-earn-avgo",
-   "date": "2026-12-09",
-   "time": "16:05",
-   "title": "Broadcom (AVGO) earnings · Q4 FY26",
-   "cur": "USD",
-   "impact": "earnings",
-   "src": "Company announcement",
-   "tier": "mega",
-   "status": "confirmed",
-   "session": "AMC",
-   "note": "Results scheduled after the U.S. stock market closes. Date confirmed by the company.",
-   "url": "https://investors.broadcom.com"
-  },
   {
    "id": "20270121-earn-nflx",
    "date": "2027-01-21",

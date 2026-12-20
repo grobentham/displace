@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19",
- "through": "2027-05-06",
+ "updated": "2026-12-20",
+ "through": "2027-05-19",
  "events": [
   {
    "id": "20261104-adp-private-payrolls-oct",
@@ -909,7 +909,7 @@
     }
    ],
    "forecast": "-0.5%",
-   "fsrc": "TradingView consensus"
+   "fsrc": "ForexFactory consensus"
   },
   {
    "date": "2026-12-23",
@@ -929,7 +929,7 @@
     }
    ],
    "forecast": "4.3%",
-   "fsrc": "TradingView consensus"
+   "fsrc": "ForexFactory consensus"
   },
   {
    "date": "2026-12-23",
@@ -949,7 +949,7 @@
     }
    ],
    "forecast": "0.2%",
-   "fsrc": "TradingView consensus",
+   "fsrc": "ForexFactory consensus",
    "brief": {
     "asof": "2026-12-18",
     "context": "The previous reading was 0.3%. PCE is the Fed's preferred inflation gauge, measured against its 2% target. The next Fed decision is Jan 26–27."
@@ -972,8 +972,8 @@
      "previous": "701K"
     }
    ],
-   "forecast": "650K",
-   "fsrc": "TradingView consensus"
+   "forecast": "655K",
+   "fsrc": "ForexFactory consensus"
   },
   {
    "date": "2026-12-24",
@@ -995,7 +995,9 @@
    "note": "Weekly initial claims for unemployment insurance.",
    "id": "20261224-initial-jobless-claims",
    "metric": "initial claims",
-   "previous": "181K"
+   "previous": "181K",
+   "forecast": "190K",
+   "fsrc": "ForexFactory consensus"
   },
   {
    "date": "2026-12-25",
@@ -1870,6 +1872,17 @@
    "note": "Scheduled one hour before the U.S. stock market opens.",
    "auto": "public",
    "metric": "Initial claims"
+  },
+  {
+   "id": "20270519-fomc-minutes-apr-27-28-meeting",
+   "date": "2027-05-19",
+   "time": "14:00",
+   "title": "FOMC minutes (Apr 27–28 meeting)",
+   "cur": "USD",
+   "impact": "medium",
+   "src": "Federal Reserve",
+   "note": "Released three weeks after each decision.",
+   "auto": "rule"
   }
  ]
 }
