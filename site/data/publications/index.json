@@ -2,6 +2,14 @@
   "version": 1,
   "reports": [
     {
+      "id": "daily-2026-12-21",
+      "kind": "daily",
+      "title": "Daily financial intelligence — 2026-12-21",
+      "generated_at": "2026-12-21T12:50:33+00:00",
+      "sha256": "f89eb19fdedddf3a057fe78a1de56e06afc80f027e67674eef81aac9e4f6a79a",
+      "path": "reports/daily-2026-12-21.json"
+    },
+    {
       "id": "daily-2026-12-20",
       "kind": "daily",
       "title": "Daily financial intelligence — 2026-12-20",
