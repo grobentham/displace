@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-21T16:22-05:00",
+ "asof": "2026-12-21T16:46-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -865,9 +865,9 @@
     "historical_candidate": false
    },
    "usd": {
-    "b": 0.0634,
+    "b": 0.0577,
     "k": 0.0,
-    "n": 377,
+    "n": 378,
     "since": "2011-01-14",
     "bt": {
      "calls": 5,
@@ -875,14 +875,14 @@
      "rate": 0.4,
      "pval": 0.8125,
      "brierSkill": -0.003,
-     "brierSkillBase": -0.0116,
-     "baseBrier": 0.247977,
+     "brierSkillBase": -0.0123,
+     "baseBrier": 0.247796,
      "halves": [
       1.0,
       0.0
      ],
      "recent": 0.4,
-     "tested": 317
+     "tested": 318
     },
     "proven": false,
     "why": "too few tested calls",
@@ -1011,9 +1011,9 @@
     "historical_candidate": false
    },
    "usd": {
-    "b": 0.0884,
+    "b": 0.0862,
     "k": 0.55,
-    "n": 1372,
+    "n": 1373,
     "since": "2010-04-01",
     "bt": {
      "calls": 176,
@@ -1021,14 +1021,14 @@
      "rate": 0.585,
      "pval": 0.014265690373907835,
      "brierSkill": -0.0,
-     "brierSkillBase": 0.0067,
-     "baseBrier": 0.251745,
+     "brierSkillBase": 0.0066,
+     "baseBrier": 0.25173,
      "halves": [
       0.602,
       0.568
      ],
      "recent": 0.55,
-     "tested": 1311
+     "tested": 1312
     },
     "proven": false,
     "why": "not significant after correcting for the number of rules tested",
@@ -1157,9 +1157,9 @@
     "historical_candidate": false
    },
    "usd": {
-    "b": 0.1688,
+    "b": 0.1703,
     "k": 0.85,
-    "n": 1179,
+    "n": 1182,
     "since": "2011-01-03",
     "bt": {
      "calls": 130,
@@ -1167,14 +1167,14 @@
      "rate": 0.585,
      "pval": 0.03254323499431863,
      "brierSkill": 0.002,
-     "brierSkillBase": 0.0039,
-     "baseBrier": 0.250479,
+     "brierSkillBase": 0.004,
+     "baseBrier": 0.250488,
      "halves": [
       0.646,
       0.523
      ],
      "recent": 0.55,
-     "tested": 1118
+     "tested": 1121
     },
     "proven": false,
     "why": "not significant after correcting for the number of rules tested",
@@ -1303,9 +1303,9 @@
     "historical_candidate": false
    },
    "usd": {
-    "b": 0.1947,
+    "b": 0.2,
     "k": 0.5,
-    "n": 462,
+    "n": 463,
     "since": "2011-01-25",
     "bt": {
      "calls": 35,
@@ -1313,14 +1313,14 @@
      "rate": 0.314,
      "pval": 0.9916630760999396,
      "brierSkill": -0.008,
-     "brierSkillBase": -0.0025,
-     "baseBrier": 0.251387,
+     "brierSkillBase": -0.0021,
+     "baseBrier": 0.25143,
      "halves": [
       0.353,
       0.278
      ],
      "recent": 0.3,
-     "tested": 402
+     "tested": 403
     },
     "proven": false,
     "why": "right less than 55% of the time on unseen releases",
@@ -1674,9 +1674,9 @@
     },
     "usd": {
      "hot": {
-      "n": 59,
-      "up": 0.441,
-      "med": -0.032
+      "n": 60,
+      "up": 0.433,
+      "med": -0.03
      },
      "inline": {
       "n": 51,
@@ -2012,9 +2012,9 @@
       "med": 0.075
      },
      "inline": {
-      "n": 72,
-      "up": 0.528,
-      "med": 0.009
+      "n": 73,
+      "up": 0.534,
+      "med": 0.011
      },
      "cool": {
       "n": 55,
@@ -2118,8 +2118,8 @@
     },
     "usd": {
      "hot": {
-      "n": 281,
-      "up": 0.527,
+      "n": 282,
+      "up": 0.525,
       "med": 0.018
      },
      "inline": {
@@ -2934,8 +2934,8 @@
       "med": -0.068
      },
      "cool": {
-      "n": 68,
-      "up": 0.544,
+      "n": 69,
+      "up": 0.536,
       "med": 0.064
      }
     },
@@ -3035,8 +3035,8 @@
     },
     "usd": {
      "hot": {
-      "n": 58,
-      "up": 0.603,
+      "n": 59,
+      "up": 0.593,
       "med": 0.098
      },
      "inline": {
@@ -3146,9 +3146,9 @@
     },
     "usd": {
      "hot": {
-      "n": 79,
-      "up": 0.506,
-      "med": 0.004
+      "n": 80,
+      "up": 0.512,
+      "med": 0.005
      },
      "inline": {
       "n": 107,
@@ -4763,6 +4763,6 @@
  "log": [
   "tv: 3 month(s) refreshed, 3613 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 4s; proven: labor:y2"
+  "model: fit in 2s; proven: labor:y2"
  ]
 }
