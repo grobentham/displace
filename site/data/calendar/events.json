@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "through": "2027-05-19",
  "events": [
   {
@@ -1082,7 +1082,9 @@
      "label": "Quits rate",
      "previous": "2.1%"
     }
-   ]
+   ],
+   "forecast": "7.8M",
+   "fsrc": "TradingView consensus"
   },
   {
    "id": "20270106-ism-services-pmi-dec",
