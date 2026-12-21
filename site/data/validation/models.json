@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asof": "2026-12-21T01:35:32.724362+00:00",
+  "asof": "2026-12-21T11:51:18.665081+00:00",
   "plan_hash": "883ea066e20c4960c2c8f5afcace0852441d07e6c1a18d1e0b1c45eba76618cc",
   "markets": {
     "nq": {
@@ -72,12 +72,12 @@
       "n": 1997,
       "sample_n": 3304,
       "since": 2012,
-      "log_mse": 0.18769679099417055,
-      "log_mse_baseline": 0.23146031599439326,
-      "log_mse_skill": 0.1890757161209562,
-      "point_mae": 124.59248289831297,
-      "point_mae_baseline": 138.81704161182486,
-      "point_mae_skill": 0.10246983042102376,
+      "log_mse": 0.187696902326731,
+      "log_mse_baseline": 0.2314603942765421,
+      "log_mse_skill": 0.18907550938293038,
+      "point_mae": 124.59268241659036,
+      "point_mae_baseline": 138.81724113010227,
+      "point_mae_skill": 0.10246968314389981,
       "coverage": 0.7911867801702553,
       "coverage_baseline": 0.771657486229344,
       "interval_score": 1.5327879314656032,
@@ -85,7 +85,7 @@
       "direction_rolling_skill": -0.003537231567403376,
       "high_bin_skill": 0.24912033287047786,
       "low_bin_skill": 0.22302116935206961,
-      "dataset_hash": "d83c44c02611746494a6faa1c2b57cca73ac30480c5d7e7280b6634dc06fb20f",
+      "dataset_hash": "f5cf91ca24b1b533381dd3917d89a39f6bc7286f421fda6d3336b05070d4b9ee",
       "raw_n": 5379,
       "invalid_ohlc": 0,
       "original_range_stats": {

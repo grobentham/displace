@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-20T20:33-05:00",
+ "asof": "2026-12-21T06:48-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -1035,7 +1035,7 @@
     "historical_candidate": false
    },
    "y2": {
-    "b": 0.1828,
+    "b": 0.1829,
     "k": 0.65,
     "n": 1104,
     "since": "2010-04-01",
@@ -4098,7 +4098,7 @@
   ]
  },
  "moves": {
-  "asof": "2026-12-20",
+  "asof": "2026-12-21",
   "markets": {
    "gold": {
     "baseline": 2.453,
@@ -4762,6 +4762,7 @@
  },
  "log": [
   "tv: 3 month(s) refreshed, 3613 releases with a consensus surprise",
+  "history: no source answered for DTWEXBGS; using cached history",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
   "model: fit in 3s; proven: labor:y2"
  ]

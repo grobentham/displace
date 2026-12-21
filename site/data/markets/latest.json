@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-20",
+ "asof": "2026-12-21",
  "tiles": {
   "y2": {
    "label": "2-year Treasury",
@@ -606,7 +606,8 @@
     -0.427,
     -0.423,
     -0.422
-   ]
+   ],
+   "stale": true
   },
   "mort": {
    "label": "30-yr mortgage rate",
