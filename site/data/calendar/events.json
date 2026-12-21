@@ -906,6 +906,10 @@
     {
      "label": "Durable goods m/m",
      "previous": "0.2%"
+    },
+    {
+     "label": "Ex transportation m/m",
+     "previous": "0.5%"
     }
    ],
    "forecast": "-0.5%",
@@ -946,6 +950,22 @@
     {
      "label": "Core PCE m/m",
      "previous": "0.3%"
+    },
+    {
+     "label": "PCE m/m",
+     "previous": "0.3%"
+    },
+    {
+     "label": "Core PCE y/y",
+     "previous": "3.3%"
+    },
+    {
+     "label": "Personal spending m/m",
+     "previous": "0.3%"
+    },
+    {
+     "label": "Personal income m/m",
+     "previous": "0.7%"
     }
    ],
    "forecast": "0.2%",
@@ -997,7 +1017,21 @@
    "metric": "initial claims",
    "previous": "181K",
    "forecast": "190K",
-   "fsrc": "ForexFactory consensus"
+   "fsrc": "ForexFactory consensus",
+   "components": [
+    {
+     "label": "Initial claims",
+     "previous": "181K"
+    },
+    {
+     "label": "4-week average",
+     "previous": "187K"
+    },
+    {
+     "label": "Continuing claims",
+     "previous": "1.68M"
+    }
+   ]
   },
   {
    "date": "2026-12-25",
@@ -1150,15 +1184,15 @@
    "note": "",
    "id": "20270108-umich-consumer-sentiment-preliminary-jan",
    "metric": "UMich consumer sentiment index",
-   "previous": "48.0",
+   "previous": "51.5",
    "components": [
     {
      "label": "Consumer sentiment",
-     "previous": "48.0"
+     "previous": "51.5"
     },
     {
      "label": "1-yr inflation expectations",
-     "previous": "4.7%"
+     "previous": "3.7%"
     }
    ]
   },
@@ -1230,6 +1264,10 @@
      "previous": "-0.1%"
     },
     {
+     "label": "PPI ex food & energy m/m",
+     "previous": "0.4%"
+    },
+    {
      "label": "PPI final demand y/y",
      "previous": "5.7%"
     }
@@ -1250,6 +1288,14 @@
     {
      "label": "Retail sales m/m",
      "previous": "0.0%"
+    },
+    {
+     "label": "Ex autos m/m",
+     "previous": "0.0%"
+    },
+    {
+     "label": "Retail sales y/y",
+     "previous": "6.2%"
     }
    ]
   },
@@ -1283,7 +1329,18 @@
    "src": "University of Michigan",
    "note": "",
    "id": "20270122-umich-consumer-sentiment-final-jan",
-   "metric": "UMich consumer sentiment index"
+   "metric": "UMich consumer sentiment index",
+   "previous": "51.5",
+   "components": [
+    {
+     "label": "Consumer sentiment",
+     "previous": "51.5"
+    },
+    {
+     "label": "1-yr inflation expectations",
+     "previous": "3.7%"
+    }
+   ]
   },
   {
    "id": "20270126-consumer-confidence-jan",
@@ -1358,7 +1415,14 @@
    "src": "BEA",
    "note": "Scheduled one hour before the U.S. stock market opens.",
    "id": "20270128-gdp-advance-estimate-q4",
-   "metric": "real GDP growth, annualized"
+   "metric": "real GDP growth, annualized",
+   "previous": "4.3%",
+   "components": [
+    {
+     "label": "Real GDP, annualized",
+     "previous": "4.3%"
+    }
+   ]
   },
   {
    "date": "2027-01-28",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asof": "2026-12-21T19:35:41.109209+00:00",
+  "asof": "2026-12-21T20:32:15.230025+00:00",
   "plan_hash": "883ea066e20c4960c2c8f5afcace0852441d07e6c1a18d1e0b1c45eba76618cc",
   "markets": {
     "nq": {
@@ -314,14 +314,14 @@
         "rate": 0.4,
         "pval": 0.8125,
         "brierSkill": -0.003,
-        "brierSkillBase": -0.0125,
-        "baseBrier": 0.247757,
+        "brierSkillBase": -0.0116,
+        "baseBrier": 0.247977,
         "halves": [
           1.0,
           0.0
         ],
         "recent": 0.4,
-        "tested": 316
+        "tested": 317
       }
     },
     {
@@ -441,13 +441,13 @@
         "pval": 0.014265690373907835,
         "brierSkill": -0.0,
         "brierSkillBase": 0.0067,
-        "baseBrier": 0.251732,
+        "baseBrier": 0.251745,
         "halves": [
           0.602,
           0.568
         ],
         "recent": 0.55,
-        "tested": 1310
+        "tested": 1311
       }
     },
     {
@@ -477,18 +477,18 @@
       "historical_candidate": false,
       "proven": false,
       "historical_metrics": {
-        "calls": 34,
-        "hits": 20,
-        "rate": 0.588,
-        "pval": 0.19576415256597102,
-        "brierSkill": 0.02,
-        "brierSkillBase": 0.0452,
-        "baseBrier": 0.25671,
+        "calls": 26,
+        "hits": 14,
+        "rate": 0.538,
+        "pval": 0.42250949144363403,
+        "brierSkill": 0.008,
+        "brierSkillBase": 0.0324,
+        "baseBrier": 0.256261,
         "halves": [
-          0.412,
-          0.765
+          0.308,
+          0.769
         ],
-        "recent": 0.75,
+        "recent": 0.65,
         "tested": 187
       }
     },
