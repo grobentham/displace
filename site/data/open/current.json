@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asof": "2026-12-21T12:50:33.072941+00:00",
+  "asof": "2026-12-21T13:55:55.063658+00:00",
   "scope": "Recorded forecasts only; not all possible scheduled forecasts. No receipt before the target start means no prospective credit.",
   "forecast_counts": {
     "void": 2,
