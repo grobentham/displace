@@ -1,11 +1,11 @@
 {
- "date": "2026-12-21",
- "asof": "2026-12-21T15:31-05:00",
+ "date": "2026-12-22",
+ "asof": "2026-12-21T16:21-05:00",
  "headline": "No major US data today",
- "overnight": "At the Fri Dec 18 close, the 10-year Treasury yield was 4.98% (down 1 bp), the 2-year 4.81%, the Fed's broad dollar index 125.2 (little changed) and WTI crude $77.73 (down 1.8%).",
+ "overnight": "At the Mon Dec 21 close, the 10-year Treasury yield was 5.02% (up 4 bp), the 2-year 4.86% (up 5 bp), the Fed's broad dollar index 125.9 (up 0.1%) and WTI crude $77.73 (down 1.8%).",
  "overnightLabel": "Latest close",
  "today": [],
  "recent": [],
- "focus": "The next Fed decision is Jan 26–27, 37 days away.",
+ "focus": "The next Fed decision is Jan 26–27, 36 days away.",
  "note": "Built automatically from official release schedules and Federal Reserve data. Education only, not a forecast or financial advice."
 }

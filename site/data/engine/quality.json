@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-21T15:31-05:00",
- "passed": 25,
+ "asof": "2026-12-21T16:21-05:00",
+ "passed": 26,
  "total": 29,
  "critical": 0,
  "rejected": [],
@@ -23,12 +23,6 @@
    "name": "source: release calendar for adp",
    "ok": false,
    "detail": "no dates returned; keeping existing dates",
-   "critical": false
-  },
-  {
-   "name": "market: usd",
-   "ok": false,
-   "detail": "last data 2026-12-11 (10 days old)",
    "critical": false
   }
  ]
