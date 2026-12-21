@@ -2,6 +2,45 @@
  "version": 2,
  "editions": [
   {
+   "date": "2026-12-22",
+   "opensAt": "2026-12-22T07:00+08:00",
+   "generatedAt": "2026-12-22T06:44:05+08:00",
+   "updates": [],
+   "upcoming": [],
+   "moreReleases": [],
+   "focus": null,
+   "nextFed": "Jan 26–27",
+   "otherCloses": [
+    "At the Fri Dec 18 close, the Fed's broad dollar index 125.9 (up 0.1%)."
+   ],
+   "treasury": {
+    "date": "2026-12-21",
+    "yield": 4.86,
+    "changeBp": 5
+   },
+   "outlook": {
+    "label": "Bearish tilt",
+    "reason": "Both yields rose by at least 3 bp, adding pressure on tech valuations.",
+    "rates": {
+     "date": "2026-12-21",
+     "twoYearBp": 5,
+     "tenYearBp": 4,
+     "twoYearYield": 4.86,
+     "tenYearYield": 5.02
+    },
+    "thresholdBp": 3
+   },
+   "earnings": {
+    "reports": [],
+    "upcoming": [],
+    "sourcesRead": 6,
+    "sourcesTotal": 6
+   },
+   "calendarCovered": true,
+   "feedsChecked": true,
+   "feedIssues": false
+  },
+  {
    "date": "2026-12-21",
    "opensAt": "2026-12-21T07:00+08:00",
    "generatedAt": "2026-12-21T06:44:16+08:00",
@@ -26,37 +65,6 @@
      "twoYearYield": 4.81,
      "tenYearYield": 4.98
     },
-    "thresholdBp": 3
-   },
-   "earnings": {
-    "reports": [],
-    "upcoming": [],
-    "sourcesRead": 6,
-    "sourcesTotal": 6
-   },
-   "calendarCovered": true,
-   "feedsChecked": true,
-   "feedIssues": false
-  },
-  {
-   "date": "2026-12-20",
-   "opensAt": "2026-12-20T07:00+08:00",
-   "generatedAt": "2026-12-20T06:44:04+08:00",
-   "updates": [],
-   "upcoming": [],
-   "moreReleases": [],
-   "focus": null,
-   "nextFed": "Jan 26–27",
-   "otherCloses": [],
-   "treasury": {
-    "date": "2026-12-18",
-    "yield": 4.81,
-    "changeBp": 0
-   },
-   "outlook": {
-    "label": "No U.S. session",
-    "reason": "U.S. cash equities are closed during this edition’s window.",
-    "rates": null,
     "thresholdBp": 3
    },
    "earnings": {
