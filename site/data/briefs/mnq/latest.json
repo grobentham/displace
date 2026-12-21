@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-21",
-  "asof": "2026-12-18T22:25+00:00",
+  "date": "2026-12-22",
+  "asof": "2026-12-21T22:11+00:00",
   "session": {
-    "open": "2026-12-20T18:00:00-05:00",
-    "close": "2026-12-21T17:00:00-05:00",
+    "open": "2026-12-21T18:00:00-05:00",
+    "close": "2026-12-22T17:00:00-05:00",
     "halts": []
   },
   "range": {
-    "points": 754.487677,
-    "lo": 444.239604,
-    "hi": 1288.905179
+    "points": 523.983043,
+    "lo": 308.616757,
+    "hi": 892.93536
   },
   "levels": {
     "high": {
-      "price": 28153.25,
-      "probability": 0.838
+      "price": 28342.25,
+      "probability": 0.742
     },
     "low": {
-      "price": 27371.0,
-      "probability": 0.223
+      "price": 27972.5,
+      "probability": 0.664
     }
   },
   "news": [],
-  "live_count": 11,
-  "forecast_id": "3bc5dfa6ed28dfadd6de50da5a8f2a151afeffe186a81b9b2e8d4e12320e79b9"
+  "live_count": 12,
+  "forecast_id": "f7fc33a3d2c93bcb5d37d1c91c96aaa361fa8705cef7b61a103ba6974f398d7d"
 }
