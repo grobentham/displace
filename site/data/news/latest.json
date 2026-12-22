@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-22T14:26:20+00:00",
+ "checkedAt": "2026-12-22T15:26:00+00:00",
  "sources": {
   "Federal Reserve": true,
   "European Central Bank": true,
@@ -8,18 +8,18 @@
  "sourceHealth": {
   "Federal Reserve": {
    "state": "available",
-   "checkedAt": "2026-12-22T14:26:20+00:00",
-   "lastSuccessAt": "2026-12-22T14:26:20+00:00"
+   "checkedAt": "2026-12-22T15:26:00+00:00",
+   "lastSuccessAt": "2026-12-22T15:26:00+00:00"
   },
   "European Central Bank": {
    "state": "available",
-   "checkedAt": "2026-12-22T14:26:20+00:00",
-   "lastSuccessAt": "2026-12-22T14:26:20+00:00"
+   "checkedAt": "2026-12-22T15:26:00+00:00",
+   "lastSuccessAt": "2026-12-22T15:26:00+00:00"
   },
   "Bank of England": {
    "state": "available",
-   "checkedAt": "2026-12-22T14:26:20+00:00",
-   "lastSuccessAt": "2026-12-22T14:26:20+00:00"
+   "checkedAt": "2026-12-22T15:26:00+00:00",
+   "lastSuccessAt": "2026-12-22T15:26:00+00:00"
   }
  },
  "items": [
@@ -126,15 +126,6 @@
    "published": "2026-12-03T13:30:00+00:00",
    "analysis": "Jobless claims came in at 181K against a 192K forecast, below expectations. The previous reading was 189K, revised to 191K. 4-week average 194K (previous 196K); Continuing claims 1.73M (previous 1.69M). The initial claims reading was the lowest since at least week to Jan 4.",
    "context": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings."
-  },
-  {
-   "id": "20261201-jolts-job-openings-oct",
-   "title": "JOLTS job openings (Oct)",
-   "source": "BLS",
-   "url": "https://alfred.stlouisfed.org/series?seid=JTSJOL&vintage_date=2026-12-01",
-   "published": "2026-12-01T15:00:00+00:00",
-   "analysis": "Job openings came in at 7.74M against a 7.4M forecast, above expectations. The previous reading was 7.52M, revised to 7.53M. Quits rate 2.1% (previous 2.2%). The job openings reading was the highest since May 2024.",
-   "context": "Job openings and the quits rate capture different aspects of labor demand and workers' willingness to change jobs."
   },
   {
    "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
