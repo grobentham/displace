@@ -2,6 +2,88 @@
  "version": 2,
  "editions": [
   {
+   "date": "2026-12-23",
+   "opensAt": "2026-12-23T07:00+08:00",
+   "generatedAt": "2026-12-23T06:45:45+08:00",
+   "updates": [],
+   "upcoming": [
+    {
+     "at": "2026-12-23T21:30+08:00",
+     "title": "PCE inflation · Personal income and outlays (Nov)",
+     "watch": "Watch monthly core inflation and whether consumer spending is strengthening or slowing.",
+     "source": "BEA",
+     "metric": "core PCE price index month-on-month",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "forecastSource": "ForexFactory consensus"
+    },
+    {
+     "at": "2026-12-23T21:30+08:00",
+     "title": "Durable goods orders (Nov)",
+     "source": "Census Bureau",
+     "metric": "durable goods orders month-on-month",
+     "forecast": "-0.7%",
+     "previous": "0.2%",
+     "forecastSource": "ForexFactory consensus"
+    },
+    {
+     "at": "2026-12-23T21:30+08:00",
+     "title": "GDP, third estimate (Q3)",
+     "watch": "Headline U.S. GDP growth is annualized. Subsequent estimates add data and may revise the same quarter.",
+     "source": "BEA",
+     "metric": "real GDP growth, annualized",
+     "forecast": "4.3%",
+     "previous": "2.2%",
+     "forecastSource": "ForexFactory consensus"
+    }
+   ],
+   "moreReleases": [
+    {
+     "at": "2026-12-23T23:00+08:00",
+     "title": "New home sales (Nov)",
+     "source": "Census Bureau",
+     "metric": "new home sales, annualized rate",
+     "forecast": "655K",
+     "previous": "701K",
+     "forecastSource": "ForexFactory consensus"
+    }
+   ],
+   "focus": {
+    "title": "PCE inflation",
+    "at": "2026-12-23T21:30+08:00"
+   },
+   "nextFed": "Jan 26–27",
+   "otherCloses": [
+    "At the Fri Dec 18 close, the Fed's broad dollar index 125.9 (up 0.1%)."
+   ],
+   "treasury": {
+    "date": "2026-12-22",
+    "yield": 4.85,
+    "changeBp": -1
+   },
+   "outlook": {
+    "label": "Neutral",
+    "reason": "Neither yield moved by the 3 bp needed for a rates tilt.",
+    "rates": {
+     "date": "2026-12-22",
+     "twoYearBp": -1,
+     "tenYearBp": 0,
+     "twoYearYield": 4.85,
+     "tenYearYield": 5.02
+    },
+    "thresholdBp": 3
+   },
+   "earnings": {
+    "reports": [],
+    "upcoming": [],
+    "sourcesRead": 6,
+    "sourcesTotal": 6
+   },
+   "calendarCovered": true,
+   "feedsChecked": true,
+   "feedIssues": false
+  },
+  {
    "date": "2026-12-22",
    "opensAt": "2026-12-22T07:00+08:00",
    "generatedAt": "2026-12-22T06:44:05+08:00",
@@ -27,43 +109,6 @@
      "tenYearBp": 4,
      "twoYearYield": 4.86,
      "tenYearYield": 5.02
-    },
-    "thresholdBp": 3
-   },
-   "earnings": {
-    "reports": [],
-    "upcoming": [],
-    "sourcesRead": 6,
-    "sourcesTotal": 6
-   },
-   "calendarCovered": true,
-   "feedsChecked": true,
-   "feedIssues": false
-  },
-  {
-   "date": "2026-12-21",
-   "opensAt": "2026-12-21T07:00+08:00",
-   "generatedAt": "2026-12-21T06:44:16+08:00",
-   "updates": [],
-   "upcoming": [],
-   "moreReleases": [],
-   "focus": null,
-   "nextFed": "Jan 26–27",
-   "otherCloses": [],
-   "treasury": {
-    "date": "2026-12-18",
-    "yield": 4.81,
-    "changeBp": 0
-   },
-   "outlook": {
-    "label": "Neutral",
-    "reason": "Neither yield moved by the 3 bp needed for a rates tilt.",
-    "rates": {
-     "date": "2026-12-18",
-     "twoYearBp": 0,
-     "tenYearBp": -1,
-     "twoYearYield": 4.81,
-     "tenYearYield": 4.98
     },
     "thresholdBp": 3
    },
