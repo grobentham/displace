@@ -1,11 +1,28 @@
 {
- "date": "2026-12-22",
- "asof": "2026-12-22T15:56-05:00",
- "headline": "No major US data today",
+ "date": "2026-12-23",
+ "asof": "2026-12-22T16:45-05:00",
+ "headline": "PCE inflation at 08:30 NY, plus 3 more",
  "overnight": "At the Tue Dec 22 close, the 10-year Treasury yield was 5.02% (unchanged), the 2-year 4.85% (down 1 bp), the Fed's broad dollar index 125.9 (up 0.1%) and WTI crude $77.73 (down 1.8%).",
  "overnightLabel": "Latest close",
- "today": [],
+ "today": [
+  {
+   "time": "08:30",
+   "item": "Durable goods orders (Nov) · forecast -0.7% · previous 0.2%"
+  },
+  {
+   "time": "08:30",
+   "item": "GDP, third estimate (Q3) · forecast 4.3% · previous 2.2%"
+  },
+  {
+   "time": "08:30",
+   "item": "PCE inflation · Personal income and outlays (Nov) · forecast 0.2% · previous 0.3%"
+  },
+  {
+   "time": "10:00",
+   "item": "New home sales (Nov) · forecast 655K · previous 701K"
+  }
+ ],
  "recent": [],
- "focus": "The next Fed decision is Jan 26–27, 36 days away.",
+ "focus": "PCE inflation: PCE is the Fed's preferred inflation gauge, measured against its 2% target. The next Fed decision is Jan 26–27, 35 days away.",
  "note": "Built automatically from official release schedules and Federal Reserve data. Education only, not a forecast or financial advice."
 }
