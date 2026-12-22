@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22T10:26-05:00",
+ "asof": "2026-12-22T13:20-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -766,19 +766,19 @@
    "group": "sentiment"
   },
   "umich:nq2h": {
-   "calls": 16,
-   "hits": 7,
+   "calls": 17,
+   "hits": 8,
    "proven": false,
    "why": "too few tested calls",
-   "brierSkill": -0.02,
+   "brierSkill": -0.014,
    "group": "sentiment"
   },
   "conf:nq2h": {
-   "calls": 16,
-   "hits": 7,
+   "calls": 17,
+   "hits": 8,
    "proven": false,
    "why": "too few tested calls",
-   "brierSkill": -0.02,
+   "brierSkill": -0.014,
    "group": "sentiment"
   },
   "homes:gold": {
@@ -1351,9 +1351,9 @@
     "historical_candidate": false
    },
    "gold2h": {
-    "b": -0.0034,
+    "b": 0.0387,
     "k": 0.0,
-    "n": 90,
+    "n": 91,
     "since": "2024-06-28",
     "bt": {
      "calls": 1,
@@ -1361,38 +1361,38 @@
      "rate": 0.0,
      "pval": 1.0,
      "brierSkill": -0.005,
-     "brierSkillBase": -0.1888,
-     "baseBrier": 0.211437,
+     "brierSkillBase": -0.1661,
+     "baseBrier": 0.215533,
      "halves": [
       0,
       0.0
      ],
      "recent": 0.0,
-     "tested": 65
+     "tested": 66
     },
     "proven": false,
     "why": "too few tested calls",
     "historical_candidate": false
    },
    "nq2h": {
-    "b": 0.2302,
-    "k": 0.45,
-    "n": 89,
+    "b": 0.2648,
+    "k": 0.6,
+    "n": 90,
     "since": "2024-06-28",
     "bt": {
-     "calls": 16,
-     "hits": 7,
-     "rate": 0.438,
-     "pval": 0.7727508544921875,
-     "brierSkill": -0.02,
-     "brierSkillBase": -0.0125,
-     "baseBrier": 0.251758,
+     "calls": 17,
+     "hits": 8,
+     "rate": 0.471,
+     "pval": 0.6854705810546875,
+     "brierSkill": -0.014,
+     "brierSkillBase": -0.0026,
+     "baseBrier": 0.252909,
      "halves": [
       0.5,
-      0.375
+      0.444
      ],
-     "recent": 0.438,
-     "tested": 64
+     "recent": 0.471,
+     "tested": 65
     },
     "proven": false,
     "why": "too few tested calls",
@@ -3335,9 +3335,9 @@
       "med": 0.271
      },
      "cool": {
-      "n": 5,
-      "up": 0.8,
-      "med": 0.084
+      "n": 6,
+      "up": 0.667,
+      "med": 0.048
      }
     },
     "nq2h": {
@@ -3352,9 +3352,9 @@
       "med": 0.1
      },
      "cool": {
-      "n": 5,
-      "up": 0.8,
-      "med": 0.308
+      "n": 6,
+      "up": 0.667,
+      "med": 0.293
      }
     }
    }
@@ -4889,6 +4889,6 @@
  "log": [
   "tv: 3 month(s) refreshed, 3614 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 1s; proven: labor:y2"
+  "model: fit in 3s; proven: labor:y2"
  ]
 }

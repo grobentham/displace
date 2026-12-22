@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "through": "2027-05-19",
  "events": [
   {
@@ -912,7 +912,7 @@
      "previous": "0.5%"
     }
    ],
-   "forecast": "-0.5%",
+   "forecast": "-0.7%",
    "fsrc": "ForexFactory consensus"
   },
   {
