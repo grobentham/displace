@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "policy": "Current-vintage descriptive percentiles, not a point-in-time backtest or forecast. Equal-weight components; all required; each series in one index only. Daily and weekly scores compare with the prior 5 years of readings (credit spreads: 3 years, all FRED provides), monthly with the prior 10 years. A reading is stale when more than 10 (daily), 21 (weekly) or 75 (monthly) days have passed since the end of the period it covers. Higher scores represent more of the named condition, not universally good or bad. Review provider usage rights before commercial use.",
   "indices": [
     {
       "id": "D-GROWTH",
       "name": "Growth momentum",
-      "score": null,
-      "status": "unavailable",
+      "score": 73.75,
+      "status": "available",
       "components": [
         {
           "id": "INDPRO",
@@ -15,11 +15,11 @@
           "frequency": "monthly",
           "sign": 1,
           "source": "https://fred.stlouisfed.org/series/INDPRO",
-          "score": 72.5,
+          "score": 74.17,
           "status": "available",
-          "observation_date": "2026-10-01",
-          "value": 1.6594,
-          "age_days": 51,
+          "observation_date": "2026-11-01",
+          "value": 1.841,
+          "age_days": 22,
           "history_n": 120
         },
         {
@@ -28,11 +28,11 @@
           "frequency": "monthly",
           "sign": 1,
           "source": "https://fred.stlouisfed.org/series/RRSFS",
-          "score": null,
-          "status": "stale",
-          "observation_date": "2026-09-01",
-          "value": 2.7495,
-          "age_days": 82,
+          "score": 73.33,
+          "status": "available",
+          "observation_date": "2026-11-01",
+          "value": 2.4249,
+          "age_days": 22,
           "history_n": 120
         }
       ]
@@ -40,8 +40,8 @@
     {
       "id": "D-INFLATION",
       "name": "Inflation pressure",
-      "score": null,
-      "status": "unavailable",
+      "score": 77.92,
+      "status": "available",
       "components": [
         {
           "id": "CPIAUCSL",
@@ -49,11 +49,11 @@
           "frequency": "monthly",
           "sign": 1,
           "source": "https://fred.stlouisfed.org/series/CPIAUCSL",
-          "score": null,
-          "status": "stale",
-          "observation_date": "2026-09-01",
-          "value": 3.7173,
-          "age_days": 82,
+          "score": 76.67,
+          "status": "available",
+          "observation_date": "2026-11-01",
+          "value": 3.7325,
+          "age_days": 22,
           "history_n": 120
         },
         {
@@ -66,7 +66,7 @@
           "status": "available",
           "observation_date": "2026-10-01",
           "value": 3.8446,
-          "age_days": 51,
+          "age_days": 52,
           "history_n": 120
         }
       ]
@@ -74,7 +74,7 @@
     {
       "id": "D-STRESS",
       "name": "Financial stress",
-      "score": 55.86,
+      "score": 63.47,
       "status": "available",
       "components": [
         {
@@ -83,11 +83,11 @@
           "frequency": "weekly",
           "sign": 1,
           "source": "https://fred.stlouisfed.org/series/NFCI",
-          "score": 49.04,
+          "score": 44.62,
           "status": "available",
-          "observation_date": "2026-12-04",
-          "value": -0.422,
-          "age_days": 17,
+          "observation_date": "2026-12-11",
+          "value": -0.433,
+          "age_days": 11,
           "history_n": 260
         },
         {
@@ -96,11 +96,11 @@
           "frequency": "weekly",
           "sign": 1,
           "source": "https://fred.stlouisfed.org/series/STLFSI4",
-          "score": 62.69,
+          "score": 82.31,
           "status": "available",
-          "observation_date": "2026-12-04",
-          "value": -0.4519,
-          "age_days": 17,
+          "observation_date": "2026-12-11",
+          "value": -0.2243,
+          "age_days": 11,
           "history_n": 260
         }
       ]
@@ -108,8 +108,8 @@
     {
       "id": "D-LIQUIDITY",
       "name": "Monetary conditions proxy (easier = higher)",
-      "score": null,
-      "status": "unavailable",
+      "score": 33.07,
+      "status": "available",
       "components": [
         {
           "id": "DFII10",
@@ -117,11 +117,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/DFII10",
-          "score": null,
-          "status": "stale",
-          "observation_date": "2026-12-08",
-          "value": 2.88,
-          "age_days": 13,
+          "score": 2.02,
+          "status": "available",
+          "observation_date": "2026-12-18",
+          "value": 2.84,
+          "age_days": 4,
           "history_n": 1260
         },
         {
@@ -130,11 +130,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/DFF",
-          "score": null,
-          "status": "stale",
-          "observation_date": "2026-12-08",
-          "value": 3.89,
-          "age_days": 13,
+          "score": 64.13,
+          "status": "available",
+          "observation_date": "2026-12-18",
+          "value": 4.14,
+          "age_days": 4,
           "history_n": 1260
         }
       ]
@@ -142,8 +142,8 @@
     {
       "id": "D-RISK",
       "name": "Risk appetite proxy (VIX, inverted)",
-      "score": null,
-      "status": "unavailable",
+      "score": 52.1,
+      "status": "available",
       "components": [
         {
           "id": "VIXCLS",
@@ -151,11 +151,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/VIXCLS",
-          "score": null,
-          "status": "stale",
-          "observation_date": "2026-12-08",
-          "value": 21.83,
-          "age_days": 13,
+          "score": 52.1,
+          "status": "available",
+          "observation_date": "2026-12-18",
+          "value": 17.39,
+          "age_days": 4,
           "history_n": 1260
         }
       ]
@@ -163,8 +163,8 @@
     {
       "id": "D-CREDIT",
       "name": "Credit stress",
-      "score": null,
-      "status": "unavailable",
+      "score": 92.13,
+      "status": "available",
       "components": [
         {
           "id": "BAMLH0A0HYM2",
@@ -173,11 +173,11 @@
           "sign": 1,
           "window": 750,
           "source": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "score": null,
-          "status": "stale",
-          "observation_date": "2026-12-08",
-          "value": 3.6,
-          "age_days": 13,
+          "score": 95.13,
+          "status": "available",
+          "observation_date": "2026-12-18",
+          "value": 3.65,
+          "age_days": 4,
           "history_n": 750
         },
         {
@@ -187,11 +187,11 @@
           "sign": 1,
           "window": 750,
           "source": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-          "score": null,
-          "status": "stale",
-          "observation_date": "2026-12-08",
-          "value": 0.95,
-          "age_days": 13,
+          "score": 89.13,
+          "status": "available",
+          "observation_date": "2026-12-18",
+          "value": 0.97,
+          "age_days": 4,
           "history_n": 750
         }
       ]
