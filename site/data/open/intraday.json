@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-22T22:46:07+00:00",
- "last_seen": "2026-12-22T19:43:47+00:00",
+ "asof": "2026-12-22T23:58:59+00:00",
+ "last_seen": "2026-12-22T22:57:35+00:00",
  "limitations": [
   "The witness reads every 10 minutes from 09:20 to 13:00 New York, then hourly to 17:00; a trade that starts and finishes between two readings is unwitnessed, not counted.",
   "Lock and fill times are Iron Brain's own clock; the witness proves only that a decision was public no later than the commit that recorded it.",
