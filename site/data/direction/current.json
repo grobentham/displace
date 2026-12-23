@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22T20:48-05:00",
+ "asof": "2026-12-22T21:41-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -3744,7 +3744,7 @@
      "hi": 3.89,
      "normal": 2.45,
      "mult": 0.962,
-     "pts": 85.3,
+     "pts": 85.5,
      "n": 166,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3852,7 +3852,7 @@
      "hi": 5.23,
      "normal": 2.45,
      "mult": 1.141,
-     "pts": 101.2,
+     "pts": 101.4,
      "n": 19,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3952,7 +3952,7 @@
      "hi": 4.7,
      "normal": 2.45,
      "mult": 0.972,
-     "pts": 86.2,
+     "pts": 86.4,
      "n": 171,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4066,7 +4066,7 @@
      "hi": 4.72,
      "normal": 2.45,
      "mult": 1.04,
-     "pts": 92.2,
+     "pts": 92.4,
      "n": 840,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4192,7 +4192,7 @@
      "hi": 3.93,
      "normal": 2.45,
      "mult": 1.029,
-     "pts": 91.3,
+     "pts": 91.4,
      "n": 120,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4228,7 +4228,7 @@
   "markets": {
    "gold": {
     "baseline": 2.453,
-    "close": 3615.800048828125,
+    "close": 3622.89990234375,
     "asof": "2026-12-22"
    },
    "nq": {
@@ -4585,15 +4585,15 @@
      "n": 191,
      "since": "2011-01-25",
      "mult": 0.929,
-     "lo": 0.626,
+     "lo": 0.578,
      "hi": 1.582,
-     "medRange": 1.429,
+     "medRange": 1.41,
      "bt": {
       "tests": 179,
       "skill": -0.004,
       "beatNaive": 0.508,
       "pval": 0.44061173670925746,
-      "coverage": 0.804
+      "coverage": 0.799
      },
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation",
@@ -4889,6 +4889,6 @@
  "log": [
   "tv: 3 month(s) refreshed, 3614 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 1s; proven: labor:y2"
+  "model: fit in 4s; proven: labor:y2"
  ]
 }
