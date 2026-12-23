@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-24",
+  "asof": "2026-12-23T22:26+00:00",
+  "session": {
+    "open": "2026-12-23T18:00:00-05:00",
+    "close": "2026-12-24T13:15:00-05:00",
+    "halts": []
+  },
+  "range": {
+    "points": 552.833433,
+    "lo": 325.509574,
+    "hi": 941.722783
+  },
+  "levels": {
+    "high": {
+      "price": 28205.0,
+      "probability": 0.847
+    },
+    "low": {
+      "price": 27585.0,
+      "probability": 0.227
+    }
+  },
+  "news": [
+    {
+      "title": "Initial jobless claims",
+      "instant": "2026-12-24T08:30:00-05:00",
+      "time_ny": "08:30",
+      "impact": "medium"
+    }
+  ],
+  "live_count": 14,
+  "forecast_id": "a9211803f72fe5d88db857a20b900dd2cc211e94aaa060f3f37c86c6345646ea"
+}
