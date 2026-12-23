@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "tiles": {
   "y2": {
    "label": "2-year Treasury",
@@ -575,7 +575,8 @@
     83.75,
     79.19,
     77.73
-   ]
+   ],
+   "stale": true
   },
   "nfci": {
    "label": "Financial conditions (Chicago Fed)",
