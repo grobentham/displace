@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asof": "2026-12-23T15:26:27.066794+00:00",
+  "asof": "2026-12-23T18:17:41.967371+00:00",
   "plan_hash": "883ea066e20c4960c2c8f5afcace0852441d07e6c1a18d1e0b1c45eba76618cc",
   "markets": {
     "nq": {
@@ -8,15 +8,15 @@
       "n": 1999,
       "sample_n": 3598,
       "since": 2012,
-      "log_mse": 0.1855254792077504,
+      "log_mse": 0.18552547920775037,
       "log_mse_baseline": 0.22248962284075577,
-      "log_mse_skill": 0.1661387311508996,
-      "point_mae": 66.56718964576146,
+      "log_mse_skill": 0.16613873115089972,
+      "point_mae": 66.56718964576147,
       "point_mae_baseline": 74.40082962139104,
-      "point_mae_skill": 0.10528968582061782,
+      "point_mae_skill": 0.1052896858206177,
       "coverage": 0.7568784392196098,
       "coverage_baseline": 0.7373686843421711,
-      "interval_score": 1.5438393939290236,
+      "interval_score": 1.5438393939290234,
       "interval_score_baseline": 1.690549442434286,
       "direction_rolling_skill": -0.0025773448855481718,
       "high_bin_skill": 0.2584708363755973,
@@ -40,15 +40,15 @@
       "n": 1999,
       "sample_n": 3598,
       "since": 2012,
-      "log_mse": 0.19381468309169028,
+      "log_mse": 0.19381468309169025,
       "log_mse_baseline": 0.24336070650260574,
-      "log_mse_skill": 0.20359089239570793,
+      "log_mse_skill": 0.20359089239570805,
       "point_mae": 16.747495399367672,
       "point_mae_baseline": 19.062505282308795,
       "point_mae_skill": 0.12144310774773126,
       "coverage": 0.7693846923461731,
       "coverage_baseline": 0.7398699349674838,
-      "interval_score": 1.5665462379181656,
+      "interval_score": 1.5665462379181658,
       "interval_score_baseline": 1.771583784288728,
       "direction_rolling_skill": -0.003590710947483311,
       "high_bin_skill": 0.22359430739355723,
@@ -72,12 +72,12 @@
       "n": 1999,
       "sample_n": 3306,
       "since": 2012,
-      "log_mse": 0.18787384106847288,
+      "log_mse": 0.1878738410684729,
       "log_mse_baseline": 0.23163464021382213,
-      "log_mse_skill": 0.18892165310401599,
-      "point_mae": 124.82156052568416,
+      "log_mse_skill": 0.18892165310401587,
+      "point_mae": 124.82156052568419,
       "point_mae_baseline": 139.05641091756064,
-      "point_mae_skill": 0.10236745143893855,
+      "point_mae_skill": 0.10236745143893833,
       "coverage": 0.7903951975987994,
       "coverage_baseline": 0.7708854427213607,
       "interval_score": 1.5330860528574553,
@@ -107,9 +107,9 @@
       "log_mse": 0.15510591584227224,
       "log_mse_baseline": 0.17178374078652445,
       "log_mse_skill": 0.09708616699049377,
-      "point_mae": 14.335441449500847,
+      "point_mae": 14.335441449500848,
       "point_mae_baseline": 15.126791398086622,
-      "point_mae_skill": 0.05231446165681064,
+      "point_mae_skill": 0.05231446165681053,
       "coverage": 0.8123123123123123,
       "coverage_baseline": 0.8273273273273273,
       "interval_score": 1.413634626318402,
@@ -136,15 +136,15 @@
       "n": 1067,
       "sample_n": 1619,
       "since": 2018,
-      "log_mse": 0.318172095763175,
+      "log_mse": 0.31817209576317507,
       "log_mse_baseline": 0.3388419905786006,
-      "log_mse_skill": 0.06100157415593632,
-      "point_mae": 15.165042997975744,
+      "log_mse_skill": 0.06100157415593621,
+      "point_mae": 15.16504299797575,
       "point_mae_baseline": 16.21273249102238,
-      "point_mae_skill": 0.06462140133544925,
+      "point_mae_skill": 0.06462140133544891,
       "coverage": 0.8828491096532334,
       "coverage_baseline": 0.85941893158388,
-      "interval_score": 1.991853277279124,
+      "interval_score": 1.9918532772791244,
       "interval_score_baseline": 2.079316754838153,
       "direction_rolling_skill": -0.001704086346206335,
       "high_bin_skill": 0.13714087205918846,
@@ -171,9 +171,9 @@
       "log_mse": 0.13562098637488365,
       "log_mse_baseline": 0.14953054310043476,
       "log_mse_skill": 0.09302150876432325,
-      "point_mae": 0.6368277441667555,
+      "point_mae": 0.6368277441667554,
       "point_mae_baseline": 0.6701139624852608,
-      "point_mae_skill": 0.04967247391034246,
+      "point_mae_skill": 0.049672473910342574,
       "coverage": 0.7961942914371557,
       "coverage_baseline": 0.7916875312969455,
       "interval_score": 1.2848765878933504,
@@ -200,12 +200,12 @@
       "n": 1999,
       "sample_n": 3590,
       "since": 2012,
-      "log_mse": 0.16888128965064214,
+      "log_mse": 0.16888128965064217,
       "log_mse_baseline": 0.1748342886427099,
-      "log_mse_skill": 0.03404937920520412,
-      "point_mae": 0.0026417888391171056,
+      "log_mse_skill": 0.03404937920520401,
+      "point_mae": 0.002641788839117106,
       "point_mae_baseline": 0.002691010176872789,
-      "point_mae_skill": 0.01829102623940404,
+      "point_mae_skill": 0.01829102623940393,
       "coverage": 0.7703851925962981,
       "coverage_baseline": 0.7778889444722361,
       "interval_score": 1.4574448967901068,
@@ -232,12 +232,12 @@
       "n": 666,
       "sample_n": 1180,
       "since": 2022,
-      "log_mse": 0.29252929310926795,
+      "log_mse": 0.292529293109268,
       "log_mse_baseline": 0.33975245383466374,
-      "log_mse_skill": 0.13899284668117906,
-      "point_mae": 917.5662607028343,
+      "log_mse_skill": 0.13899284668117895,
+      "point_mae": 917.5662607028341,
       "point_mae_baseline": 963.5162431043133,
-      "point_mae_skill": 0.04768988870746449,
+      "point_mae_skill": 0.0476898887074646,
       "coverage": 0.8093093093093093,
       "coverage_baseline": 0.8228228228228228,
       "interval_score": 1.876192680327221,
@@ -356,14 +356,14 @@
         "rate": 0.692,
         "pval": 0.03775934875011444,
         "brierSkill": 0.004,
-        "brierSkillBase": 0.0357,
-        "baseBrier": 0.25813,
+        "brierSkillBase": 0.0383,
+        "baseBrier": 0.258865,
         "halves": [
           0.769,
           0.615
         ],
         "recent": 0.65,
-        "tested": 62
+        "tested": 63
       }
     },
     {
@@ -376,15 +376,15 @@
         "hits": 18,
         "rate": 0.75,
         "pval": 0.011327922344207764,
-        "brierSkill": 0.074,
-        "brierSkillBase": 0.1087,
-        "baseBrier": 0.259715,
+        "brierSkill": 0.073,
+        "brierSkillBase": 0.1089,
+        "baseBrier": 0.260114,
         "halves": [
           0.833,
           0.667
         ],
         "recent": 0.75,
-        "tested": 63
+        "tested": 64
       }
     },
     {
@@ -477,19 +477,19 @@
       "historical_candidate": false,
       "proven": false,
       "historical_metrics": {
-        "calls": 34,
-        "hits": 20,
-        "rate": 0.588,
-        "pval": 0.19576415256597102,
-        "brierSkill": 0.02,
-        "brierSkillBase": 0.0452,
-        "baseBrier": 0.25671,
+        "calls": 35,
+        "hits": 21,
+        "rate": 0.6,
+        "pval": 0.15525232953950763,
+        "brierSkill": 0.022,
+        "brierSkillBase": 0.0477,
+        "baseBrier": 0.256845,
         "halves": [
           0.412,
-          0.765
+          0.778
         ],
         "recent": 0.75,
-        "tested": 187
+        "tested": 188
       }
     },
     {
@@ -503,14 +503,14 @@
         "rate": 0.4,
         "pval": 0.8125,
         "brierSkill": -0.006,
-        "brierSkillBase": -0.0011,
-        "baseBrier": 0.2513,
+        "brierSkillBase": -0.0009,
+        "baseBrier": 0.251344,
         "halves": [
           0.5,
           0.333
         ],
         "recent": 0.4,
-        "tested": 188
+        "tested": 189
       }
     },
     {
@@ -608,14 +608,14 @@
         "rate": 0.49,
         "pval": 0.6101160347234629,
         "brierSkill": -0.012,
-        "brierSkillBase": 0.0159,
-        "baseBrier": 0.25698,
+        "brierSkillBase": 0.0153,
+        "baseBrier": 0.256919,
         "halves": [
           0.52,
           0.462
         ],
         "recent": 0.4,
-        "tested": 159
+        "tested": 160
       }
     },
     {
@@ -629,14 +629,14 @@
         "rate": 0.438,
         "pval": 0.7727508544921875,
         "brierSkill": -0.027,
-        "brierSkillBase": -0.0157,
+        "brierSkillBase": -0.0155,
         "baseBrier": 0.252802,
         "halves": [
           0.875,
           0.0
         ],
         "recent": 0.438,
-        "tested": 159
+        "tested": 160
       }
     },
     {

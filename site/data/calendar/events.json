@@ -1118,7 +1118,9 @@
    "src": "Dept. of Labor",
    "note": "Weekly initial claims for unemployment insurance.",
    "id": "20261231-initial-jobless-claims",
-   "metric": "initial claims"
+   "metric": "initial claims",
+   "forecast": "190K",
+   "fsrc": "TradingView consensus"
   },
   {
    "date": "2027-01-01",
@@ -1239,7 +1241,9 @@
      "label": "1-yr inflation expectations",
      "previous": "3.7%"
     }
-   ]
+   ],
+   "forecast": "56.5",
+   "fsrc": "TradingView consensus"
   },
   {
    "date": "2027-01-13",
