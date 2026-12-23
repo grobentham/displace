@@ -5,7 +5,26 @@
    "date": "2026-12-23",
    "opensAt": "2026-12-23T07:00+08:00",
    "generatedAt": "2026-12-23T06:45:45+08:00",
-   "updates": [],
+   "updates": [
+    {
+     "id": "20261223-gdp-third-estimate-q3",
+     "title": "GDP, third estimate (Q3)",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+     "source": "BEA",
+     "analysis": "GDP came in at 4.3% against a 4.3% forecast, in line with expectations. The previous reading was 2.2%, revised to 4.3%.",
+     "context": "Headline U.S. GDP growth is annualized. Subsequent estimates add data and may revise the same quarter.",
+     "published": "2026-12-23T21:30:00+08:00"
+    },
+    {
+     "id": "20261223-pce-inflation-personal-income-and-outlay",
+     "title": "PCE inflation · Personal income and outlays (Nov)",
+     "url": "https://alfred.stlouisfed.org/series?seid=PCEPILFE&vintage_date=2026-12-23",
+     "source": "BEA",
+     "analysis": "Core PCE came in at 0.2% against a 0.2% forecast, in line with expectations. The previous reading was 0.3%. PCE m/m 0.1% (previous 0.3%); Core PCE y/y 3.4% (previous 3.3%); Personal spending m/m 0.4% (previous 0.2%).",
+     "context": "The Fed measures its inflation target using headline PCE. Core PCE helps identify the underlying trend.",
+     "published": "2026-12-23T21:30:00+08:00"
+    }
+   ],
    "upcoming": [
     {
      "at": "2026-12-23T21:30+08:00",
@@ -15,7 +34,25 @@
      "metric": "core PCE price index month-on-month",
      "forecast": "0.2%",
      "previous": "0.3%",
-     "forecastSource": "ForexFactory consensus"
+     "forecastSource": "ForexFactory consensus",
+     "actual": "0.2%",
+     "components": [
+      {
+       "label": "PCE m/m",
+       "actual": "0.1%",
+       "previous": "0.3%"
+      },
+      {
+       "label": "Core PCE y/y",
+       "actual": "3.4%",
+       "previous": "3.3%"
+      },
+      {
+       "label": "Personal spending m/m",
+       "actual": "0.4%",
+       "previous": "0.2%"
+      }
+     ]
     },
     {
      "at": "2026-12-23T21:30+08:00",
@@ -24,17 +61,29 @@
      "metric": "durable goods orders month-on-month",
      "forecast": "-0.7%",
      "previous": "0.2%",
-     "forecastSource": "ForexFactory consensus"
+     "forecastSource": "ForexFactory consensus",
+     "actual": "-1.6%",
+     "revised": "0.1%",
+     "components": [
+      {
+       "label": "Ex transportation m/m",
+       "actual": "-0.2%",
+       "previous": "0.5%"
+      }
+     ]
     },
     {
      "at": "2026-12-23T21:30+08:00",
      "title": "GDP, third estimate (Q3)",
      "watch": "Headline U.S. GDP growth is annualized. Subsequent estimates add data and may revise the same quarter.",
      "source": "BEA",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
      "metric": "real GDP growth, annualized",
      "forecast": "4.3%",
      "previous": "2.2%",
-     "forecastSource": "ForexFactory consensus"
+     "forecastSource": "ForexFactory consensus",
+     "actual": "4.3%",
+     "revised": "4.3%"
     }
    ],
    "moreReleases": [
@@ -49,8 +98,8 @@
     }
    ],
    "focus": {
-    "title": "PCE inflation",
-    "at": "2026-12-23T21:30+08:00"
+    "title": "New home sales",
+    "at": "2026-12-23T23:00+08:00"
    },
    "nextFed": "Jan 26–27",
    "otherCloses": [
@@ -81,7 +130,8 @@
    },
    "calendarCovered": true,
    "feedsChecked": true,
-   "feedIssues": false
+   "feedIssues": false,
+   "refreshedAt": "2026-12-23T21:56:48+08:00"
   },
   {
    "date": "2026-12-22",

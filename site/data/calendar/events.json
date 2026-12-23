@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "through": "2027-05-19",
  "events": [
   {
@@ -905,15 +905,27 @@
    "components": [
     {
      "label": "Durable goods m/m",
-     "previous": "0.2%"
+     "actual": "-1.6%",
+     "previous": "0.1%"
     },
     {
      "label": "Ex transportation m/m",
+     "actual": "-0.2%",
      "previous": "0.5%"
     }
    ],
    "forecast": "-0.7%",
-   "fsrc": "ForexFactory consensus"
+   "fsrc": "ForexFactory consensus",
+   "revised": "0.1%",
+   "actual": "-1.6%",
+   "provenance": {
+    "via": "ALFRED",
+    "series": "DGORDER",
+    "asof": "2026-12-23"
+   },
+   "facts": [
+    "The durable goods m/m reading was the lowest since May 2026."
+   ]
   },
   {
    "date": "2026-12-23",
@@ -929,11 +941,20 @@
    "components": [
     {
      "label": "Real GDP, annualized",
-     "previous": "2.2%"
+     "actual": "4.3%",
+     "previous": "4.3%"
     }
    ],
    "forecast": "4.3%",
-   "fsrc": "ForexFactory consensus"
+   "fsrc": "ForexFactory consensus",
+   "revised": "4.3%",
+   "actual": "4.3%",
+   "provenance": {
+    "via": "BEA",
+    "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+    "published": "2026-12-23"
+   },
+   "facts": []
   },
   {
    "date": "2026-12-23",
@@ -949,23 +970,28 @@
    "components": [
     {
      "label": "Core PCE m/m",
+     "actual": "0.2%",
      "previous": "0.3%"
     },
     {
      "label": "PCE m/m",
+     "actual": "0.1%",
      "previous": "0.3%"
     },
     {
      "label": "Core PCE y/y",
+     "actual": "3.4%",
      "previous": "3.3%"
     },
     {
      "label": "Personal spending m/m",
-     "previous": "0.3%"
+     "actual": "0.4%",
+     "previous": "0.2%"
     },
     {
      "label": "Personal income m/m",
-     "previous": "0.7%"
+     "actual": "0.3%",
+     "previous": "0.8%"
     }
    ],
    "forecast": "0.2%",
@@ -973,7 +999,15 @@
    "brief": {
     "asof": "2026-12-18",
     "context": "The previous reading was 0.3%. PCE is the Fed's preferred inflation gauge, measured against its 2% target. The next Fed decision is Jan 26–27."
-   }
+   },
+   "actual": "0.2%",
+   "provenance": {
+    "via": "ALFRED",
+    "series": "PCEPILFE",
+    "asof": "2026-12-23"
+   },
+   "facts": [],
+   "recap": "Core PCE came in at 0.2% against a 0.2% forecast, in line with expectations. The previous reading was 0.3%. PCE m/m 0.1% (previous 0.3%); Core PCE y/y 3.4% (previous 3.3%); Personal spending m/m 0.4% (previous 0.2%)."
   },
   {
    "date": "2026-12-23",
@@ -1362,7 +1396,18 @@
    "src": "Census Bureau",
    "note": "Scheduled one hour before the U.S. stock market opens.",
    "id": "20270127-durable-goods-orders-dec",
-   "metric": "durable goods orders month-on-month"
+   "metric": "durable goods orders month-on-month",
+   "previous": "-1.6%",
+   "components": [
+    {
+     "label": "Durable goods m/m",
+     "previous": "-1.6%"
+    },
+    {
+     "label": "Ex transportation m/m",
+     "previous": "-0.2%"
+    }
+   ]
   },
   {
    "date": "2027-01-27",
@@ -1444,7 +1489,30 @@
    "src": "BEA",
    "note": "Scheduled one hour before the U.S. stock market opens.",
    "id": "20270128-pce-inflation-personal-income-and-outlay",
-   "metric": "core PCE price index month-on-month"
+   "metric": "core PCE price index month-on-month",
+   "previous": "0.2%",
+   "components": [
+    {
+     "label": "Core PCE m/m",
+     "previous": "0.2%"
+    },
+    {
+     "label": "PCE m/m",
+     "previous": "0.1%"
+    },
+    {
+     "label": "Core PCE y/y",
+     "previous": "3.4%"
+    },
+    {
+     "label": "Personal spending m/m",
+     "previous": "0.4%"
+    },
+    {
+     "label": "Personal income m/m",
+     "previous": "0.3%"
+    }
+   ]
   },
   {
    "id": "20270201-ism-manufacturing-pmi-jan",

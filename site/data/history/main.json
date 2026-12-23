@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-18",
+ "asof": "2026-12-23",
  "series": {
   "cpi": {
    "name": "Core CPI",
@@ -240,12 +240,6 @@
    "metric": "core PCE price index month-on-month",
    "rows": [
     {
-     "period": "Nov 2025",
-     "date": "2026-01-22",
-     "actual": "0.2%",
-     "forecast": "0.2%"
-    },
-    {
      "period": "Dec 2025",
      "date": "2026-02-20",
      "actual": "0.4%",
@@ -310,6 +304,12 @@
      "date": "2026-11-25",
      "actual": "0.3%",
      "forecast": "0.3%"
+    },
+    {
+     "period": "Nov 2026",
+     "date": "2026-12-23",
+     "actual": "0.2%",
+     "forecast": "0.2%"
     }
    ]
   },
