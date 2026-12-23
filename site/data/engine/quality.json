@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-23T13:16-05:00",
- "passed": 25,
+ "asof": "2026-12-23T14:21-05:00",
+ "passed": 26,
  "total": 29,
  "critical": 0,
  "rejected": [],
@@ -23,12 +23,6 @@
    "name": "source: release calendar for adp",
    "ok": false,
    "detail": "no dates returned; keeping existing dates",
-   "critical": false
-  },
-  {
-   "name": "market: oil",
-   "ok": false,
-   "detail": "last data 2026-12-15 (8 days old)",
    "critical": false
   }
  ]
