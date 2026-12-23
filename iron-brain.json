@@ -1,5 +1,5 @@
 {
- "last_seen": "2026-12-22T22:57:35+00:00",
+ "last_seen": "2026-12-23T19:23:00+00:00",
  "records": {
   "2026-11-25|nq|drive-v2": {
    "date": "2026-11-25",
@@ -1203,6 +1203,67 @@
     "stage": "stopped"
    },
    "result_seen": "2026-12-22T19:43:47+00:00",
+   "state": "signal"
+  },
+  "2026-12-23|nq|drive-v2": {
+   "date": "2026-12-23",
+   "first_seen": "2026-12-23T19:23:00+00:00",
+   "id": "drive-v2",
+   "lock": {
+    "lockedAt": "2026-12-23 10:13"
+   },
+   "market": "nq",
+   "name": "drive-v2",
+   "note": "No trade today: the setup's conditions weren't met.",
+   "state": "none"
+  },
+  "2026-12-23|nq|orb-0930": {
+   "date": "2026-12-23",
+   "first_seen": "2026-12-23T19:23:00+00:00",
+   "id": "orb-0930",
+   "lock": {
+    "at": "09:48",
+    "buyStop": 27973.25,
+    "dir": "LONG",
+    "entry": 27973.25,
+    "lockedAt": "2026-12-23 09:58",
+    "sellStop": 27700.75,
+    "stop": 27884.76
+   },
+   "market": "nq",
+   "name": "ORB 09:30 (15-min range)",
+   "result": {
+    "exit": 27884.76,
+    "resolvedAt": "2026-12-23 10:31",
+    "resultPts": -88.49,
+    "stage": "stopped"
+   },
+   "result_seen": "2026-12-23T19:23:00+00:00",
+   "state": "signal"
+  },
+  "2026-12-23|nq|orb-prop": {
+   "date": "2026-12-23",
+   "first_seen": "2026-12-23T19:23:00+00:00",
+   "id": "orb-prop",
+   "lock": {
+    "at": "10:00",
+    "buyStop": 27975.75,
+    "dir": "LONG",
+    "entry": 27975.75,
+    "filledAt": "2026-12-23 11:17",
+    "lockedAt": "2026-12-23 10:13",
+    "sellStop": 27701.0,
+    "stop": 27838.38
+   },
+   "market": "nq",
+   "name": "orb-prop",
+   "result": {
+    "exit": 27838.38,
+    "resolvedAt": "2026-12-23 11:17",
+    "resultPts": -137.38,
+    "stage": "stopped"
+   },
+   "result_seen": "2026-12-23T19:23:00+00:00",
    "state": "signal"
   }
  },
