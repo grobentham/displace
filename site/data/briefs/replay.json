@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "id": "20261223-pce-inflation-personal-income-and-outlay",
+      "title": "PCE inflation · Personal income and outlays (Nov)",
+      "at": "2026-12-23T08:30:00-05:00",
+      "start": 1798030800,
+      "end": 1798039800
+    },
+    {
       "id": "20261216-retail-sales-nov",
       "title": "Retail sales (Nov)",
       "at": "2026-12-16T08:30:00-05:00",

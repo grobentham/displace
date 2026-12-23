@@ -94,13 +94,12 @@
      "metric": "new home sales, annualized rate",
      "forecast": "655K",
      "previous": "701K",
-     "forecastSource": "ForexFactory consensus"
+     "forecastSource": "ForexFactory consensus",
+     "actual": "562K",
+     "revised": "632K"
     }
    ],
-   "focus": {
-    "title": "New home sales",
-    "at": "2026-12-23T23:00+08:00"
-   },
+   "focus": null,
    "nextFed": "Jan 26–27",
    "otherCloses": [
     "At the Fri Dec 18 close, the Fed's broad dollar index 125.9 (up 0.1%)."
@@ -131,7 +130,7 @@
    "calendarCovered": true,
    "feedsChecked": true,
    "feedIssues": false,
-   "refreshedAt": "2026-12-23T21:56:48+08:00"
+   "refreshedAt": "2026-12-23T23:26:06+08:00"
   },
   {
    "date": "2026-12-22",

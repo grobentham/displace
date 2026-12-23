@@ -40,7 +40,7 @@
     {
       "id": "D-INFLATION",
       "name": "Inflation pressure",
-      "score": 77.92,
+      "score": 77.09,
       "status": "available",
       "components": [
         {
@@ -62,11 +62,11 @@
           "frequency": "monthly",
           "sign": 1,
           "source": "https://fred.stlouisfed.org/series/PCEPI",
-          "score": 79.17,
+          "score": 77.5,
           "status": "available",
-          "observation_date": "2026-10-01",
-          "value": 3.8446,
-          "age_days": 53,
+          "observation_date": "2026-11-01",
+          "value": 3.7502,
+          "age_days": 23,
           "history_n": 120
         }
       ]
@@ -74,7 +74,7 @@
     {
       "id": "D-STRESS",
       "name": "Financial stress",
-      "score": 63.47,
+      "score": 62.31,
       "status": "available",
       "components": [
         {
@@ -83,11 +83,11 @@
           "frequency": "weekly",
           "sign": 1,
           "source": "https://fred.stlouisfed.org/series/NFCI",
-          "score": 44.62,
+          "score": 42.31,
           "status": "available",
-          "observation_date": "2026-12-11",
-          "value": -0.433,
-          "age_days": 12,
+          "observation_date": "2026-12-18",
+          "value": -0.438,
+          "age_days": 5,
           "history_n": 260
         },
         {
@@ -142,7 +142,7 @@
     {
       "id": "D-RISK",
       "name": "Risk appetite proxy (VIX, inverted)",
-      "score": 56.19,
+      "score": 52.34,
       "status": "available",
       "components": [
         {
@@ -151,11 +151,11 @@
           "frequency": "daily",
           "sign": -1,
           "source": "https://fred.stlouisfed.org/series/VIXCLS",
-          "score": 56.19,
+          "score": 52.34,
           "status": "available",
-          "observation_date": "2026-12-21",
-          "value": 17.0,
-          "age_days": 2,
+          "observation_date": "2026-12-22",
+          "value": 17.35,
+          "age_days": 1,
           "history_n": 1260
         }
       ]

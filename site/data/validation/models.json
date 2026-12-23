@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asof": "2026-12-23T14:26:05.429335+00:00",
+  "asof": "2026-12-23T15:26:27.066794+00:00",
   "plan_hash": "883ea066e20c4960c2c8f5afcace0852441d07e6c1a18d1e0b1c45eba76618cc",
   "markets": {
     "nq": {
@@ -477,18 +477,18 @@
       "historical_candidate": false,
       "proven": false,
       "historical_metrics": {
-        "calls": 26,
-        "hits": 14,
-        "rate": 0.538,
-        "pval": 0.42250949144363403,
-        "brierSkill": 0.008,
-        "brierSkillBase": 0.0324,
-        "baseBrier": 0.256261,
+        "calls": 34,
+        "hits": 20,
+        "rate": 0.588,
+        "pval": 0.19576415256597102,
+        "brierSkill": 0.02,
+        "brierSkillBase": 0.0452,
+        "baseBrier": 0.25671,
         "halves": [
-          0.308,
-          0.769
+          0.412,
+          0.765
         ],
-        "recent": 0.65,
+        "recent": 0.75,
         "tested": 187
       }
     },

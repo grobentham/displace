@@ -253,6 +253,21 @@
    "evaluation_basis": "release-window historical observation",
    "move": -0.827,
    "hit": false
+  },
+  {
+   "id": "20261223-new-home-sales-nov",
+   "date": "2026-12-23",
+   "when": "2026-12-23T10:00:00-05:00",
+   "kind": "homes",
+   "group": "housing",
+   "asset": "y2",
+   "dir": "down",
+   "p": 0.615,
+   "z": -2.37,
+   "tier": "hist",
+   "logged": "2026-12-23T10:26-05:00",
+   "eligible": false,
+   "evaluation_basis": "release-window historical observation"
   }
  ]
 }

@@ -1023,11 +1023,22 @@
    "components": [
     {
      "label": "New home sales",
-     "previous": "701K"
+     "actual": "562K",
+     "previous": "632K"
     }
    ],
    "forecast": "655K",
-   "fsrc": "ForexFactory consensus"
+   "fsrc": "ForexFactory consensus",
+   "revised": "632K",
+   "actual": "562K",
+   "provenance": {
+    "via": "ALFRED",
+    "series": "HSN1F",
+    "asof": "2026-12-23"
+   },
+   "facts": [
+    "The new home sales reading was the lowest since Sep 2022."
+   ]
   },
   {
    "date": "2026-12-24",
@@ -1418,7 +1429,14 @@
    "src": "Census Bureau",
    "note": "",
    "id": "20270127-new-home-sales-dec",
-   "metric": "new home sales, annualized rate"
+   "metric": "new home sales, annualized rate",
+   "previous": "562K",
+   "components": [
+    {
+     "label": "New home sales",
+     "previous": "562K"
+    }
+   ]
   },
   {
    "date": "2027-01-27",
