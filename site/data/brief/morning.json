@@ -2,6 +2,78 @@
  "version": 2,
  "editions": [
   {
+   "date": "2026-12-24",
+   "opensAt": "2026-12-24T07:00+08:00",
+   "generatedAt": "2026-12-24T06:46:15+08:00",
+   "updates": [
+    {
+     "id": "20261223-gdp-third-estimate-q3",
+     "title": "GDP, third estimate (Q3)",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+     "source": "BEA",
+     "analysis": "GDP came in at 4.3% against a 4.3% forecast, in line with expectations. The previous reading was 2.2%, revised to 4.3%.",
+     "context": "Headline U.S. GDP growth is annualized. Subsequent estimates add data and may revise the same quarter.",
+     "published": "2026-12-23T21:30:00+08:00"
+    },
+    {
+     "id": "20261223-pce-inflation-personal-income-and-outlay",
+     "title": "PCE inflation · Personal income and outlays (Nov)",
+     "url": "https://alfred.stlouisfed.org/series?seid=PCEPILFE&vintage_date=2026-12-23",
+     "source": "BEA",
+     "analysis": "Core PCE came in at 0.2% against a 0.2% forecast, in line with expectations. The previous reading was 0.3%. PCE m/m 0.1% (previous 0.3%); Core PCE y/y 3.4% (previous 3.3%); Personal spending m/m 0.4% (previous 0.2%).",
+     "context": "The Fed measures its inflation target using headline PCE. Core PCE helps identify the underlying trend.",
+     "published": "2026-12-23T21:30:00+08:00"
+    }
+   ],
+   "upcoming": [
+    {
+     "at": "2026-12-24T21:30+08:00",
+     "title": "Initial jobless claims",
+     "watch": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings.",
+     "source": "Dept. of Labor",
+     "metric": "initial claims",
+     "forecast": "190K",
+     "previous": "181K",
+     "forecastSource": "ForexFactory consensus"
+    }
+   ],
+   "moreReleases": [],
+   "focus": {
+    "title": "Initial jobless claims",
+    "at": "2026-12-24T21:30+08:00"
+   },
+   "nextFed": "Jan 26–27",
+   "otherCloses": [
+    "At the Tue Dec 22 close, WTI crude $86.64 (up 2.6%)."
+   ],
+   "treasury": {
+    "date": "2026-12-23",
+    "yield": 4.86,
+    "changeBp": 1
+   },
+   "outlook": {
+    "label": "Neutral",
+    "reason": "Neither yield moved by the 3 bp needed for a rates tilt.",
+    "rates": {
+     "date": "2026-12-23",
+     "twoYearBp": 1,
+     "tenYearBp": 1,
+     "twoYearYield": 4.86,
+     "tenYearYield": 5.03
+    },
+    "thresholdBp": 3
+   },
+   "earnings": {
+    "reports": [],
+    "upcoming": [],
+    "sourcesRead": 6,
+    "sourcesTotal": 6
+   },
+   "calendarCovered": true,
+   "feedsChecked": true,
+   "feedIssues": false
+  },
+  {
    "date": "2026-12-23",
    "opensAt": "2026-12-23T07:00+08:00",
    "generatedAt": "2026-12-23T06:45:45+08:00",
@@ -131,45 +203,6 @@
    "feedsChecked": true,
    "feedIssues": false,
    "refreshedAt": "2026-12-23T23:26:06+08:00"
-  },
-  {
-   "date": "2026-12-22",
-   "opensAt": "2026-12-22T07:00+08:00",
-   "generatedAt": "2026-12-22T06:44:05+08:00",
-   "updates": [],
-   "upcoming": [],
-   "moreReleases": [],
-   "focus": null,
-   "nextFed": "Jan 26–27",
-   "otherCloses": [
-    "At the Fri Dec 18 close, the Fed's broad dollar index 125.9 (up 0.1%)."
-   ],
-   "treasury": {
-    "date": "2026-12-21",
-    "yield": 4.86,
-    "changeBp": 5
-   },
-   "outlook": {
-    "label": "Bearish tilt",
-    "reason": "Both yields rose by at least 3 bp, adding pressure on tech valuations.",
-    "rates": {
-     "date": "2026-12-21",
-     "twoYearBp": 5,
-     "tenYearBp": 4,
-     "twoYearYield": 4.86,
-     "tenYearYield": 5.02
-    },
-    "thresholdBp": 3
-   },
-   "earnings": {
-    "reports": [],
-    "upcoming": [],
-    "sourcesRead": 6,
-    "sourcesTotal": 6
-   },
-   "calendarCovered": true,
-   "feedsChecked": true,
-   "feedIssues": false
   }
  ]
 }
