@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23T20:57-05:00",
+ "asof": "2026-12-23T21:51-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -3729,7 +3729,7 @@
    "move": {
     "gold": {
      "pct": 2.52,
-     "lo": 1.46,
+     "lo": 1.38,
      "hi": 4.72,
      "normal": 2.45,
      "mult": 1.029,
@@ -3895,7 +3895,7 @@
   "markets": {
    "gold": {
     "baseline": 2.453,
-    "close": 3641.39990234375,
+    "close": 3639.199951171875,
     "asof": "2026-12-23"
    },
    "nq": {
@@ -3910,7 +3910,7 @@
      "n": 841,
      "since": "2010-04-08",
      "mult": 1.029,
-     "lo": 0.594,
+     "lo": 0.561,
      "hi": 1.925,
      "medRange": 2.208,
      "bt": {
@@ -3918,7 +3918,7 @@
       "skill": -0.012,
       "beatNaive": 0.495,
       "pval": 0.6358108623522178,
-      "coverage": 0.78
+      "coverage": 0.779
      },
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation",
@@ -4290,15 +4290,15 @@
      "n": 167,
      "since": "2011-01-27",
      "mult": 0.962,
-     "lo": 0.619,
+     "lo": 0.599,
      "hi": 1.585,
-     "medRange": 1.438,
+     "medRange": 1.394,
      "bt": {
       "tests": 155,
       "skill": -0.022,
       "beatNaive": 0.477,
       "pval": 0.739683313286881,
-      "coverage": 0.813
+      "coverage": 0.806
      },
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation",
@@ -4328,15 +4328,15 @@
      "n": 172,
      "since": "2011-02-24",
      "mult": 0.972,
-     "lo": 0.627,
+     "lo": 0.602,
      "hi": 1.914,
-     "medRange": 1.436,
+     "medRange": 1.41,
      "bt": {
       "tests": 160,
       "skill": -0.015,
       "beatNaive": 0.506,
       "pval": 0.46851008460659904,
-      "coverage": 0.819
+      "coverage": 0.812
      },
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation",
@@ -4518,12 +4518,12 @@
      "n": 20,
      "since": "2024-10-31",
      "mult": 1.101,
-     "lo": 0.68,
+     "lo": 0.61,
      "hi": 2.105,
      "medRange": 2.073,
      "bt": {
       "tests": 8,
-      "skill": -0.083,
+      "skill": -0.071,
       "beatNaive": 0.375,
       "pval": 0.85546875,
       "coverage": 0.5
