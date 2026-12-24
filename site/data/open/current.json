@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "asof": "2026-12-24T22:26:07.633139+00:00",
+  "asof": "2026-12-24T22:46:05.766199+00:00",
   "scope": "Recorded forecasts only; not all possible scheduled forecasts. No receipt before the target start means no prospective credit.",
   "forecast_counts": {
     "void": 2,
     "late": 9,
     "unknown_eligibility": 0,
-    "unverified": 24,
-    "verified_pending": 6,
+    "unverified": 22,
+    "verified_pending": 8,
     "verified_resolved": 119,
     "verified_invalid_outcome": 0,
     "verified_overdue": 0
@@ -5229,9 +5229,12 @@
         "close": 80.93
       },
       "id": "655d561462ee8922a3f411e1132c18c32f5a98dcaa5fe76b4a51436bbf9d5030",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-24T22:26:21.759184+00:00",
+        "run": "51677553454"
+      },
       "target_start": "2026-12-27T18:00:00-05:00"
     },
     {
@@ -5294,9 +5297,12 @@
         "close": 3646.699951
       },
       "id": "392b9bf020a6f3571c9cc941f19712d3403fce1c6acdfec79833184699186569",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-24T22:26:21.759184+00:00",
+        "run": "51677553454"
+      },
       "target_start": "2026-12-27T18:00:00-05:00"
     },
     {
