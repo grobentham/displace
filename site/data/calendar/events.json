@@ -1121,7 +1121,21 @@
    "metric": "initial claims",
    "forecast": "190K",
    "fsrc": "TradingView consensus",
-   "previous": "181K"
+   "previous": "181K",
+   "components": [
+    {
+     "label": "Initial claims",
+     "previous": "181K"
+    },
+    {
+     "label": "4-week average",
+     "previous": "184K"
+    },
+    {
+     "label": "Continuing claims",
+     "previous": "1.65M"
+    }
+   ]
   },
   {
    "date": "2027-01-01",
