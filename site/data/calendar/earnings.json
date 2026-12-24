@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "events": [
   {
    "id": "20270121-earn-nflx",
@@ -23,6 +23,58 @@
    "impact": "earnings",
    "src": "Nasdaq earnings calendar",
    "tier": "notable",
+   "status": "scheduled",
+   "session": "",
+   "note": "Time not published yet. Date from the Nasdaq calendar. Check the company's investor relations page for changes."
+  },
+  {
+   "id": "20270127-earn-asml",
+   "date": "2027-01-27",
+   "time": "07:00",
+   "title": "ASML (ASML) earnings · quarter ending Dec 2026",
+   "cur": "USD",
+   "impact": "earnings",
+   "src": "Nasdaq earnings calendar",
+   "tier": "notable",
+   "status": "scheduled",
+   "session": "BMO",
+   "note": "Results scheduled before the U.S. stock market opens. Date from the Nasdaq calendar. Check the company's investor relations page for changes."
+  },
+  {
+   "id": "20270127-earn-meta",
+   "date": "2027-01-27",
+   "time": "",
+   "title": "Meta (META) earnings · quarter ending Dec 2026",
+   "cur": "USD",
+   "impact": "earnings",
+   "src": "Nasdaq earnings calendar",
+   "tier": "mega",
+   "status": "scheduled",
+   "session": "",
+   "note": "Time not published yet. Date from the Nasdaq calendar. Check the company's investor relations page for changes."
+  },
+  {
+   "id": "20270127-earn-msft",
+   "date": "2027-01-27",
+   "time": "",
+   "title": "Microsoft (MSFT) earnings · quarter ending Dec 2026",
+   "cur": "USD",
+   "impact": "earnings",
+   "src": "Nasdaq earnings calendar",
+   "tier": "mega",
+   "status": "scheduled",
+   "session": "",
+   "note": "Time not published yet. Date from the Nasdaq calendar. Check the company's investor relations page for changes."
+  },
+  {
+   "id": "20270127-earn-tsla",
+   "date": "2027-01-27",
+   "time": "",
+   "title": "Tesla (TSLA) earnings · quarter ending Dec 2026",
+   "cur": "USD",
+   "impact": "earnings",
+   "src": "Nasdaq earnings calendar",
+   "tier": "mega",
    "status": "scheduled",
    "session": "",
    "note": "Time not published yet. Date from the Nasdaq calendar. Check the company's investor relations page for changes."

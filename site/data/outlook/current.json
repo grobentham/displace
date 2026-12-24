@@ -1,20 +1,8 @@
 {
- "week": "Dec 21–25",
- "asof": "2026-12-23",
- "summary": "1 high-impact release: PCE inflation (Wed). The next Fed decision is Jan 26–27, 35 days from today.",
+ "week": "Dec 24–Jan 1",
+ "asof": "2026-12-24",
+ "summary": "No high-impact US releases. The next Fed decision is Jan 26–27, 34 days from today.",
  "days": [
-  {
-   "d": "Mon Dec 21",
-   "t": "No major US releases scheduled."
-  },
-  {
-   "d": "Tue Dec 22",
-   "t": "No major US releases scheduled."
-  },
-  {
-   "d": "Wed Dec 23",
-   "t": "Durable goods orders (Nov) at 08:30 NY (previous 0.2%, forecast -0.7%). GDP, third estimate (Q3) at 08:30 NY (previous 2.2%, forecast 4.3%). PCE inflation · Personal income and outlays (Nov) at 08:30 NY (previous 0.3%, forecast 0.2%). PCE is the Fed's preferred inflation gauge, measured against its 2% target. New home sales (Nov) at 10:00 NY (previous 701K, forecast 655K)."
-  },
   {
    "d": "Thu Dec 24",
    "t": "Christmas Eve: shortened session. Initial jobless claims at 08:30 NY (previous 181K, forecast 190K)."
@@ -22,6 +10,26 @@
   {
    "d": "Fri Dec 25",
    "t": "Christmas Day: US markets closed."
+  },
+  {
+   "d": "Mon Dec 28",
+   "t": "No major US releases scheduled."
+  },
+  {
+   "d": "Tue Dec 29",
+   "t": "Consumer confidence (Dec) at 10:00 NY."
+  },
+  {
+   "d": "Wed Dec 30",
+   "t": "FOMC minutes (Dec 8–9 meeting) at 14:00 NY."
+  },
+  {
+   "d": "Thu Dec 31",
+   "t": "Initial jobless claims at 08:30 NY."
+  },
+  {
+   "d": "Fri Jan 1",
+   "t": "New Year's Day: US markets closed."
   }
  ]
 }

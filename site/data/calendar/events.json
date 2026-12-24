@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "through": "2027-05-19",
  "events": [
   {
@@ -601,19 +601,6 @@
    },
    "facts": [],
    "recap": "The Fed's rate decision came in at 4.25% against a 4.25% forecast, in line with expectations. The previous reading was 4.00%."
-  },
-  {
-   "id": "20261209-fomc-press-conference",
-   "date": "2026-12-09",
-   "time": "14:30",
-   "title": "FOMC press conference",
-   "cur": "USD",
-   "impact": "high",
-   "riskAfterMinutes": 45,
-   "src": "Federal Reserve",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "note": "The Fed Chair speaks and takes questions following the rate decision.",
-   "auto": "fomc-press"
   },
   {
    "date": "2026-12-10",

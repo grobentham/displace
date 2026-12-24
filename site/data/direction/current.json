@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23T21:59-05:00",
+ "asof": "2026-12-24T06:50-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -286,35 +286,35 @@
    "group": "labor"
   },
   "nfp:gold2h": {
-   "calls": 35,
-   "hits": 21,
+   "calls": 27,
+   "hits": 15,
    "proven": false,
    "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.022,
+   "brierSkill": 0.01,
    "group": "labor"
   },
   "claims:gold2h": {
-   "calls": 35,
-   "hits": 21,
+   "calls": 27,
+   "hits": 15,
    "proven": false,
    "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.022,
+   "brierSkill": 0.01,
    "group": "labor"
   },
   "jolts:gold2h": {
-   "calls": 35,
-   "hits": 21,
+   "calls": 27,
+   "hits": 15,
    "proven": false,
    "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.022,
+   "brierSkill": 0.01,
    "group": "labor"
   },
   "adp:gold2h": {
-   "calls": 35,
-   "hits": 21,
+   "calls": 27,
+   "hits": 15,
    "proven": false,
    "why": "not significant after correcting for the number of rules tested",
-   "brierSkill": 0.022,
+   "brierSkill": 0.01,
    "group": "labor"
   },
   "nfp:nq2h": {
@@ -802,7 +802,7 @@
    "hits": 12,
    "proven": false,
    "why": "too few tested calls",
-   "brierSkill": -0.004,
+   "brierSkill": -0.003,
    "group": "housing"
   },
   "homes:y2": {
@@ -810,7 +810,7 @@
    "hits": 0,
    "proven": false,
    "why": "too few tested calls",
-   "brierSkill": -0.019,
+   "brierSkill": -0.018,
    "group": "housing"
   }
  },
@@ -1059,23 +1059,23 @@
     "historical_candidate": true
    },
    "gold2h": {
-    "b": -0.5375,
-    "k": 1.5,
+    "b": -0.4837,
+    "k": 1.25,
     "n": 213,
     "since": "2024-07-02",
     "bt": {
-     "calls": 35,
-     "hits": 21,
-     "rate": 0.6,
-     "pval": 0.15525232953950763,
-     "brierSkill": 0.022,
-     "brierSkillBase": 0.0477,
-     "baseBrier": 0.256845,
+     "calls": 27,
+     "hits": 15,
+     "rate": 0.556,
+     "pval": 0.3505540192127228,
+     "brierSkill": 0.01,
+     "brierSkillBase": 0.0345,
+     "baseBrier": 0.256425,
      "halves": [
-      0.412,
-      0.778
+      0.308,
+      0.786
      ],
-     "recent": 0.75,
+     "recent": 0.7,
      "tested": 188
     },
     "proven": false,
@@ -1401,7 +1401,7 @@
   },
   "housing": {
    "gold": {
-    "b": -0.0589,
+    "b": -0.037,
     "k": 0.0,
     "n": 173,
     "since": "2011-02-24",
@@ -1425,7 +1425,7 @@
     "historical_candidate": false
    },
    "nq": {
-    "b": 0.0552,
+    "b": 0.0755,
     "k": 0.0,
     "n": 189,
     "since": "2011-02-24",
@@ -1449,8 +1449,8 @@
     "historical_candidate": false
    },
    "usd": {
-    "b": -0.0824,
-    "k": 0.35,
+    "b": -0.1038,
+    "k": 0.45,
     "n": 188,
     "since": "2011-02-24",
     "bt": {
@@ -1458,8 +1458,8 @@
      "hits": 12,
      "rate": 0.6,
      "pval": 0.2517223358154297,
-     "brierSkill": -0.004,
-     "brierSkillBase": 0.0068,
+     "brierSkill": -0.003,
+     "brierSkillBase": 0.0075,
      "baseBrier": 0.252641,
      "halves": [
       0.6,
@@ -1473,8 +1473,8 @@
     "historical_candidate": false
    },
    "y2": {
-    "b": 0.1332,
-    "k": 0.05,
+    "b": 0.1625,
+    "k": 0.15,
     "n": 143,
     "since": "2011-02-24",
     "bt": {
@@ -1482,8 +1482,8 @@
      "hits": 0,
      "rate": 0.0,
      "pval": 1.0,
-     "brierSkill": -0.019,
-     "brierSkillBase": -0.017,
+     "brierSkill": -0.018,
+     "brierSkillBase": -0.0167,
      "baseBrier": 0.250382,
      "halves": [
       0.0,
@@ -1737,7 +1737,7 @@
      "cool": {
       "n": 9,
       "up": 0.556,
-      "med": 0.001
+      "med": 0.003
      }
     }
    }
@@ -1826,12 +1826,12 @@
      "inline": {
       "n": 16,
       "up": 0.562,
-      "med": 0.138
+      "med": 0.143
      },
      "cool": {
       "n": 8,
       "up": 0.75,
-      "med": 0.542
+      "med": 0.539
      }
     },
     "nq2h": {
@@ -1932,7 +1932,7 @@
      "hot": {
       "n": 4,
       "up": 0.25,
-      "med": -0.348
+      "med": -0.377
      },
      "inline": {
       "n": 12,
@@ -1942,7 +1942,7 @@
      "cool": {
       "n": 12,
       "up": 0.75,
-      "med": 0.551
+      "med": 0.547
      }
     },
     "nq2h": {
@@ -1959,7 +1959,7 @@
      "cool": {
       "n": 12,
       "up": 0.667,
-      "med": 0.197
+      "med": 0.195
      }
     }
    }
@@ -2070,7 +2070,7 @@
      "cool": {
       "n": 7,
       "up": 0.429,
-      "med": -0.126
+      "med": -0.121
      }
     }
    }
@@ -2154,7 +2154,7 @@
      "hot": {
       "n": 5,
       "up": 0.0,
-      "med": -0.428
+      "med": -0.401
      },
      "inline": {
       "n": 10,
@@ -2181,7 +2181,7 @@
      "cool": {
       "n": 22,
       "up": 0.5,
-      "med": 0.031
+      "med": 0.03
      }
     },
     "nq15m": {
@@ -2198,7 +2198,7 @@
      "cool": {
       "n": 1,
       "up": 1.0,
-      "med": 0.218
+      "med": 0.221
      }
     },
     "nq2h": {
@@ -2210,12 +2210,12 @@
      "inline": {
       "n": 68,
       "up": 0.456,
-      "med": -0.023
+      "med": -0.024
      },
      "cool": {
       "n": 22,
       "up": 0.364,
-      "med": -0.112
+      "med": -0.114
      }
     }
    }
@@ -2298,8 +2298,8 @@
     "gold2h": {
      "hot": {
       "n": 4,
-      "up": 0.0,
-      "med": -0.778
+      "up": 0.25,
+      "med": -0.777
      },
      "inline": {
       "n": 16,
@@ -2316,7 +2316,7 @@
      "hot": {
       "n": 4,
       "up": 0.75,
-      "med": 0.183
+      "med": 0.177
      },
      "inline": {
       "n": 16,
@@ -2427,7 +2427,7 @@
      "inline": {
       "n": 19,
       "up": 0.474,
-      "med": -0.005
+      "med": -0.015
      },
      "cool": {
       "n": 9,
@@ -2637,7 +2637,7 @@
      "cool": {
       "n": 4,
       "up": 0.25,
-      "med": -0.327
+      "med": -0.325
      }
     },
     "nq2h": {
@@ -2871,7 +2871,7 @@
      "inline": {
       "n": 12,
       "up": 0.583,
-      "med": 0.107
+      "med": 0.108
      },
      "cool": {
       "n": 7,
@@ -3209,14 +3209,14 @@
      "cool": {
       "n": 20,
       "up": 0.65,
-      "med": 0.152
+      "med": 0.156
      }
     },
     "nq15m": {
      "hot": {
       "n": 4,
       "up": 0.25,
-      "med": -0.087
+      "med": -0.083
      },
      "inline": {
       "n": 3,
@@ -3354,7 +3354,7 @@
      "cool": {
       "n": 6,
       "up": 0.667,
-      "med": 0.292
+      "med": 0.293
      }
     }
    }
@@ -3368,14 +3368,14 @@
    "assets": {
     "gold": {
      "hot": {
-      "n": 52,
-      "up": 0.442,
-      "med": -0.106
+      "n": 51,
+      "up": 0.451,
+      "med": -0.097
      },
      "inline": {
-      "n": 53,
-      "up": 0.642,
-      "med": 0.22
+      "n": 54,
+      "up": 0.63,
+      "med": 0.214
      },
      "cool": {
       "n": 68,
@@ -3385,14 +3385,14 @@
     },
     "nq": {
      "hot": {
-      "n": 59,
-      "up": 0.576,
-      "med": 0.206
+      "n": 58,
+      "up": 0.586,
+      "med": 0.23
      },
      "inline": {
-      "n": 57,
-      "up": 0.579,
-      "med": 0.132
+      "n": 58,
+      "up": 0.569,
+      "med": 0.123
      },
      "cool": {
       "n": 73,
@@ -3402,14 +3402,14 @@
     },
     "usd": {
      "hot": {
-      "n": 59,
-      "up": 0.441,
-      "med": -0.012
+      "n": 58,
+      "up": 0.431,
+      "med": -0.03
      },
      "inline": {
-      "n": 57,
-      "up": 0.509,
-      "med": 0.018
+      "n": 58,
+      "up": 0.517,
+      "med": 0.027
      },
      "cool": {
       "n": 72,
@@ -3419,13 +3419,13 @@
     },
     "y2": {
      "hot": {
-      "n": 46,
-      "up": 0.543,
+      "n": 45,
+      "up": 0.556,
       "med": 1.0
      },
      "inline": {
-      "n": 45,
-      "up": 0.467,
+      "n": 46,
+      "up": 0.457,
       "med": -1.0
      },
      "cool": {
@@ -3436,14 +3436,14 @@
     },
     "gold2h": {
      "hot": {
-      "n": 8,
-      "up": 0.5,
-      "med": -0.017
+      "n": 7,
+      "up": 0.571,
+      "med": 0.124
      },
      "inline": {
-      "n": 11,
-      "up": 0.636,
-      "med": 0.105
+      "n": 12,
+      "up": 0.583,
+      "med": 0.095
      },
      "cool": {
       "n": 9,
@@ -3453,14 +3453,14 @@
     },
     "nq2h": {
      "hot": {
-      "n": 8,
-      "up": 0.125,
-      "med": -0.38
+      "n": 7,
+      "up": 0.143,
+      "med": -0.191
      },
      "inline": {
-      "n": 11,
-      "up": 0.727,
-      "med": 0.225
+      "n": 12,
+      "up": 0.667,
+      "med": 0.187
      },
      "cool": {
       "n": 9,
@@ -3579,19 +3579,19 @@
      "hike": {
       "n": 2,
       "up": 0.0,
-      "med": -1.36
+      "med": -1.353
      },
      "hold": {
       "n": 1,
       "up": 0.0,
-      "med": -0.168
+      "med": -0.16
      }
     },
     "gold2h": {
      "hold": {
       "n": 12,
       "up": 0.5,
-      "med": 0.02
+      "med": 0.021
      },
      "cut": {
       "n": 6,
@@ -3608,7 +3608,7 @@
      "hike": {
       "n": 2,
       "up": 0.0,
-      "med": -0.387
+      "med": -0.383
      },
      "hold": {
       "n": 1,
@@ -3630,7 +3630,7 @@
      "hike": {
       "n": 2,
       "up": 0.5,
-      "med": -0.223
+      "med": -0.222
      }
     }
    }
@@ -3674,7 +3674,7 @@
     },
     "gold2h": {
      "none": true,
-     "n": 35,
+     "n": 27,
      "why": "not significant after correcting for the number of rules tested"
     },
     "nq2h": {
@@ -3706,7 +3706,7 @@
     },
     "gold2h": {
      "none": true,
-     "n": 35,
+     "n": 27,
      "why": "not significant after correcting for the number of rules tested"
     },
     "nq2h": {
@@ -3729,11 +3729,11 @@
    "move": {
     "gold": {
      "pct": 2.52,
-     "lo": 1.38,
+     "lo": 1.46,
      "hi": 4.72,
      "normal": 2.45,
      "mult": 1.029,
-     "pts": 91.9,
+     "pts": 91.3,
      "n": 841,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3788,7 +3788,7 @@
     },
     "gold2h": {
      "none": true,
-     "n": 35,
+     "n": 27,
      "why": "not significant after correcting for the number of rules tested"
     },
     "nq2h": {
@@ -3820,7 +3820,7 @@
     },
     "gold2h": {
      "none": true,
-     "n": 35,
+     "n": 27,
      "why": "not significant after correcting for the number of rules tested"
     },
     "nq2h": {
@@ -3859,7 +3859,7 @@
      "hi": 3.93,
      "normal": 2.45,
      "mult": 1.029,
-     "pts": 91.9,
+     "pts": 91.3,
      "n": 120,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3872,6 +3872,120 @@
      "mult": 1.014,
      "pts": 596.5,
      "n": 125,
+     "proven": false,
+     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
+    }
+   }
+  },
+  "20270107-initial-jobless-claims": {
+   "kind": "claims",
+   "group": "labor",
+   "date": "2027-01-07",
+   "when": "2027-01-07T08:30:00-05:00",
+   "basis": "consensus",
+   "consensus": {
+    "title": "Initial Jobless Claims",
+    "forecast": null,
+    "actual": null,
+    "unit": null,
+    "scale": "K"
+   },
+   "stage": "pre",
+   "hot": {
+    "gold": {
+     "none": true,
+     "n": 150,
+     "why": "right less than 55% of the time on unseen releases"
+    },
+    "nq": {
+     "none": true,
+     "n": 16,
+     "why": "too few tested calls"
+    },
+    "usd": {
+     "none": true,
+     "n": 176,
+     "why": "not significant after correcting for the number of rules tested"
+    },
+    "y2": {
+     "none": true,
+     "n": 377,
+     "why": "Historical candidate; qualification suspended pending point-in-time and prospective validation"
+    },
+    "gold2h": {
+     "none": true,
+     "n": 27,
+     "why": "not significant after correcting for the number of rules tested"
+    },
+    "nq2h": {
+     "none": true,
+     "n": 5,
+     "why": "too few tested calls"
+    }
+   },
+   "cool": {
+    "gold": {
+     "none": true,
+     "n": 150,
+     "why": "right less than 55% of the time on unseen releases"
+    },
+    "nq": {
+     "none": true,
+     "n": 16,
+     "why": "too few tested calls"
+    },
+    "usd": {
+     "none": true,
+     "n": 176,
+     "why": "not significant after correcting for the number of rules tested"
+    },
+    "y2": {
+     "none": true,
+     "n": 377,
+     "why": "Historical candidate; qualification suspended pending point-in-time and prospective validation"
+    },
+    "gold2h": {
+     "none": true,
+     "n": 27,
+     "why": "not significant after correcting for the number of rules tested"
+    },
+    "nq2h": {
+     "none": true,
+     "n": 5,
+     "why": "too few tested calls"
+    }
+   },
+   "hist": {
+    "hot": {
+     "nq2h": {
+      "dir": "down",
+      "p": 0.676,
+      "n": 37
+     }
+    },
+    "inline": {},
+    "cool": {}
+   },
+   "move": {
+    "gold": {
+     "pct": 2.52,
+     "lo": 1.46,
+     "hi": 4.72,
+     "normal": 2.45,
+     "mult": 1.029,
+     "pts": 91.3,
+     "n": 841,
+     "proven": false,
+     "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
+    },
+    "nq": {
+     "pct": 2.41,
+     "lo": 1.47,
+     "hi": 4.76,
+     "normal": 2.11,
+     "mult": 1.143,
+     "pts": 672.3,
+     "n": 863,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
     }
@@ -3891,16 +4005,16 @@
   ]
  },
  "moves": {
-  "asof": "2026-12-23",
+  "asof": "2026-12-24",
   "markets": {
    "gold": {
     "baseline": 2.453,
-    "close": 3639.199951171875,
+    "close": 3618.60009765625,
     "asof": "2026-12-23"
    },
    "nq": {
     "baseline": 2.111,
-    "close": 27865.04296875,
+    "close": 27865.0390625,
     "asof": "2026-12-23"
    }
   },
@@ -3910,7 +4024,7 @@
      "n": 841,
      "since": "2010-04-08",
      "mult": 1.029,
-     "lo": 0.561,
+     "lo": 0.594,
      "hi": 1.925,
      "medRange": 2.208,
      "bt": {
@@ -3918,7 +4032,7 @@
       "skill": -0.012,
       "beatNaive": 0.495,
       "pval": 0.6358108623522178,
-      "coverage": 0.779
+      "coverage": 0.78
      },
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation",
@@ -4290,15 +4404,15 @@
      "n": 167,
      "since": "2011-01-27",
      "mult": 0.962,
-     "lo": 0.599,
+     "lo": 0.619,
      "hi": 1.585,
-     "medRange": 1.394,
+     "medRange": 1.438,
      "bt": {
       "tests": 155,
       "skill": -0.022,
       "beatNaive": 0.477,
       "pval": 0.739683313286881,
-      "coverage": 0.806
+      "coverage": 0.813
      },
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation",
@@ -4328,15 +4442,15 @@
      "n": 172,
      "since": "2011-02-24",
      "mult": 0.972,
-     "lo": 0.602,
+     "lo": 0.627,
      "hi": 1.914,
-     "medRange": 1.41,
+     "medRange": 1.436,
      "bt": {
       "tests": 160,
       "skill": -0.015,
       "beatNaive": 0.506,
       "pval": 0.46851008460659904,
-      "coverage": 0.812
+      "coverage": 0.819
      },
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation",
@@ -4518,12 +4632,12 @@
      "n": 20,
      "since": "2024-10-31",
      "mult": 1.101,
-     "lo": 0.61,
+     "lo": 0.68,
      "hi": 2.105,
      "medRange": 2.073,
      "bt": {
       "tests": 8,
-      "skill": -0.071,
+      "skill": -0.083,
       "beatNaive": 0.375,
       "pval": 0.85546875,
       "coverage": 0.5

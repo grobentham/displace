@@ -1,7 +1,7 @@
 {
   "version": 1,
   "plan_hash": "a8dc61414d06615434a79f48a5b0462827637614f1e8ba1b72be36995de28b4c",
-  "asof": "2026-12-23",
+  "asof": "2026-12-24",
   "series": [
     {
       "id": "nq",
@@ -95,19 +95,19 @@
       "b": "es",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 5633,
       "correlations": {
-        "20": 0.9569,
+        "20": 0.9572,
         "60": 0.9602,
         "252": 0.9457
       },
       "prior60": 0.9292,
       "shift60": 0.031,
       "divergence": {
-        "z": 0.3636,
-        "observed": 0.842919,
-        "fitted": 0.688987,
+        "z": 0.0754,
+        "observed": 0.782466,
+        "fitted": 0.750538,
         "beta": 0.635363,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -119,19 +119,19 @@
       "b": "ym",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 5279,
       "correlations": {
-        "20": 0.7991,
-        "60": 0.7497,
-        "252": 0.7039
+        "20": 0.8,
+        "60": 0.7495,
+        "252": 0.7038
       },
       "prior60": 0.6546,
-      "shift60": 0.0951,
+      "shift60": 0.0949,
       "divergence": {
-        "z": 0.4265,
-        "observed": 0.7822,
-        "fitted": 0.429353,
+        "z": 0.1778,
+        "observed": 0.615949,
+        "fitted": 0.468865,
         "beta": 0.407865,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -143,19 +143,19 @@
       "b": "rty",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 2012,
       "correlations": {
-        "20": 0.8479,
-        "60": 0.8387,
-        "252": 0.7741
+        "20": 0.8475,
+        "60": 0.8384,
+        "252": 0.7739
       },
       "prior60": 0.7923,
-      "shift60": 0.0464,
+      "shift60": 0.0461,
       "divergence": {
-        "z": 0.0139,
-        "observed": 0.554674,
-        "fitted": 0.543227,
+        "z": -0.1723,
+        "observed": 0.455061,
+        "fitted": 0.596499,
         "beta": 0.549901,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -167,19 +167,19 @@
       "b": "gold",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 2823,
       "correlations": {
-        "20": 0.3112,
-        "60": 0.4663,
-        "252": 0.3071
+        "20": 0.3055,
+        "60": 0.4645,
+        "252": 0.3064
       },
       "prior60": 0.2243,
-      "shift60": 0.242,
+      "shift60": 0.2402,
       "divergence": {
-        "z": 0.5519,
-        "observed": 0.896916,
-        "fitted": 0.040968,
+        "z": 0.155,
+        "observed": 0.312765,
+        "fitted": 0.072285,
         "beta": 0.323279,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -191,19 +191,19 @@
       "b": "cl",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 5603,
       "correlations": {
-        "20": 0.2158,
-        "60": -0.2292,
-        "252": -0.2943
+        "20": 0.2134,
+        "60": -0.2298,
+        "252": -0.2945
       },
       "prior60": -0.3243,
-      "shift60": 0.0951,
+      "shift60": 0.0945,
       "divergence": {
-        "z": -1.0723,
-        "observed": -3.794099,
-        "fitted": -0.715095,
+        "z": -1.0216,
+        "observed": -3.683318,
+        "fitted": -0.750091,
         "beta": -0.361246,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -215,19 +215,19 @@
       "b": "6e",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 5617,
       "correlations": {
-        "20": 0.1613,
-        "60": -0.0725,
-        "252": 0.1262
+        "20": 0.142,
+        "60": -0.0826,
+        "252": 0.1231
       },
       "prior60": 0.1712,
-      "shift60": -0.2437,
+      "shift60": -0.2538,
       "divergence": {
-        "z": 0.5622,
-        "observed": 0.079293,
-        "fitted": -0.137024,
+        "z": -0.4291,
+        "observed": -0.30376,
+        "fitted": -0.138648,
         "beta": -0.016757,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -239,19 +239,19 @@
       "b": "btc",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 1917,
       "correlations": {
-        "20": 0.2937,
-        "60": 0.5066,
-        "252": 0.4727
+        "20": 0.293,
+        "60": 0.506,
+        "252": 0.4724
       },
       "prior60": 0.3293,
-      "shift60": 0.1773,
+      "shift60": 0.1767,
       "divergence": {
-        "z": 0.2635,
-        "observed": 0.741843,
-        "fitted": 0.013923,
+        "z": 0.0904,
+        "observed": 0.339811,
+        "fitted": 0.090089,
         "beta": 0.786225,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -263,7 +263,7 @@
       "b": "VIXCLS",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 3085,
       "correlations": {
         "20": -0.8687,
@@ -288,23 +288,23 @@
       "a": "nq",
       "b": "BAMLH0A0HYM2",
       "status": "available",
-      "latest": "2026-12-21",
+      "latest": "2026-12-22",
       "age_days": 2,
-      "paired_n": 526,
+      "paired_n": 527,
       "correlations": {
-        "20": -0.8977,
-        "60": -0.667,
-        "252": -0.4626
+        "20": -0.8533,
+        "60": -0.6708,
+        "252": -0.4627
       },
-      "prior60": 0.0007,
-      "shift60": -0.6677,
+      "prior60": 0.0062,
+      "shift60": -0.677,
       "divergence": {
-        "z": -0.3001,
-        "observed": -8.0,
-        "fitted": -6.232961,
-        "beta": -2.467051,
+        "z": -0.5316,
+        "observed": 1.0,
+        "fitted": 4.132276,
+        "beta": -2.484699,
         "training_n": 60,
-        "training_end": "2026-12-18"
+        "training_end": "2026-12-21"
       },
       "flags": [
         "correlation_shift"
@@ -315,7 +315,7 @@
       "b": "DGS2",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 4793,
       "correlations": {
         "20": 0.6983,
@@ -339,7 +339,7 @@
       "b": "DTWEXBGS",
       "status": "available",
       "latest": "2026-12-18",
-      "age_days": 5,
+      "age_days": 6,
       "paired_n": 3720,
       "correlations": {
         "20": -0.0508,
@@ -363,19 +363,19 @@
       "b": "ym",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 5279,
       "correlations": {
         "20": 0.9087,
-        "60": 0.883,
-        "252": 0.8629
+        "60": 0.8828,
+        "252": 0.8628
       },
       "prior60": 0.8513,
-      "shift60": 0.0317,
+      "shift60": 0.0315,
       "divergence": {
-        "z": 0.3,
-        "observed": 0.7822,
-        "fitted": 0.606136,
+        "z": 0.0917,
+        "observed": 0.615949,
+        "fitted": 0.562112,
         "beta": 0.728224,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -387,19 +387,19 @@
       "b": "rty",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 2012,
       "correlations": {
-        "20": 0.9109,
-        "60": 0.8958,
-        "252": 0.847
+        "20": 0.9105,
+        "60": 0.8956,
+        "252": 0.8469
       },
       "prior60": 0.8363,
-      "shift60": 0.0595,
+      "shift60": 0.0593,
       "divergence": {
-        "z": -0.2188,
-        "observed": 0.554674,
-        "fitted": 0.69955,
+        "z": -0.2879,
+        "observed": 0.455061,
+        "fitted": 0.645683,
         "beta": 0.891051,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -411,19 +411,19 @@
       "b": "gold",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 2823,
       "correlations": {
-        "20": 0.262,
-        "60": 0.4868,
-        "252": 0.3362
+        "20": 0.2538,
+        "60": 0.4846,
+        "252": 0.3354
       },
       "prior60": 0.32,
-      "shift60": 0.1668,
+      "shift60": 0.1646,
       "divergence": {
-        "z": 0.5006,
-        "observed": 0.896916,
-        "fitted": 0.134494,
+        "z": 0.1379,
+        "observed": 0.312765,
+        "fitted": 0.102717,
         "beta": 0.525636,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -435,19 +435,19 @@
       "b": "cl",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 5603,
       "correlations": {
-        "20": 0.2993,
-        "60": -0.2021,
-        "252": -0.3469
+        "20": 0.3048,
+        "60": -0.2011,
+        "252": -0.3467
       },
       "prior60": -0.4896,
-      "shift60": 0.2875,
+      "shift60": 0.2885,
       "divergence": {
-        "z": -1.0632,
-        "observed": -3.794099,
-        "fitted": -0.706798,
+        "z": -1.0346,
+        "observed": -3.683318,
+        "fitted": -0.678836,
         "beta": -0.462529,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -459,19 +459,19 @@
       "b": "6e",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 5617,
       "correlations": {
-        "20": 0.2429,
-        "60": 0.0457,
-        "252": 0.199
+        "20": 0.2214,
+        "60": 0.0353,
+        "252": 0.1958
       },
       "prior60": 0.2516,
-      "shift60": -0.2059,
+      "shift60": -0.2163,
       "divergence": {
-        "z": 0.4951,
-        "observed": 0.079293,
-        "fitted": -0.112096,
+        "z": -0.4949,
+        "observed": -0.30376,
+        "fitted": -0.112441,
         "beta": 0.005707,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -483,19 +483,19 @@
       "b": "btc",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 1917,
       "correlations": {
-        "20": 0.3575,
-        "60": 0.5435,
-        "252": 0.5022
+        "20": 0.3554,
+        "60": 0.5427,
+        "252": 0.5019
       },
       "prior60": 0.3663,
-      "shift60": 0.1772,
+      "shift60": 0.1764,
       "divergence": {
-        "z": 0.198,
-        "observed": 0.741843,
-        "fitted": 0.204806,
+        "z": 0.0774,
+        "observed": 0.339811,
+        "fitted": 0.129971,
         "beta": 1.237886,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -507,7 +507,7 @@
       "b": "VIXCLS",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 3085,
       "correlations": {
         "20": -0.8571,
@@ -532,23 +532,23 @@
       "a": "es",
       "b": "BAMLH0A0HYM2",
       "status": "available",
-      "latest": "2026-12-21",
+      "latest": "2026-12-22",
       "age_days": 2,
-      "paired_n": 526,
+      "paired_n": 527,
       "correlations": {
-        "20": -0.8985,
-        "60": -0.7035,
-        "252": -0.487
+        "20": -0.8698,
+        "60": -0.7071,
+        "252": -0.488
       },
-      "prior60": 0.0151,
-      "shift60": -0.7186,
+      "prior60": 0.0184,
+      "shift60": -0.7255,
       "divergence": {
-        "z": 0.3146,
-        "observed": -8.0,
-        "fitted": -9.767455,
-        "beta": -3.891629,
+        "z": -0.2731,
+        "observed": 1.0,
+        "fitted": 2.535028,
+        "beta": -3.842391,
         "training_n": 60,
-        "training_end": "2026-12-18"
+        "training_end": "2026-12-21"
       },
       "flags": [
         "correlation_shift"
@@ -559,7 +559,7 @@
       "b": "DGS2",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 4793,
       "correlations": {
         "20": 0.7107,
@@ -583,7 +583,7 @@
       "b": "DTWEXBGS",
       "status": "available",
       "latest": "2026-12-18",
-      "age_days": 5,
+      "age_days": 6,
       "paired_n": 3720,
       "correlations": {
         "20": -0.1192,
@@ -607,7 +607,7 @@
       "b": "rty",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 2012,
       "correlations": {
         "20": 0.8614,
@@ -617,9 +617,9 @@
       "prior60": 0.7727,
       "shift60": 0.0772,
       "divergence": {
-        "z": -0.2481,
-        "observed": 0.554674,
-        "fitted": 0.748796,
+        "z": -0.1578,
+        "observed": 0.455061,
+        "fitted": 0.578496,
         "beta": 1.024355,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -631,19 +631,19 @@
       "b": "gold",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 2823,
       "correlations": {
-        "20": 0.2747,
-        "60": 0.4832,
-        "252": 0.3458
+        "20": 0.2638,
+        "60": 0.4806,
+        "252": 0.345
       },
       "prior60": 0.3766,
-      "shift60": 0.1066,
+      "shift60": 0.104,
       "divergence": {
-        "z": 0.46,
-        "observed": 0.896916,
-        "fitted": 0.199836,
+        "z": 0.1456,
+        "observed": 0.312765,
+        "fitted": 0.092141,
         "beta": 0.647783,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -655,19 +655,19 @@
       "b": "cl",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 5257,
       "correlations": {
-        "20": 0.2931,
-        "60": -0.2225,
-        "252": -0.4364
+        "20": 0.3071,
+        "60": -0.2199,
+        "252": -0.4359
       },
       "prior60": -0.6306,
-      "shift60": 0.4081,
+      "shift60": 0.4107,
       "divergence": {
-        "z": -1.0468,
-        "observed": -3.794099,
-        "fitted": -0.753752,
+        "z": -1.0405,
+        "observed": -3.683318,
+        "fitted": -0.661089,
         "beta": -0.557371,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -681,19 +681,19 @@
       "b": "6e",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 5279,
       "correlations": {
-        "20": 0.3032,
-        "60": 0.2384,
-        "252": 0.2641
+        "20": 0.2783,
+        "60": 0.2282,
+        "252": 0.2613
       },
       "prior60": 0.2692,
-      "shift60": -0.0308,
+      "shift60": -0.041,
       "divergence": {
-        "z": 0.3682,
-        "observed": 0.079293,
-        "fitted": -0.059499,
+        "z": -0.6174,
+        "observed": -0.30376,
+        "fitted": -0.07101,
         "beta": 0.069241,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -705,19 +705,19 @@
       "b": "btc",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 1917,
       "correlations": {
-        "20": 0.4062,
-        "60": 0.5028,
-        "252": 0.429
+        "20": 0.403,
+        "60": 0.5016,
+        "252": 0.4287
       },
       "prior60": 0.2826,
-      "shift60": 0.2202,
+      "shift60": 0.219,
       "divergence": {
-        "z": 0.1881,
-        "observed": 0.741843,
-        "fitted": 0.209242,
+        "z": 0.1252,
+        "observed": 0.339811,
+        "fitted": -0.014594,
         "beta": 1.346374,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -729,7 +729,7 @@
       "b": "VIXCLS",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 3085,
       "correlations": {
         "20": -0.8236,
@@ -754,23 +754,23 @@
       "a": "ym",
       "b": "BAMLH0A0HYM2",
       "status": "available",
-      "latest": "2026-12-21",
+      "latest": "2026-12-22",
       "age_days": 2,
-      "paired_n": 526,
+      "paired_n": 527,
       "correlations": {
-        "20": -0.7926,
-        "60": -0.6073,
-        "252": -0.391
+        "20": -0.7754,
+        "60": -0.6095,
+        "252": -0.3961
       },
-      "prior60": 0.0868,
-      "shift60": -0.6941,
+      "prior60": 0.0814,
+      "shift60": -0.6909,
       "divergence": {
-        "z": -0.5944,
-        "observed": -8.0,
-        "fitted": -4.267581,
-        "beta": -3.826483,
+        "z": -0.0343,
+        "observed": 1.0,
+        "fitted": 1.215504,
+        "beta": -3.877633,
         "training_n": 60,
-        "training_end": "2026-12-18"
+        "training_end": "2026-12-21"
       },
       "flags": [
         "correlation_shift"
@@ -781,7 +781,7 @@
       "b": "DGS2",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 4478,
       "correlations": {
         "20": 0.5648,
@@ -805,7 +805,7 @@
       "b": "DTWEXBGS",
       "status": "available",
       "latest": "2026-12-18",
-      "age_days": 5,
+      "age_days": 6,
       "paired_n": 3720,
       "correlations": {
         "20": -0.2616,
@@ -829,19 +829,19 @@
       "b": "gold",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 1903,
       "correlations": {
-        "20": 0.3153,
-        "60": 0.4344,
-        "252": 0.3252
+        "20": 0.3094,
+        "60": 0.4329,
+        "252": 0.3248
       },
       "prior60": 0.2684,
-      "shift60": 0.166,
+      "shift60": 0.1645,
       "divergence": {
-        "z": 0.5903,
-        "observed": 0.896916,
-        "fitted": -0.022566,
+        "z": 0.2461,
+        "observed": 0.312765,
+        "fitted": -0.070527,
         "beta": 0.481474,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -853,19 +853,19 @@
       "b": "cl",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 2010,
       "correlations": {
-        "20": 0.3148,
-        "60": -0.1677,
-        "252": -0.3531
+        "20": 0.3226,
+        "60": -0.1663,
+        "252": -0.3528
       },
       "prior60": -0.4392,
-      "shift60": 0.2715,
+      "shift60": 0.2729,
       "divergence": {
-        "z": -1.1108,
-        "observed": -3.794099,
-        "fitted": -0.536329,
+        "z": -1.0858,
+        "observed": -3.683318,
+        "fitted": -0.498994,
         "beta": -0.374804,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -877,19 +877,19 @@
       "b": "6e",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 2012,
       "correlations": {
-        "20": 0.2933,
-        "60": 0.1717,
-        "252": 0.2458
+        "20": 0.2775,
+        "60": 0.1646,
+        "252": 0.2441
       },
       "prior60": 0.2359,
-      "shift60": -0.0642,
+      "shift60": -0.0713,
       "divergence": {
-        "z": 0.4452,
-        "observed": 0.079293,
-        "fitted": -0.090755,
+        "z": -0.5472,
+        "observed": -0.30376,
+        "fitted": -0.094753,
         "beta": 0.040129,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -901,19 +901,19 @@
       "b": "btc",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 1917,
       "correlations": {
-        "20": 0.3326,
-        "60": 0.4754,
-        "252": 0.4833
+        "20": 0.3304,
+        "60": 0.4747,
+        "252": 0.4831
       },
       "prior60": 0.297,
-      "shift60": 0.1784,
+      "shift60": 0.1777,
       "divergence": {
-        "z": 0.3297,
-        "observed": 0.741843,
-        "fitted": -0.204233,
+        "z": 0.2269,
+        "observed": 0.339811,
+        "fitted": -0.311274,
         "beta": 1.074579,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -925,7 +925,7 @@
       "b": "VIXCLS",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 1709,
       "correlations": {
         "20": -0.7188,
@@ -950,23 +950,23 @@
       "a": "rty",
       "b": "BAMLH0A0HYM2",
       "status": "available",
-      "latest": "2026-12-21",
+      "latest": "2026-12-22",
       "age_days": 2,
-      "paired_n": 526,
+      "paired_n": 527,
       "correlations": {
-        "20": -0.7791,
-        "60": -0.5548,
-        "252": -0.3412
+        "20": -0.7202,
+        "60": -0.5694,
+        "252": -0.3481
       },
-      "prior60": 0.1039,
-      "shift60": -0.6587,
+      "prior60": 0.146,
+      "shift60": -0.7154,
       "divergence": {
-        "z": -0.2026,
-        "observed": -8.0,
-        "fitted": -6.665048,
-        "beta": -3.036284,
+        "z": -0.3209,
+        "observed": 1.0,
+        "fitted": 3.111387,
+        "beta": -3.054275,
         "training_n": 60,
-        "training_end": "2026-12-18"
+        "training_end": "2026-12-21"
       },
       "flags": [
         "correlation_shift"
@@ -977,7 +977,7 @@
       "b": "DGS2",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 1698,
       "correlations": {
         "20": 0.5388,
@@ -1001,7 +1001,7 @@
       "b": "DTWEXBGS",
       "status": "available",
       "latest": "2026-12-18",
-      "age_days": 5,
+      "age_days": 6,
       "paired_n": 1674,
       "correlations": {
         "20": -0.2508,
@@ -1025,19 +1025,19 @@
       "b": "cl",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 2821,
       "correlations": {
-        "20": -0.2932,
-        "60": -0.3324,
-        "252": -0.1909
+        "20": -0.2666,
+        "60": -0.3263,
+        "252": -0.1897
       },
       "prior60": -0.2326,
-      "shift60": -0.0998,
+      "shift60": -0.0937,
       "divergence": {
-        "z": -1.0047,
-        "observed": -3.794099,
-        "fitted": -0.930623,
+        "z": -1.0721,
+        "observed": -3.683318,
+        "fitted": -0.627654,
         "beta": -0.518648,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -1049,19 +1049,19 @@
       "b": "6e",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 2823,
       "correlations": {
-        "20": 0.4398,
-        "60": 0.251,
-        "252": 0.3353
+        "20": 0.4268,
+        "60": 0.2427,
+        "252": 0.3339
       },
       "prior60": 0.48,
-      "shift60": -0.229,
+      "shift60": -0.2373,
       "divergence": {
-        "z": 0.3386,
-        "observed": 0.079293,
-        "fitted": -0.047444,
+        "z": -0.5967,
+        "observed": -0.30376,
+        "fitted": -0.080399,
         "beta": 0.056415,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -1073,19 +1073,19 @@
       "b": "btc",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 1824,
       "correlations": {
-        "20": -0.0943,
-        "60": 0.2518,
-        "252": 0.2516
+        "20": -0.1048,
+        "60": 0.2488,
+        "252": 0.2513
       },
       "prior60": 0.5019,
-      "shift60": -0.2501,
+      "shift60": -0.2531,
       "divergence": {
-        "z": 0.3532,
-        "observed": 0.741843,
-        "fitted": -0.390592,
+        "z": 0.3048,
+        "observed": 0.339811,
+        "fitted": -0.637573,
         "beta": 0.422804,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -1097,7 +1097,7 @@
       "b": "VIXCLS",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 2408,
       "correlations": {
         "20": -0.4434,
@@ -1120,23 +1120,23 @@
       "a": "gold",
       "b": "BAMLH0A0HYM2",
       "status": "available",
-      "latest": "2026-12-21",
+      "latest": "2026-12-22",
       "age_days": 2,
-      "paired_n": 526,
+      "paired_n": 527,
       "correlations": {
-        "20": -0.6083,
-        "60": -0.2618,
-        "252": -0.1479
+        "20": -0.4414,
+        "60": -0.2866,
+        "252": -0.1507
       },
-      "prior60": 0.1642,
-      "shift60": -0.426,
+      "prior60": 0.1169,
+      "shift60": -0.4035,
       "divergence": {
-        "z": -1.3971,
-        "observed": -8.0,
-        "fitted": 2.512265,
-        "beta": -1.299208,
+        "z": -0.1184,
+        "observed": 1.0,
+        "fitted": 1.903734,
+        "beta": -1.234188,
         "training_n": 60,
-        "training_end": "2026-12-18"
+        "training_end": "2026-12-21"
       },
       "flags": [
         "correlation_shift"
@@ -1147,7 +1147,7 @@
       "b": "DGS2",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 2388,
       "correlations": {
         "20": 0.1828,
@@ -1171,7 +1171,7 @@
       "b": "DTWEXBGS",
       "status": "available",
       "latest": "2026-12-18",
-      "age_days": 5,
+      "age_days": 6,
       "paired_n": 2344,
       "correlations": {
         "20": -0.2071,
@@ -1195,19 +1195,19 @@
       "b": "6e",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 5590,
       "correlations": {
-        "20": -0.159,
-        "60": -0.0616,
-        "252": -0.1861
+        "20": -0.093,
+        "60": -0.0413,
+        "252": -0.1815
       },
       "prior60": -0.0295,
-      "shift60": -0.0321,
+      "shift60": -0.0118,
       "divergence": {
-        "z": 0.4743,
-        "observed": 0.079293,
-        "fitted": -0.104029,
+        "z": -0.5157,
+        "observed": -0.30376,
+        "fitted": -0.104446,
         "beta": -0.003773,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -1219,19 +1219,19 @@
       "b": "btc",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 1915,
       "correlations": {
-        "20": 0.4871,
-        "60": 0.0507,
-        "252": -0.1278
+        "20": 0.4974,
+        "60": 0.0537,
+        "252": -0.1272
       },
       "prior60": -0.2845,
-      "shift60": 0.3352,
+      "shift60": 0.3382,
       "divergence": {
-        "z": 0.4931,
-        "observed": 0.741843,
-        "fitted": -0.878949,
+        "z": 0.3711,
+        "observed": 0.339811,
+        "fitted": -0.880049,
         "beta": -0.009933,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -1243,7 +1243,7 @@
       "b": "VIXCLS",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 3084,
       "correlations": {
         "20": 0.1596,
@@ -1268,34 +1268,32 @@
       "a": "cl",
       "b": "BAMLH0A0HYM2",
       "status": "available",
-      "latest": "2026-12-21",
+      "latest": "2026-12-22",
       "age_days": 2,
-      "paired_n": 526,
+      "paired_n": 527,
       "correlations": {
-        "20": -0.1438,
-        "60": 0.0644,
-        "252": -0.0312
+        "20": -0.2167,
+        "60": 0.0625,
+        "252": -0.0291
       },
-      "prior60": -0.3648,
-      "shift60": 0.4292,
+      "prior60": -0.2844,
+      "shift60": 0.3469,
       "divergence": {
-        "z": -1.2267,
-        "observed": -8.0,
-        "fitted": 1.588161,
-        "beta": 0.184312,
+        "z": -0.1113,
+        "observed": 1.0,
+        "fitted": 1.878566,
+        "beta": 0.182685,
         "training_n": 60,
-        "training_end": "2026-12-18"
+        "training_end": "2026-12-21"
       },
-      "flags": [
-        "correlation_shift"
-      ]
+      "flags": []
     },
     {
       "a": "cl",
       "b": "DGS2",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 4778,
       "correlations": {
         "20": 0.5573,
@@ -1319,7 +1317,7 @@
       "b": "DTWEXBGS",
       "status": "available",
       "latest": "2026-12-18",
-      "age_days": 5,
+      "age_days": 6,
       "paired_n": 3718,
       "correlations": {
         "20": -0.1336,
@@ -1343,19 +1341,19 @@
       "b": "btc",
       "status": "available",
       "latest": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "paired_n": 1917,
       "correlations": {
-        "20": 0.3406,
-        "60": 0.1398,
-        "252": 0.2154
+        "20": 0.3231,
+        "60": 0.1316,
+        "252": 0.2142
       },
       "prior60": 0.4274,
-      "shift60": -0.2876,
+      "shift60": -0.2958,
       "divergence": {
-        "z": 0.4521,
-        "observed": 0.741843,
-        "fitted": -0.735797,
+        "z": 0.4352,
+        "observed": 0.339811,
+        "fitted": -1.08265,
         "beta": 0.905497,
         "training_n": 60,
         "training_end": "2026-12-22"
@@ -1367,7 +1365,7 @@
       "b": "VIXCLS",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 3085,
       "correlations": {
         "20": 0.0438,
@@ -1390,23 +1388,23 @@
       "a": "6e",
       "b": "BAMLH0A0HYM2",
       "status": "available",
-      "latest": "2026-12-21",
+      "latest": "2026-12-22",
       "age_days": 2,
-      "paired_n": 526,
+      "paired_n": 527,
       "correlations": {
-        "20": 0.0947,
-        "60": 0.0791,
-        "252": -0.0282
+        "20": 0.0952,
+        "60": 0.0653,
+        "252": -0.0287
       },
-      "prior60": 0.1586,
-      "shift60": -0.0795,
+      "prior60": 0.1391,
+      "shift60": -0.0738,
       "divergence": {
-        "z": -1.2737,
-        "observed": -8.0,
-        "fitted": 1.934499,
-        "beta": 1.867595,
+        "z": -0.0719,
+        "observed": 1.0,
+        "fitted": 1.566492,
+        "beta": 1.60966,
         "training_n": 60,
-        "training_end": "2026-12-18"
+        "training_end": "2026-12-21"
       },
       "flags": []
     },
@@ -1415,7 +1413,7 @@
       "b": "DGS2",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 4782,
       "correlations": {
         "20": -0.2036,
@@ -1439,7 +1437,7 @@
       "b": "DTWEXBGS",
       "status": "available",
       "latest": "2026-12-18",
-      "age_days": 5,
+      "age_days": 6,
       "paired_n": 3720,
       "correlations": {
         "20": -0.8286,
@@ -1463,7 +1461,7 @@
       "b": "VIXCLS",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 1630,
       "correlations": {
         "20": -0.5078,
@@ -1488,23 +1486,23 @@
       "a": "btc",
       "b": "BAMLH0A0HYM2",
       "status": "available",
-      "latest": "2026-12-21",
+      "latest": "2026-12-22",
       "age_days": 2,
-      "paired_n": 526,
+      "paired_n": 527,
       "correlations": {
-        "20": -0.4962,
-        "60": -0.3454,
-        "252": -0.2535
+        "20": -0.4111,
+        "60": -0.3388,
+        "252": -0.2503
       },
-      "prior60": 0.0528,
-      "shift60": -0.3982,
+      "prior60": 0.0272,
+      "shift60": -0.366,
       "divergence": {
-        "z": -1.4472,
-        "observed": -8.0,
-        "fitted": 2.562674,
-        "beta": -0.861745,
+        "z": 0.6373,
+        "observed": 1.0,
+        "fitted": -3.729591,
+        "beta": -0.831442,
         "training_n": 60,
-        "training_end": "2026-12-18"
+        "training_end": "2026-12-21"
       },
       "flags": []
     },
@@ -1513,7 +1511,7 @@
       "b": "DGS2",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 1620,
       "correlations": {
         "20": 0.2591,
@@ -1537,7 +1535,7 @@
       "b": "DTWEXBGS",
       "status": "available",
       "latest": "2026-12-18",
-      "age_days": 5,
+      "age_days": 6,
       "paired_n": 1598,
       "correlations": {
         "20": -0.3063,
@@ -1560,23 +1558,23 @@
       "a": "VIXCLS",
       "b": "BAMLH0A0HYM2",
       "status": "available",
-      "latest": "2026-12-21",
+      "latest": "2026-12-22",
       "age_days": 2,
-      "paired_n": 759,
+      "paired_n": 760,
       "correlations": {
-        "20": 0.748,
-        "60": 0.7198,
-        "252": 0.6206
+        "20": 0.775,
+        "60": 0.7222,
+        "252": 0.6208
       },
-      "prior60": 0.3403,
-      "shift60": 0.3795,
+      "prior60": 0.3531,
+      "shift60": 0.3691,
       "divergence": {
-        "z": -1.4078,
-        "observed": -8.0,
-        "fitted": 0.306188,
-        "beta": 2.069008,
+        "z": -0.1019,
+        "observed": 1.0,
+        "fitted": 1.606797,
+        "beta": 2.063169,
         "training_n": 60,
-        "training_end": "2026-12-18"
+        "training_end": "2026-12-21"
       },
       "flags": []
     },
@@ -1585,7 +1583,7 @@
       "b": "DGS2",
       "status": "available",
       "latest": "2026-12-22",
-      "age_days": 1,
+      "age_days": 2,
       "paired_n": 4165,
       "correlations": {
         "20": -0.3541,
@@ -1611,7 +1609,7 @@
       "b": "DTWEXBGS",
       "status": "available",
       "latest": "2026-12-18",
-      "age_days": 5,
+      "age_days": 6,
       "paired_n": 4099,
       "correlations": {
         "20": 0.114,
@@ -1634,23 +1632,23 @@
       "a": "BAMLH0A0HYM2",
       "b": "DGS2",
       "status": "available",
-      "latest": "2026-12-21",
+      "latest": "2026-12-22",
       "age_days": 2,
-      "paired_n": 709,
+      "paired_n": 710,
       "correlations": {
-        "20": -0.8206,
-        "60": -0.5704,
-        "252": -0.3422
+        "20": -0.7373,
+        "60": -0.5708,
+        "252": -0.3437
       },
-      "prior60": -0.2865,
-      "shift60": -0.2839,
+      "prior60": -0.2439,
+      "shift60": -0.3269,
       "divergence": {
-        "z": 0.2202,
-        "observed": 5.0,
-        "fitted": 3.885559,
-        "beta": -0.405999,
+        "z": -0.2259,
+        "observed": -1.0,
+        "fitted": 0.121404,
+        "beta": -0.40196,
         "training_n": 60,
-        "training_end": "2026-12-18"
+        "training_end": "2026-12-21"
       },
       "flags": []
     },
@@ -1659,7 +1657,7 @@
       "b": "DTWEXBGS",
       "status": "available",
       "latest": "2026-12-18",
-      "age_days": 5,
+      "age_days": 6,
       "paired_n": 707,
       "correlations": {
         "20": 0.0732,
@@ -1683,7 +1681,7 @@
       "b": "DTWEXBGS",
       "status": "available",
       "latest": "2026-12-18",
-      "age_days": 5,
+      "age_days": 6,
       "paired_n": 5142,
       "correlations": {
         "20": -0.0452,
