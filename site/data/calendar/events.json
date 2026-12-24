@@ -1053,17 +1053,30 @@
    "components": [
     {
      "label": "Initial claims",
+     "actual": "181K",
      "previous": "181K"
     },
     {
      "label": "4-week average",
+     "actual": "184K",
      "previous": "187K"
     },
     {
      "label": "Continuing claims",
-     "previous": "1.68M"
+     "actual": "1.65M",
+     "previous": "1.67M"
     }
-   ]
+   ],
+   "actual": "181K",
+   "provenance": {
+    "via": "ALFRED",
+    "series": "ICSA",
+    "asof": "2026-12-24"
+   },
+   "facts": [
+    "That's lower than 100% of readings over the past five years."
+   ],
+   "recap": "Jobless claims came in at 181K against a 190K forecast, below expectations. The previous reading was 181K. 4-week average 184K (previous 187K); Continuing claims 1.65M (previous 1.67M). That's lower than 100% of readings over the past five years."
   },
   {
    "date": "2026-12-25",
@@ -1107,7 +1120,8 @@
    "id": "20261231-initial-jobless-claims",
    "metric": "initial claims",
    "forecast": "190K",
-   "fsrc": "TradingView consensus"
+   "fsrc": "TradingView consensus",
+   "previous": "181K"
   },
   {
    "date": "2027-01-01",

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-24T12:50:47+00:00",
+ "checkedAt": "2026-12-24T13:56:09+00:00",
  "sources": {
   "Federal Reserve": true,
   "European Central Bank": true,
@@ -8,21 +8,30 @@
  "sourceHealth": {
   "Federal Reserve": {
    "state": "available",
-   "checkedAt": "2026-12-24T12:50:47+00:00",
-   "lastSuccessAt": "2026-12-24T12:50:47+00:00"
+   "checkedAt": "2026-12-24T13:56:09+00:00",
+   "lastSuccessAt": "2026-12-24T13:56:09+00:00"
   },
   "European Central Bank": {
    "state": "available",
-   "checkedAt": "2026-12-24T12:50:47+00:00",
-   "lastSuccessAt": "2026-12-24T12:50:47+00:00"
+   "checkedAt": "2026-12-24T13:56:09+00:00",
+   "lastSuccessAt": "2026-12-24T13:56:09+00:00"
   },
   "Bank of England": {
    "state": "available",
-   "checkedAt": "2026-12-24T12:50:47+00:00",
-   "lastSuccessAt": "2026-12-24T12:50:47+00:00"
+   "checkedAt": "2026-12-24T13:56:09+00:00",
+   "lastSuccessAt": "2026-12-24T13:56:09+00:00"
   }
  },
  "items": [
+  {
+   "id": "20261224-initial-jobless-claims",
+   "title": "Initial jobless claims",
+   "source": "Dept. of Labor",
+   "url": "https://alfred.stlouisfed.org/series?seid=ICSA&vintage_date=2026-12-24",
+   "published": "2026-12-24T13:30:00+00:00",
+   "analysis": "Jobless claims came in at 181K against a 190K forecast, below expectations. The previous reading was 181K. 4-week average 184K (previous 187K); Continuing claims 1.65M (previous 1.67M). That's lower than 100% of readings over the past five years.",
+   "context": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings."
+  },
   {
    "id": "20261223-gdp-third-estimate-q3",
    "title": "GDP, third estimate (Q3)",
@@ -135,15 +144,6 @@
    "published": "2026-12-04T13:30:00+00:00",
    "analysis": "Payrolls came in at -6K against a 92K forecast, below expectations. The previous reading was 165K, revised to 144K. Unemployment rate 4.0% (previous 4.1%); Avg hourly earnings m/m 0.2% (previous 0.4%); Avg hourly earnings y/y 3.0% (previous 3.2%). That's lower than 88% of readings over the past five years.",
    "context": "Payrolls count jobs, while the unemployment rate comes from a separate household survey. The two measures can diverge."
-  },
-  {
-   "id": "20261203-initial-jobless-claims",
-   "title": "Initial jobless claims",
-   "source": "Dept. of Labor",
-   "url": "https://alfred.stlouisfed.org/series?seid=ICSA&vintage_date=2026-12-03",
-   "published": "2026-12-03T13:30:00+00:00",
-   "analysis": "Jobless claims came in at 181K against a 192K forecast, below expectations. The previous reading was 189K, revised to 191K. 4-week average 194K (previous 196K); Continuing claims 1.73M (previous 1.69M). The initial claims reading was the lowest since at least week to Jan 4.",
-   "context": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings."
   },
   {
    "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",

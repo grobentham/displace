@@ -7,6 +7,15 @@
    "generatedAt": "2026-12-24T06:46:15+08:00",
    "updates": [
     {
+     "id": "20261224-initial-jobless-claims",
+     "title": "Initial jobless claims",
+     "url": "https://alfred.stlouisfed.org/series?seid=ICSA&vintage_date=2026-12-24",
+     "source": "Dept. of Labor",
+     "analysis": "Jobless claims came in at 181K against a 190K forecast, below expectations. The previous reading was 181K. 4-week average 184K (previous 187K); Continuing claims 1.65M (previous 1.67M). That's lower than 100% of readings over the past five years.",
+     "context": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings.",
+     "published": "2026-12-24T21:30:00+08:00"
+    },
+    {
      "id": "20261223-gdp-third-estimate-q3",
      "title": "GDP, third estimate (Q3)",
      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
@@ -34,14 +43,24 @@
      "metric": "initial claims",
      "forecast": "190K",
      "previous": "181K",
-     "forecastSource": "ForexFactory consensus"
+     "forecastSource": "ForexFactory consensus",
+     "actual": "181K",
+     "components": [
+      {
+       "label": "4-week average",
+       "actual": "184K",
+       "previous": "187K"
+      },
+      {
+       "label": "Continuing claims",
+       "actual": "1.65M",
+       "previous": "1.67M"
+      }
+     ]
     }
    ],
    "moreReleases": [],
-   "focus": {
-    "title": "Initial jobless claims",
-    "at": "2026-12-24T21:30+08:00"
-   },
+   "focus": null,
    "nextFed": "Jan 26–27",
    "otherCloses": [
     "At the Tue Dec 22 close, WTI crude $86.64 (up 2.6%)."
@@ -71,7 +90,8 @@
    },
    "calendarCovered": true,
    "feedsChecked": true,
-   "feedIssues": false
+   "feedIssues": false,
+   "refreshedAt": "2026-12-24T21:56:13+08:00"
   },
   {
    "date": "2026-12-23",

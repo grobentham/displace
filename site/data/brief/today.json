@@ -1,20 +1,16 @@
 {
  "date": "2026-12-24",
- "asof": "2026-12-24T07:50-05:00",
+ "asof": "2026-12-24T08:55-05:00",
  "headline": "Lighter data day: Initial jobless claims at 08:30 NY",
  "overnight": "At the Wed Dec 23 close, the 10-year Treasury yield was 5.03% (up 1 bp), the 2-year 4.86% (up 1 bp), the Fed's broad dollar index 125.9 (up 0.1%) and WTI crude $86.64 (up 2.6%).",
  "overnightLabel": "Latest close",
  "today": [
   {
    "time": "08:30",
-   "item": "Initial jobless claims · forecast 190K · previous 181K"
+   "item": "Initial jobless claims · actual 181K · forecast 190K · previous 181K"
   }
  ],
  "recent": [
-  {
-   "title": "Durable goods orders (Nov)",
-   "line": "Durable goods orders: -1.6%"
-  },
   {
    "title": "GDP, third estimate (Q3)",
    "line": "GDP, third estimate: 4.3%"
@@ -26,6 +22,10 @@
   {
    "title": "New home sales (Nov)",
    "line": "New home sales: 562K"
+  },
+  {
+   "title": "Initial jobless claims",
+   "line": "Jobless claims came in at 181K against a 190K forecast, below expectations. The previous reading was 181K. 4-week average 184K (previous 187K); Continuing claims 1.65M (previous 1.67M). That's lower than 100% of readings over the past five years."
   }
  ],
  "focus": "Initial jobless claims: Claims are the most frequent check on layoffs. The next Fed decision is Jan 26–27, 34 days away. Christmas Eve: shortened session. The U.S. stock market closes at 13:00 New York time.",
