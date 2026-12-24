@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-24T16:45-05:00",
+ "asof": "2026-12-24T17:25-05:00",
  "version": 4,
  "assets": {
   "gold": "Gold, close",
@@ -3733,7 +3733,7 @@
      "hi": 4.72,
      "normal": 2.45,
      "mult": 1.029,
-     "pts": 91.3,
+     "pts": 92.0,
      "n": 841,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3744,7 +3744,7 @@
      "hi": 4.76,
      "normal": 2.11,
      "mult": 1.143,
-     "pts": 672.3,
+     "pts": 675.7,
      "n": 863,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3859,7 +3859,7 @@
      "hi": 3.93,
      "normal": 2.45,
      "mult": 1.029,
-     "pts": 91.3,
+     "pts": 92.0,
      "n": 120,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3870,7 +3870,7 @@
      "hi": 3.83,
      "normal": 2.11,
      "mult": 1.014,
-     "pts": 596.5,
+     "pts": 599.4,
      "n": 125,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3973,7 +3973,7 @@
      "hi": 4.72,
      "normal": 2.45,
      "mult": 1.029,
-     "pts": 91.3,
+     "pts": 92.0,
      "n": 841,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -3984,7 +3984,7 @@
      "hi": 4.76,
      "normal": 2.11,
      "mult": 1.143,
-     "pts": 672.3,
+     "pts": 675.7,
      "n": 863,
      "proven": false,
      "why": "Historical range diagnostic; qualification suspended pending point-in-time validation"
@@ -4009,13 +4009,13 @@
   "markets": {
    "gold": {
     "baseline": 2.453,
-    "close": 3618.60009765625,
-    "asof": "2026-12-23"
+    "close": 3646.699951171875,
+    "asof": "2026-12-24"
    },
    "nq": {
     "baseline": 2.111,
-    "close": 27865.0390625,
-    "asof": "2026-12-23"
+    "close": 28003.51171875,
+    "asof": "2026-12-24"
    }
   },
   "kinds": {
@@ -4670,6 +4670,6 @@
  "log": [
   "tv: 3 month(s) refreshed, 3618 releases with a consensus surprise",
   "markets: gold, nq, usd, y2, gold15m, gold2h, nq15m, nq2h",
-  "model: fit in 1s; proven: labor:y2"
+  "model: fit in 2s; proven: labor:y2"
  ]
 }

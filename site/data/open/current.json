@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "asof": "2026-12-24T21:46:09.113501+00:00",
+  "asof": "2026-12-24T22:26:07.633139+00:00",
   "scope": "Recorded forecasts only; not all possible scheduled forecasts. No receipt before the target start means no prospective credit.",
   "forecast_counts": {
     "void": 2,
     "late": 9,
     "unknown_eligibility": 0,
-    "unverified": 22,
-    "verified_pending": 8,
-    "verified_resolved": 117,
+    "unverified": 24,
+    "verified_pending": 6,
+    "verified_resolved": 119,
     "verified_invalid_outcome": 0,
     "verified_overdue": 0
   },
-  "total": 158,
+  "total": 160,
   "by_market": {
     "6e": {
       "n": 15,
@@ -53,21 +53,21 @@
       ]
     },
     "cl": {
-      "n": 14,
-      "brier": 0.25473685714285715,
-      "base_brier": 0.25473685714285715,
+      "n": 15,
+      "brier": 0.2562696666666667,
+      "base_brier": 0.2562696666666667,
       "brier_skill": 0.0,
-      "range_coverage": 0.7857142857142857,
-      "level_brier": 0.190892,
+      "range_coverage": 0.7333333333333333,
+      "level_brier": 0.1821776,
       "tested_direction_n": 0,
       "tested_direction_accuracy": null,
       "calibration": [
         {
           "lo": 0.5,
           "hi": 0.6,
-          "n": 14,
-          "mean_probability": 0.5271428571428572,
-          "observed_rate": 0.42857142857142855
+          "n": 15,
+          "mean_probability": 0.5271333333333333,
+          "observed_rate": 0.4
         }
       ]
     },
@@ -91,21 +91,21 @@
       ]
     },
     "gold": {
-      "n": 14,
-      "brier": 0.2503967857142857,
-      "base_brier": 0.2503967857142857,
+      "n": 15,
+      "brier": 0.24951493333333333,
+      "base_brier": 0.24951493333333333,
       "brier_skill": 0.0,
-      "range_coverage": 0.9285714285714286,
-      "level_brier": 0.1840917857142857,
+      "range_coverage": 0.9333333333333333,
+      "level_brier": 0.18022863333333333,
       "tested_direction_n": 0,
       "tested_direction_accuracy": null,
       "calibration": [
         {
           "lo": 0.5,
           "hi": 0.6,
-          "n": 14,
-          "mean_probability": 0.5135,
-          "observed_rate": 0.5
+          "n": 15,
+          "mean_probability": 0.5134666666666666,
+          "observed_rate": 0.5333333333333333
         }
       ]
     },
@@ -4938,11 +4938,11 @@
       "p_low": 0.676,
       "range_lo": 1.797178,
       "range_hi": 4.628221,
-      "up": null,
-      "highTaken": null,
-      "lowTaken": null,
-      "inRange": null,
-      "day": null,
+      "up": 0,
+      "highTaken": 0,
+      "lowTaken": 1,
+      "inRange": 0,
+      "day": "2026-12-24",
       "correction": null,
       "range_points": 2.787972,
       "prior_levels": {
@@ -4950,8 +4950,9 @@
         "low": 80.629997,
         "close": 81.239998
       },
+      "actual_range": 1.1900020000000069,
       "id": "59f7bb41714680585ff4e14933ac9b1a5866bca926a9164cb4b6d92098ea9b3e",
-      "status": "verified_pending",
+      "status": "verified_resolved",
       "source": "bias/log.json",
       "receipt": {
         "published_at": "2026-12-23T22:26:27.506255+00:00",
@@ -5007,11 +5008,11 @@
       "p_low": 0.417,
       "range_lo": 41.531639,
       "range_hi": 158.620252,
-      "up": null,
-      "highTaken": null,
-      "lowTaken": null,
-      "inRange": null,
-      "day": null,
+      "up": 1,
+      "highTaken": 1,
+      "lowTaken": 0,
+      "inRange": 1,
+      "day": "2026-12-24",
       "correction": null,
       "range_points": 81.835613,
       "prior_levels": {
@@ -5019,8 +5020,9 @@
         "low": 3581.600098,
         "close": 3638.300049
       },
+      "actual_range": 56.20019599999978,
       "id": "f4d36b700b195b6fab9badc18d7a2b10c16d6a7347714f039a9d28a8b917b1d6",
-      "status": "verified_pending",
+      "status": "verified_resolved",
       "source": "bias/log.json",
       "receipt": {
         "published_at": "2026-12-23T22:26:27.506255+00:00",
@@ -5202,6 +5204,37 @@
       "target_start": "2026-12-27T18:00:00-05:00"
     },
     {
+      "market": "cl",
+      "candle": "2026-12-24",
+      "for": "2026-12-28",
+      "logged": "2026-12-24T22:25+00:00",
+      "tier": "base",
+      "bias": "long",
+      "p_up": 0.527,
+      "base_up": 0.527,
+      "p_high": 0.72,
+      "p_low": 0.648,
+      "range_lo": 1.392141,
+      "range_hi": 3.575611,
+      "up": null,
+      "highTaken": null,
+      "lowTaken": null,
+      "inRange": null,
+      "day": null,
+      "correction": null,
+      "range_points": 2.159708,
+      "prior_levels": {
+        "high": 81.43,
+        "low": 80.239998,
+        "close": 80.93
+      },
+      "id": "655d561462ee8922a3f411e1132c18c32f5a98dcaa5fe76b4a51436bbf9d5030",
+      "status": "unverified",
+      "source": "bias/log.json",
+      "receipt": null,
+      "target_start": "2026-12-27T18:00:00-05:00"
+    },
+    {
       "market": "es",
       "candle": "2026-12-24",
       "for": "2026-12-28",
@@ -5233,6 +5266,37 @@
         "published_at": "2026-12-24T19:21:14.537447+00:00",
         "run": "51651079208"
       },
+      "target_start": "2026-12-27T18:00:00-05:00"
+    },
+    {
+      "market": "gold",
+      "candle": "2026-12-24",
+      "for": "2026-12-28",
+      "logged": "2026-12-24T22:25+00:00",
+      "tier": "base",
+      "bias": "neutral",
+      "p_up": 0.514,
+      "base_up": 0.514,
+      "p_high": 0.563,
+      "p_low": 0.563,
+      "range_lo": 39.925575,
+      "range_hi": 152.304794,
+      "up": null,
+      "highTaken": null,
+      "lowTaken": null,
+      "inRange": null,
+      "day": null,
+      "correction": null,
+      "range_points": 78.63166,
+      "prior_levels": {
+        "high": 3677.600098,
+        "low": 3621.399902,
+        "close": 3646.699951
+      },
+      "id": "392b9bf020a6f3571c9cc941f19712d3403fce1c6acdfec79833184699186569",
+      "status": "unverified",
+      "source": "bias/log.json",
+      "receipt": null,
       "target_start": "2026-12-27T18:00:00-05:00"
     },
     {
