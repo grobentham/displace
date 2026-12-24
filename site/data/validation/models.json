@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asof": "2026-12-24T18:00:05.429531+00:00",
+  "asof": "2026-12-24T19:20:14.280850+00:00",
   "plan_hash": "883ea066e20c4960c2c8f5afcace0852441d07e6c1a18d1e0b1c45eba76618cc",
   "markets": {
     "nq": {
@@ -27,10 +27,10 @@
       "original_range_stats": {
         "gain": 0.188,
         "coverage": 0.79,
-        "coverage_old": 0.797,
+        "coverage_old": 0.796,
         "width": 1.042,
         "width_old": 1.174,
-        "n": 3249,
+        "n": 3250,
         "since": 2012
       },
       "original_tier": "base"
@@ -62,7 +62,7 @@
         "coverage_old": 0.777,
         "width": 1.032,
         "width_old": 1.172,
-        "n": 3249,
+        "n": 3250,
         "since": 2012
       },
       "original_tier": "base"
@@ -94,7 +94,7 @@
         "coverage_old": 0.789,
         "width": 1.047,
         "width_old": 1.166,
-        "n": 3249,
+        "n": 3250,
         "since": 2012
       },
       "original_tier": "base"
@@ -121,12 +121,12 @@
       "raw_n": 2052,
       "invalid_ohlc": 0,
       "original_range_stats": {
-        "gain": 0.2,
+        "gain": 0.201,
         "coverage": 0.816,
         "coverage_old": 0.814,
         "width": 0.98,
         "width_old": 1.113,
-        "n": 1513,
+        "n": 1514,
         "since": 2020
       },
       "original_tier": "base"
@@ -219,10 +219,10 @@
       "original_range_stats": {
         "gain": 0.029,
         "coverage": 0.757,
-        "coverage_old": 0.759,
+        "coverage_old": 0.758,
         "width": 0.922,
         "width_old": 0.935,
-        "n": 3249,
+        "n": 3250,
         "since": 2012
       },
       "original_tier": "base"
@@ -249,12 +249,12 @@
       "raw_n": 1956,
       "invalid_ohlc": 0,
       "original_range_stats": {
-        "gain": 0.109,
+        "gain": 0.103,
         "coverage": 0.836,
-        "coverage_old": 0.857,
-        "width": 1.26,
+        "coverage_old": 0.856,
+        "width": 1.259,
         "width_old": 1.37,
-        "n": 1294,
+        "n": 1295,
         "since": 2021
       },
       "original_tier": "base"

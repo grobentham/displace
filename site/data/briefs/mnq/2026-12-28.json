@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-28",
+  "asof": "2026-12-24T19:19+00:00",
+  "session": {
+    "open": "2026-12-27T18:00:00-05:00",
+    "close": "2026-12-28T17:00:00-05:00",
+    "halts": []
+  },
+  "range": {
+    "points": 413.979939,
+    "lo": 244.022783,
+    "hi": 703.917006
+  },
+  "levels": {
+    "high": {
+      "price": 28389.5,
+      "probability": 0.764
+    },
+    "low": {
+      "price": 28057.75,
+      "probability": 0.606
+    }
+  },
+  "news": [],
+  "live_count": 15,
+  "forecast_id": "32a2688ab31272280745b93e27d07fbc96123b0c7fe1ea1828f463da9f8aabde"
+}

@@ -1,54 +1,54 @@
 {
   "version": 1,
-  "asof": "2026-12-24T18:00:04.254417+00:00",
+  "asof": "2026-12-24T19:20:12.456458+00:00",
   "scope": "Recorded forecasts only; not all possible scheduled forecasts. No receipt before the target start means no prospective credit.",
   "forecast_counts": {
     "void": 2,
     "late": 9,
     "unknown_eligibility": 0,
-    "unverified": 22,
-    "verified_pending": 8,
-    "verified_resolved": 111,
+    "unverified": 28,
+    "verified_pending": 2,
+    "verified_resolved": 117,
     "verified_invalid_outcome": 0,
     "verified_overdue": 0
   },
-  "total": 152,
+  "total": 158,
   "by_market": {
     "6e": {
-      "n": 14,
+      "n": 15,
       "brier": 0.25,
       "base_brier": 0.25,
       "brier_skill": 0.0,
-      "range_coverage": 0.9285714285714286,
-      "level_brier": 0.20623496428571433,
+      "range_coverage": 0.9333333333333333,
+      "level_brier": 0.21713280000000001,
       "tested_direction_n": 0,
       "tested_direction_accuracy": null,
       "calibration": [
         {
           "lo": 0.5,
           "hi": 0.6,
-          "n": 14,
+          "n": 15,
           "mean_probability": 0.5,
-          "observed_rate": 0.42857142857142855
+          "observed_rate": 0.4666666666666667
         }
       ]
     },
     "btc": {
-      "n": 13,
-      "brier": 0.24598407692307692,
-      "base_brier": 0.24598407692307692,
+      "n": 14,
+      "brier": 0.24691957142857143,
+      "base_brier": 0.24691957142857143,
       "brier_skill": 0.0,
-      "range_coverage": 0.23076923076923078,
-      "level_brier": 0.21080523076923077,
+      "range_coverage": 0.21428571428571427,
+      "level_brier": 0.23334228571428572,
       "tested_direction_n": 0,
       "tested_direction_accuracy": null,
       "calibration": [
         {
           "lo": 0.4,
           "hi": 0.5,
-          "n": 13,
-          "mean_probability": 0.49223076923076925,
-          "observed_rate": 0.23076923076923078
+          "n": 14,
+          "mean_probability": 0.4921428571428571,
+          "observed_rate": 0.2857142857142857
         }
       ]
     },
@@ -72,21 +72,21 @@
       ]
     },
     "es": {
-      "n": 14,
-      "brier": 0.24559642857142855,
-      "base_brier": 0.24559642857142855,
+      "n": 15,
+      "brier": 0.243025,
+      "base_brier": 0.243025,
       "brier_skill": 0.0,
-      "range_coverage": 0.7142857142857143,
-      "level_brier": 0.21547910714285717,
+      "range_coverage": 0.7333333333333333,
+      "level_brier": 0.2050402666666667,
       "tested_direction_n": 0,
       "tested_direction_accuracy": null,
       "calibration": [
         {
           "lo": 0.5,
           "hi": 0.6,
-          "n": 14,
+          "n": 15,
           "mean_probability": 0.545,
-          "observed_rate": 0.5714285714285714
+          "observed_rate": 0.6
         }
       ]
     },
@@ -110,59 +110,59 @@
       ]
     },
     "nq": {
-      "n": 14,
-      "brier": 0.24571549999999998,
-      "base_brier": 0.24571549999999998,
+      "n": 15,
+      "brier": 0.24319686666666665,
+      "base_brier": 0.24319686666666665,
       "brier_skill": 0.0,
-      "range_coverage": 0.7857142857142857,
-      "level_brier": 0.20508364285714284,
+      "range_coverage": 0.8,
+      "level_brier": 0.19390933333333332,
       "tested_direction_n": 0,
       "tested_direction_accuracy": null,
       "calibration": [
         {
           "lo": 0.5,
           "hi": 0.6,
-          "n": 14,
-          "mean_probability": 0.5439285714285714,
-          "observed_rate": 0.5714285714285714
+          "n": 15,
+          "mean_probability": 0.5439333333333334,
+          "observed_rate": 0.6
         }
       ]
     },
     "rty": {
-      "n": 14,
-      "brier": 0.2476152857142857,
-      "base_brier": 0.2476152857142857,
+      "n": 15,
+      "brier": 0.2466602,
+      "base_brier": 0.2466602,
       "brier_skill": 0.0,
-      "range_coverage": 0.7857142857142857,
-      "level_brier": 0.20184807142857145,
+      "range_coverage": 0.7333333333333333,
+      "level_brier": 0.19559276666666667,
       "tested_direction_n": 0,
       "tested_direction_accuracy": null,
       "calibration": [
         {
           "lo": 0.5,
           "hi": 0.6,
-          "n": 14,
-          "mean_probability": 0.5181428571428571,
-          "observed_rate": 0.5714285714285714
+          "n": 15,
+          "mean_probability": 0.5180666666666667,
+          "observed_rate": 0.6
         }
       ]
     },
     "ym": {
-      "n": 14,
-      "brier": 0.2387804285714286,
-      "base_brier": 0.2387804285714286,
+      "n": 15,
+      "brier": 0.23654233333333335,
+      "base_brier": 0.23654233333333335,
       "brier_skill": 0.0,
-      "range_coverage": 0.7142857142857143,
-      "level_brier": 0.18799435714285712,
+      "range_coverage": 0.7333333333333333,
+      "level_brier": 0.1824181,
       "tested_direction_n": 0,
       "tested_direction_accuracy": null,
       "calibration": [
         {
           "lo": 0.5,
           "hi": 0.6,
-          "n": 14,
+          "n": 15,
           "mean_probability": 0.547,
-          "observed_rate": 0.6428571428571429
+          "observed_rate": 0.6666666666666666
         }
       ]
     }
@@ -4868,11 +4868,11 @@
       "p_low": 0.701,
       "range_lo": 0.00352,
       "range_hi": 0.009411,
-      "up": null,
-      "highTaken": null,
-      "lowTaken": null,
-      "inRange": null,
-      "day": null,
+      "up": 1,
+      "highTaken": 1,
+      "lowTaken": 0,
+      "inRange": 1,
+      "day": "2026-12-24",
       "correction": null,
       "range_points": 0.005651,
       "prior_levels": {
@@ -4880,8 +4880,9 @@
         "low": 1.07,
         "close": 1.0712
       },
+      "actual_range": 0.0044999999999999485,
       "id": "aacb9233e9a55b314eb030cc8d1d60ba25b0493161c71e05c72d642cad1db1be",
-      "status": "verified_pending",
+      "status": "verified_resolved",
       "source": "bias/log.json",
       "receipt": {
         "published_at": "2026-12-23T22:26:27.506255+00:00",
@@ -4902,11 +4903,11 @@
       "p_low": 0.238,
       "range_lo": 818.543379,
       "range_hi": 2768.913334,
-      "up": null,
-      "highTaken": null,
-      "lowTaken": null,
-      "inRange": null,
-      "day": null,
+      "up": 1,
+      "highTaken": 1,
+      "lowTaken": 0,
+      "inRange": 0,
+      "day": "2026-12-24",
       "correction": null,
       "range_points": 1439.426697,
       "prior_levels": {
@@ -4914,8 +4915,9 @@
         "low": 46285.0,
         "close": 47175.0
       },
+      "actual_range": 3090.0,
       "id": "eb1b8e5124fd986adf84c8ca098fb357155503dae7d2e9bfff962d248f5cb959",
-      "status": "verified_pending",
+      "status": "verified_resolved",
       "source": "bias/log.json",
       "receipt": {
         "published_at": "2026-12-23T22:26:27.506255+00:00",
@@ -4970,11 +4972,11 @@
       "p_low": 0.297,
       "range_lo": 55.319101,
       "range_hi": 161.073475,
-      "up": null,
-      "highTaken": null,
-      "lowTaken": null,
-      "inRange": null,
-      "day": null,
+      "up": 1,
+      "highTaken": 1,
+      "lowTaken": 0,
+      "inRange": 1,
+      "day": "2026-12-24",
       "correction": null,
       "range_points": 93.417205,
       "prior_levels": {
@@ -4982,8 +4984,9 @@
         "low": 7353.75,
         "close": 7450.5
       },
+      "actual_range": 59.5,
       "id": "7b17c4042e2c4c2c63e57e2e3b4c0c5ed02d54b54ff0e37dc11750341499e0d2",
-      "status": "verified_pending",
+      "status": "verified_resolved",
       "source": "bias/log.json",
       "receipt": {
         "published_at": "2026-12-23T22:26:27.506255+00:00",
@@ -5038,11 +5041,11 @@
       "p_low": 0.227,
       "range_lo": 325.509574,
       "range_hi": 941.722783,
-      "up": null,
-      "highTaken": null,
-      "lowTaken": null,
-      "inRange": null,
-      "day": null,
+      "up": 1,
+      "highTaken": 1,
+      "lowTaken": 0,
+      "inRange": 1,
+      "day": "2026-12-24",
       "correction": null,
       "range_points": 552.833433,
       "prior_levels": {
@@ -5050,8 +5053,9 @@
         "low": 27585.0,
         "close": 28198.5
       },
+      "actual_range": 331.75,
       "id": "a9211803f72fe5d88db857a20b900dd2cc211e94aaa060f3f37c86c6345646ea",
-      "status": "verified_pending",
+      "status": "verified_resolved",
       "source": "bias/log.json",
       "receipt": {
         "published_at": "2026-12-23T22:26:27.506255+00:00",
@@ -5072,11 +5076,11 @@
       "p_low": 0.431,
       "range_lo": 21.775719,
       "range_hi": 57.081171,
-      "up": null,
-      "highTaken": null,
-      "lowTaken": null,
-      "inRange": null,
-      "day": null,
+      "up": 1,
+      "highTaken": 1,
+      "lowTaken": 0,
+      "inRange": 0,
+      "day": "2026-12-24",
       "correction": null,
       "range_points": 34.306934,
       "prior_levels": {
@@ -5084,8 +5088,9 @@
         "low": 2686.399902,
         "close": 2712.399902
       },
+      "actual_range": 21.5,
       "id": "1b78b2ce31e7f04656cd6d5a5f4b567e72902385c9d521d0dade45d7eb459fc8",
-      "status": "verified_pending",
+      "status": "verified_resolved",
       "source": "bias/log.json",
       "receipt": {
         "published_at": "2026-12-23T22:26:27.506255+00:00",
@@ -5106,11 +5111,11 @@
       "p_low": 0.426,
       "range_lo": 320.788479,
       "range_hi": 914.043171,
-      "up": null,
-      "highTaken": null,
-      "lowTaken": null,
-      "inRange": null,
-      "day": null,
+      "up": 1,
+      "highTaken": 1,
+      "lowTaken": 0,
+      "inRange": 1,
+      "day": "2026-12-24",
       "correction": null,
       "range_points": 539.482705,
       "prior_levels": {
@@ -5118,14 +5123,201 @@
         "low": 50117.0,
         "close": 50532.0
       },
+      "actual_range": 388.0,
       "id": "54a6ca6746c21e884f3cd87b7ee0ff206ee331ccb85967bc7a7c99143aeee81b",
-      "status": "verified_pending",
+      "status": "verified_resolved",
       "source": "bias/log.json",
       "receipt": {
         "published_at": "2026-12-23T22:26:27.506255+00:00",
         "run": "51452220313"
       },
       "target_start": "2026-12-23T18:00:00-05:00"
+    },
+    {
+      "market": "6e",
+      "candle": "2026-12-24",
+      "for": "2026-12-28",
+      "logged": "2026-12-24T19:19+00:00",
+      "tier": "base",
+      "bias": "neutral",
+      "p_up": 0.5,
+      "base_up": 0.5,
+      "p_high": 0.75,
+      "p_low": 0.394,
+      "range_lo": 0.003347,
+      "range_hi": 0.008947,
+      "up": null,
+      "highTaken": null,
+      "lowTaken": null,
+      "inRange": null,
+      "day": null,
+      "correction": null,
+      "range_points": 0.005372,
+      "prior_levels": {
+        "high": 1.07535,
+        "low": 1.07085,
+        "close": 1.0745
+      },
+      "id": "3738e9745a0258398d794e578ac9947332db784a58b45bd41fca58ee4ff5be1b",
+      "status": "unverified",
+      "source": "bias/log.json",
+      "receipt": null,
+      "target_start": "2026-12-27T18:00:00-05:00"
+    },
+    {
+      "market": "btc",
+      "candle": "2026-12-24",
+      "for": "2026-12-28",
+      "logged": "2026-12-24T19:19+00:00",
+      "tier": "base",
+      "bias": "neutral",
+      "p_up": 0.491,
+      "base_up": 0.491,
+      "p_high": 0.523,
+      "p_low": 0.006,
+      "range_lo": 782.75982,
+      "range_hi": 2647.667727,
+      "up": null,
+      "highTaken": null,
+      "lowTaken": null,
+      "inRange": null,
+      "day": null,
+      "correction": null,
+      "range_points": 1378.786119,
+      "prior_levels": {
+        "high": 50210.0,
+        "low": 47120.0,
+        "close": 49810.0
+      },
+      "id": "dc0bd3ea9465cce238785f3d0f28ee9063523d3f451b739a9b4988b1ae4ed419",
+      "status": "unverified",
+      "source": "bias/log.json",
+      "receipt": null,
+      "target_start": "2026-12-27T18:00:00-05:00"
+    },
+    {
+      "market": "es",
+      "candle": "2026-12-24",
+      "for": "2026-12-28",
+      "logged": "2026-12-24T19:19+00:00",
+      "tier": "base",
+      "bias": "long",
+      "p_up": 0.545,
+      "base_up": 0.545,
+      "p_high": 0.81,
+      "p_low": 0.507,
+      "range_lo": 42.31956,
+      "range_hi": 123.005826,
+      "up": null,
+      "highTaken": null,
+      "lowTaken": null,
+      "inRange": null,
+      "day": null,
+      "correction": null,
+      "range_points": 71.392477,
+      "prior_levels": {
+        "high": 7499.5,
+        "low": 7440.0,
+        "close": 7494.25
+      },
+      "id": "1991b2a4b4c84f8235ed191c0fc42a2b26c791ad179dbd5ee720294e95354517",
+      "status": "unverified",
+      "source": "bias/log.json",
+      "receipt": null,
+      "target_start": "2026-12-27T18:00:00-05:00"
+    },
+    {
+      "market": "nq",
+      "candle": "2026-12-24",
+      "for": "2026-12-28",
+      "logged": "2026-12-24T19:19+00:00",
+      "tier": "base",
+      "bias": "long",
+      "p_up": 0.544,
+      "base_up": 0.544,
+      "p_high": 0.764,
+      "p_low": 0.606,
+      "range_lo": 244.022783,
+      "range_hi": 703.917006,
+      "up": null,
+      "highTaken": null,
+      "lowTaken": null,
+      "inRange": null,
+      "day": null,
+      "correction": null,
+      "range_points": 413.979939,
+      "prior_levels": {
+        "high": 28389.5,
+        "low": 28057.75,
+        "close": 28272.5
+      },
+      "id": "32a2688ab31272280745b93e27d07fbc96123b0c7fe1ea1828f463da9f8aabde",
+      "status": "unverified",
+      "source": "bias/log.json",
+      "receipt": null,
+      "target_start": "2026-12-27T18:00:00-05:00"
+    },
+    {
+      "market": "rty",
+      "candle": "2026-12-24",
+      "for": "2026-12-28",
+      "logged": "2026-12-24T19:19+00:00",
+      "tier": "base",
+      "bias": "neutral",
+      "p_up": 0.517,
+      "base_up": 0.517,
+      "p_high": 0.708,
+      "p_low": 0.629,
+      "range_lo": 18.538168,
+      "range_hi": 48.640531,
+      "up": null,
+      "highTaken": null,
+      "lowTaken": null,
+      "inRange": null,
+      "day": null,
+      "correction": null,
+      "range_points": 29.257626,
+      "prior_levels": {
+        "high": 2728.199951,
+        "low": 2706.699951,
+        "close": 2719.5
+      },
+      "id": "0d379f0cfaaaa10c645c01899c9463355c7e74e64a631f332850de3b72b522d5",
+      "status": "unverified",
+      "source": "bias/log.json",
+      "receipt": null,
+      "target_start": "2026-12-27T18:00:00-05:00"
+    },
+    {
+      "market": "ym",
+      "candle": "2026-12-24",
+      "for": "2026-12-28",
+      "logged": "2026-12-24T19:19+00:00",
+      "tier": "base",
+      "bias": "long",
+      "p_up": 0.547,
+      "base_up": 0.547,
+      "p_high": 0.809,
+      "p_low": 0.47,
+      "range_lo": 277.129324,
+      "range_hi": 788.954185,
+      "up": null,
+      "highTaken": null,
+      "lowTaken": null,
+      "inRange": null,
+      "day": null,
+      "correction": null,
+      "range_points": 465.689423,
+      "prior_levels": {
+        "high": 50921.0,
+        "low": 50533.0,
+        "close": 50880.0
+      },
+      "id": "a43c27d0d25d1b77f1e7516953ec0e68d2f1f313b96e8077a27afa11026d9087",
+      "status": "unverified",
+      "source": "bias/log.json",
+      "receipt": null,
+      "target_start": "2026-12-27T18:00:00-05:00"
     }
   ],
   "corrections": [
