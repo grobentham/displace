@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "asof": "2026-12-24T19:20:12.456458+00:00",
+  "asof": "2026-12-24T19:35:48.579715+00:00",
   "scope": "Recorded forecasts only; not all possible scheduled forecasts. No receipt before the target start means no prospective credit.",
   "forecast_counts": {
     "void": 2,
     "late": 9,
     "unknown_eligibility": 0,
-    "unverified": 28,
-    "verified_pending": 2,
+    "unverified": 22,
+    "verified_pending": 8,
     "verified_resolved": 117,
     "verified_invalid_outcome": 0,
     "verified_overdue": 0
@@ -5159,9 +5159,12 @@
         "close": 1.0745
       },
       "id": "3738e9745a0258398d794e578ac9947332db784a58b45bd41fca58ee4ff5be1b",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-24T19:21:14.537447+00:00",
+        "run": "51651079208"
+      },
       "target_start": "2026-12-27T18:00:00-05:00"
     },
     {
@@ -5190,9 +5193,12 @@
         "close": 49810.0
       },
       "id": "dc0bd3ea9465cce238785f3d0f28ee9063523d3f451b739a9b4988b1ae4ed419",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-24T19:21:14.537447+00:00",
+        "run": "51651079208"
+      },
       "target_start": "2026-12-27T18:00:00-05:00"
     },
     {
@@ -5221,9 +5227,12 @@
         "close": 7494.25
       },
       "id": "1991b2a4b4c84f8235ed191c0fc42a2b26c791ad179dbd5ee720294e95354517",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-24T19:21:14.537447+00:00",
+        "run": "51651079208"
+      },
       "target_start": "2026-12-27T18:00:00-05:00"
     },
     {
@@ -5252,9 +5261,12 @@
         "close": 28272.5
       },
       "id": "32a2688ab31272280745b93e27d07fbc96123b0c7fe1ea1828f463da9f8aabde",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-24T19:21:14.537447+00:00",
+        "run": "51651079208"
+      },
       "target_start": "2026-12-27T18:00:00-05:00"
     },
     {
@@ -5283,9 +5295,12 @@
         "close": 2719.5
       },
       "id": "0d379f0cfaaaa10c645c01899c9463355c7e74e64a631f332850de3b72b522d5",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-24T19:21:14.537447+00:00",
+        "run": "51651079208"
+      },
       "target_start": "2026-12-27T18:00:00-05:00"
     },
     {
@@ -5314,9 +5329,12 @@
         "close": 50880.0
       },
       "id": "a43c27d0d25d1b77f1e7516953ec0e68d2f1f313b96e8077a27afa11026d9087",
-      "status": "unverified",
+      "status": "verified_pending",
       "source": "bias/log.json",
-      "receipt": null,
+      "receipt": {
+        "published_at": "2026-12-24T19:21:14.537447+00:00",
+        "run": "51651079208"
+      },
       "target_start": "2026-12-27T18:00:00-05:00"
     }
   ],

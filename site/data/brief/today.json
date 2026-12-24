@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "asof": "2026-12-24T14:18-05:00",
+ "asof": "2026-12-24T14:34-05:00",
  "headline": "Lighter data day: Initial jobless claims at 08:30 NY",
  "overnight": "At the Wed Dec 23 close, the 10-year Treasury yield was 5.03% (up 1 bp), the 2-year 4.86% (up 1 bp), the Fed's broad dollar index 125.9 (up 0.1%) and WTI crude $86.64 (up 2.6%).",
  "overnightLabel": "Latest close",
@@ -11,14 +11,6 @@
   }
  ],
  "recent": [
-  {
-   "title": "GDP, third estimate (Q3)",
-   "line": "GDP, third estimate: 4.3%"
-  },
-  {
-   "title": "PCE inflation · Personal income and outlays (Nov)",
-   "line": "Core PCE came in at 0.2% against a 0.2% forecast, in line with expectations. The previous reading was 0.3%. PCE m/m 0.1% (previous 0.3%); Core PCE y/y 3.4% (previous 3.3%); Personal spending m/m 0.4% (previous 0.2%)."
-  },
   {
    "title": "New home sales (Nov)",
    "line": "New home sales: 562K"
