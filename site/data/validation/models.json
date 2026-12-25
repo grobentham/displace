@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asof": "2026-12-25T01:52:54.174055+00:00",
+  "asof": "2026-12-25T02:43:56.599733+00:00",
   "plan_hash": "883ea066e20c4960c2c8f5afcace0852441d07e6c1a18d1e0b1c45eba76618cc",
   "markets": {
     "nq": {
@@ -232,12 +232,12 @@
       "n": 668,
       "sample_n": 1182,
       "since": 2022,
-      "log_mse": 0.2958393982208662,
-      "log_mse_baseline": 0.34128064377051265,
-      "log_mse_skill": 0.13314920250854456,
-      "point_mae": 916.3741319827072,
-      "point_mae_baseline": 961.7080410534194,
-      "point_mae_skill": 0.04713895188092121,
+      "log_mse": 0.2958702979750078,
+      "log_mse_baseline": 0.34131387039739525,
+      "log_mse_skill": 0.13314305794100023,
+      "point_mae": 916.4564673120485,
+      "point_mae_baseline": 961.7903763827607,
+      "point_mae_skill": 0.04713491648898627,
       "coverage": 0.8083832335329342,
       "coverage_baseline": 0.8218562874251497,
       "interval_score": 1.8902138878345884,
@@ -245,7 +245,7 @@
       "direction_rolling_skill": 0.00021719446937928932,
       "high_bin_skill": 0.14734143446338577,
       "low_bin_skill": 0.11754835891780602,
-      "dataset_hash": "397f1a0a9f88759002e0787c1c0556b0779882c2681648bbba8f21bb1467abcc",
+      "dataset_hash": "d68506f05190e0be7ea623a4390a829d469a4e94fea25f8b0323a550feba7e2d",
       "raw_n": 1957,
       "invalid_ohlc": 0,
       "original_range_stats": {
@@ -477,18 +477,18 @@
       "historical_candidate": false,
       "proven": false,
       "historical_metrics": {
-        "calls": 35,
-        "hits": 21,
-        "rate": 0.6,
-        "pval": 0.15525232953950763,
-        "brierSkill": 0.022,
-        "brierSkillBase": 0.0477,
-        "baseBrier": 0.256845,
+        "calls": 27,
+        "hits": 15,
+        "rate": 0.556,
+        "pval": 0.3505540192127228,
+        "brierSkill": 0.01,
+        "brierSkillBase": 0.0345,
+        "baseBrier": 0.256425,
         "halves": [
-          0.412,
-          0.778
+          0.308,
+          0.786
         ],
-        "recent": 0.75,
+        "recent": 0.7,
         "tested": 188
       }
     },
