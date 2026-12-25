@@ -1,12 +1,8 @@
 {
- "week": "Dec 24–Jan 1",
- "asof": "2026-12-24",
- "summary": "No high-impact US releases. The next Fed decision is Jan 26–27, 34 days from today.",
+ "week": "Dec 25–Jan 1",
+ "asof": "2026-12-25",
+ "summary": "No high-impact US releases. The next Fed decision is Jan 26–27, 33 days from today.",
  "days": [
-  {
-   "d": "Thu Dec 24",
-   "t": "Christmas Eve: shortened session. Initial jobless claims at 08:30 NY (previous 181K, forecast 190K)."
-  },
   {
    "d": "Fri Dec 25",
    "t": "Christmas Day: US markets closed."

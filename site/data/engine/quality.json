@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-24T21:48-05:00",
- "passed": 26,
+ "asof": "2026-12-25T06:50-05:00",
+ "passed": 25,
  "total": 29,
  "critical": 0,
  "rejected": [],
@@ -9,6 +9,12 @@
  "failures": [
   {
    "name": "source: release calendar for nfp",
+   "ok": false,
+   "detail": "no dates returned; keeping existing dates",
+   "critical": false
+  },
+  {
+   "name": "source: release calendar for cpi",
    "ok": false,
    "detail": "no dates returned; keeping existing dates",
    "critical": false

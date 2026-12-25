@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "through": "2027-05-19",
  "events": [
   {
@@ -1156,7 +1156,11 @@
    "impact": "high",
    "src": "ISM",
    "note": "Usually the first business day of the month; confirm on ismworld.org.",
-   "auto": "rule"
+   "auto": "rule",
+   "brief": {
+    "asof": "2026-12-25",
+    "context": "Factory activity is one of the first readings of each month. The next Fed decision is Jan 26–27."
+   }
   },
   {
    "date": "2027-01-05",
