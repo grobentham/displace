@@ -1,11 +1,11 @@
 {
- "date": "2026-12-25",
- "asof": "2026-12-25T15:43-05:00",
- "headline": "Christmas Day: US markets closed",
+ "date": "2026-12-28",
+ "asof": "2026-12-25T16:45-05:00",
+ "headline": "No major US data today",
  "overnight": "At the Thu Dec 24 close, the 10-year Treasury yield was 5.04% (up 1 bp), the 2-year 4.85% (down 1 bp), the Fed's broad dollar index 125.9 (up 0.1%) and WTI crude $86.64 (up 2.6%).",
  "overnightLabel": "Latest close",
  "today": [],
  "recent": [],
- "focus": "The next Fed decision is Jan 26–27, 33 days away. Christmas Day: US markets closed. U.S. stock markets are closed. Futures may trade shortened hours.",
+ "focus": "The next Fed decision is Jan 26–27, 30 days away.",
  "note": "Built automatically from official release schedules and Federal Reserve data. Education only, not a forecast or financial advice."
 }
