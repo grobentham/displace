@@ -1,16 +1,11 @@
 {
  "date": "2026-12-25",
- "asof": "2026-12-25T14:04-05:00",
+ "asof": "2026-12-25T14:31-05:00",
  "headline": "Christmas Day: US markets closed",
  "overnight": "At the Thu Dec 24 close, the 10-year Treasury yield was 5.04% (up 1 bp), the 2-year 4.85% (down 1 bp), the Fed's broad dollar index 125.9 (up 0.1%) and WTI crude $86.64 (up 2.6%).",
  "overnightLabel": "Latest close",
  "today": [],
- "recent": [
-  {
-   "title": "Initial jobless claims",
-   "line": "Jobless claims came in at 181K against a 190K forecast, below expectations. The previous reading was 181K. 4-week average 184K (previous 187K); Continuing claims 1.65M (previous 1.67M). That's lower than 100% of readings over the past five years."
-  }
- ],
+ "recent": [],
  "focus": "The next Fed decision is Jan 26–27, 33 days away. Christmas Day: US markets closed. U.S. stock markets are closed. Futures may trade shortened hours.",
  "note": "Built automatically from official release schedules and Federal Reserve data. Education only, not a forecast or financial advice."
 }
