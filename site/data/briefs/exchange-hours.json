@@ -1,12 +1,6 @@
 {
-  "asof": "2026-12-25",
+  "asof": "2026-12-26",
   "days": [
-    {
-      "date": "2026-12-25",
-      "status": "closed",
-      "name": "Christmas",
-      "hours": "Closed"
-    },
     {
       "date": "2027-01-01",
       "status": "closed",
