@@ -2,9 +2,9 @@
  "version": 2,
  "editions": [
   {
-   "date": "2026-12-26",
-   "opensAt": "2026-12-26T07:00+08:00",
-   "generatedAt": "2026-12-26T06:46:00+08:00",
+   "date": "2026-12-27",
+   "opensAt": "2026-12-27T07:00+08:00",
+   "generatedAt": "2026-12-27T06:45:36+08:00",
    "updates": [],
    "upcoming": [],
    "moreReleases": [],
@@ -35,20 +35,10 @@
    "feedIssues": false
   },
   {
-   "date": "2026-12-25",
-   "opensAt": "2026-12-25T07:00+08:00",
-   "generatedAt": "2026-12-25T06:45:49+08:00",
-   "updates": [
-    {
-     "id": "20261224-initial-jobless-claims",
-     "title": "Initial jobless claims",
-     "url": "https://alfred.stlouisfed.org/series?seid=ICSA&vintage_date=2026-12-24",
-     "source": "Dept. of Labor",
-     "analysis": "Jobless claims came in at 181K against a 190K forecast, below expectations. The previous reading was 181K. 4-week average 184K (previous 187K); Continuing claims 1.65M (previous 1.67M). That's lower than 100% of readings over the past five years.",
-     "context": "Initial claims count new unemployment insurance applications. The four-week average smooths weekly swings.",
-     "published": "2026-12-24T21:30:00+08:00"
-    }
-   ],
+   "date": "2026-12-26",
+   "opensAt": "2026-12-26T07:00+08:00",
+   "generatedAt": "2026-12-26T06:46:00+08:00",
+   "updates": [],
    "upcoming": [],
    "moreReleases": [],
    "focus": null,
