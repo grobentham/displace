@@ -2,26 +2,30 @@
  "version": 2,
  "editions": [
   {
-   "date": "2026-12-27",
-   "opensAt": "2026-12-27T07:00+08:00",
-   "generatedAt": "2026-12-27T06:45:36+08:00",
+   "date": "2026-12-28",
+   "opensAt": "2026-12-28T07:00+08:00",
+   "generatedAt": "2026-12-28T06:46:01+08:00",
    "updates": [],
    "upcoming": [],
    "moreReleases": [],
    "focus": null,
    "nextFed": "Jan 26–27",
-   "otherCloses": [
-    "At the Tue Dec 22 close, WTI crude $86.64 (up 2.6%)."
-   ],
+   "otherCloses": [],
    "treasury": {
     "date": "2026-12-24",
     "yield": 4.85,
     "changeBp": -1
    },
    "outlook": {
-    "label": "No U.S. session",
-    "reason": "U.S. cash equities are closed during this edition’s window.",
-    "rates": null,
+    "label": "Neutral",
+    "reason": "Neither yield moved by the 3 bp needed for a rates tilt.",
+    "rates": {
+     "date": "2026-12-24",
+     "twoYearBp": -1,
+     "tenYearBp": 1,
+     "twoYearYield": 4.85,
+     "tenYearYield": 5.04
+    },
     "thresholdBp": 3
    },
    "earnings": {
@@ -35,9 +39,9 @@
    "feedIssues": false
   },
   {
-   "date": "2026-12-26",
-   "opensAt": "2026-12-26T07:00+08:00",
-   "generatedAt": "2026-12-26T06:46:00+08:00",
+   "date": "2026-12-27",
+   "opensAt": "2026-12-27T07:00+08:00",
+   "generatedAt": "2026-12-27T06:45:36+08:00",
    "updates": [],
    "upcoming": [],
    "moreReleases": [],
