@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "through": "2027-05-19",
  "events": [
   {
@@ -1119,8 +1119,8 @@
    "note": "Weekly initial claims for unemployment insurance.",
    "id": "20261231-initial-jobless-claims",
    "metric": "initial claims",
-   "forecast": "190K",
-   "fsrc": "TradingView consensus",
+   "forecast": "189K",
+   "fsrc": "ForexFactory consensus",
    "previous": "181K",
    "components": [
     {

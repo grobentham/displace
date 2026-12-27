@@ -250,5 +250,14 @@
   "seen": "2026-12-20T16:43-05:00",
   "forecast": "190K",
   "last": "2026-12-23T07:50-05:00"
+ },
+ "20261231-initial-jobless-claims": {
+  "kind": "claims",
+  "date": "2026-12-31",
+  "title": "Unemployment Claims",
+  "first": "189K",
+  "seen": "2026-12-27T16:45-05:00",
+  "forecast": "189K",
+  "last": "2026-12-27T16:45-05:00"
  }
 }
