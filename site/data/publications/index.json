@@ -2,6 +2,14 @@
   "version": 1,
   "reports": [
     {
+      "id": "daily-2026-12-28",
+      "kind": "daily",
+      "title": "Daily financial intelligence — 2026-12-28",
+      "generated_at": "2026-12-28T12:51:09+00:00",
+      "sha256": "0ff1fbafea78ab6608f86d2372042602ae4b6618b379a463c90f266b08be221c",
+      "path": "reports/daily-2026-12-28.json"
+    },
+    {
       "id": "weekly-2026-12-21",
       "kind": "weekly",
       "title": "Weekly accountability review — 2026-12-21",
