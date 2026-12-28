@@ -1,5 +1,5 @@
 {
- "last_seen": "2026-12-25T22:46:13+00:00",
+ "last_seen": "2026-12-28T23:05:08+00:00",
  "records": {
   "2026-11-25|nq|drive-v2": {
    "date": "2026-11-25",
@@ -1337,6 +1337,68 @@
    "name": "orb-prop",
    "note": "No trade today: Christmas, no CME trading date. Iron Brain's tests leave out market holidays and shortened sessions, so the plan doesn't trade them.",
    "state": "none"
+  },
+  "2026-12-28|nq|drive-v2": {
+   "date": "2026-12-28",
+   "first_seen": "2026-12-28T23:05:08+00:00",
+   "id": "drive-v2",
+   "lock": {
+    "lockedAt": "2026-12-28 10:14"
+   },
+   "market": "nq",
+   "name": "drive-v2",
+   "note": "No trade today: the setup's conditions weren't met.",
+   "state": "none"
+  },
+  "2026-12-28|nq|orb-0930": {
+   "date": "2026-12-28",
+   "first_seen": "2026-12-28T23:05:08+00:00",
+   "id": "orb-0930",
+   "lock": {
+    "at": "10:11",
+    "buyStop": 28097.25,
+    "dir": "LONG",
+    "entry": 28097.25,
+    "filledAt": "2026-12-28 10:25",
+    "lockedAt": "2026-12-28 09:53",
+    "sellStop": 27918.0,
+    "stop": 28010.58
+   },
+   "market": "nq",
+   "name": "ORB 09:30 (15-min range)",
+   "result": {
+    "exit": 28010.58,
+    "resolvedAt": "2026-12-28 11:00",
+    "resultPts": -86.67,
+    "stage": "stopped"
+   },
+   "result_seen": "2026-12-28T23:05:08+00:00",
+   "state": "signal"
+  },
+  "2026-12-28|nq|orb-prop": {
+   "date": "2026-12-28",
+   "first_seen": "2026-12-28T23:05:08+00:00",
+   "id": "orb-prop",
+   "lock": {
+    "at": "10:00",
+    "buyStop": 28112.25,
+    "dir": "LONG",
+    "entry": 28112.25,
+    "filledAt": "2026-12-28 11:13",
+    "lockedAt": "2026-12-28 10:14",
+    "sellStop": 27918.25,
+    "stop": 28015.25
+   },
+   "market": "nq",
+   "name": "orb-prop",
+   "result": {
+    "exit": 28015.25,
+    "resolvedAt": "2026-12-28 12:17",
+    "resultPts": -97.0,
+    "stage": "stopped"
+   },
+   "result_seen": "2026-12-28T23:05:08+00:00",
+   "state": "signal"
   }
  },
  "source": "https://grobentham.github.io/iron-brain/data/desk.json",
