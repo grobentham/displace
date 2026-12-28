@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asof": "2026-12-28T23:04:07.874607+00:00",
+  "asof": "2026-12-28T23:35:56.963955+00:00",
   "plan_hash": "883ea066e20c4960c2c8f5afcace0852441d07e6c1a18d1e0b1c45eba76618cc",
   "markets": {
     "nq": {
@@ -335,14 +335,14 @@
         "rate": 0.353,
         "pval": 0.9282684326171875,
         "brierSkill": -0.004,
-        "brierSkillBase": -0.011,
-        "baseBrier": 0.248253,
+        "brierSkillBase": -0.0099,
+        "baseBrier": 0.24852,
         "halves": [
           0.5,
           0.222
         ],
         "recent": 0.353,
-        "tested": 255
+        "tested": 256
       }
     },
     {
@@ -461,14 +461,14 @@
         "rate": 0.581,
         "pval": 0.0009805865155501537,
         "brierSkill": 0.01,
-        "brierSkillBase": 0.0121,
-        "baseBrier": 0.250488,
+        "brierSkillBase": 0.0122,
+        "baseBrier": 0.250485,
         "halves": [
           0.628,
           0.534
         ],
         "recent": 0.5,
-        "tested": 1042
+        "tested": 1043
       }
     },
     {
@@ -477,18 +477,18 @@
       "historical_candidate": false,
       "proven": false,
       "historical_metrics": {
-        "calls": 35,
-        "hits": 21,
-        "rate": 0.6,
-        "pval": 0.15525232953950763,
-        "brierSkill": 0.022,
-        "brierSkillBase": 0.0477,
-        "baseBrier": 0.256845,
+        "calls": 27,
+        "hits": 15,
+        "rate": 0.556,
+        "pval": 0.3505540192127228,
+        "brierSkill": 0.01,
+        "brierSkillBase": 0.0345,
+        "baseBrier": 0.256425,
         "halves": [
-          0.412,
-          0.778
+          0.308,
+          0.786
         ],
-        "recent": 0.75,
+        "recent": 0.7,
         "tested": 188
       }
     },
@@ -587,14 +587,14 @@
         "rate": 0.56,
         "pval": 0.07660747338006633,
         "brierSkill": 0.006,
-        "brierSkillBase": -0.0005,
-        "baseBrier": 0.24842,
+        "brierSkillBase": -0.0009,
+        "baseBrier": 0.248364,
         "halves": [
           0.57,
           0.55
         ],
         "recent": 0.65,
-        "tested": 883
+        "tested": 884
       }
     },
     {
@@ -839,14 +839,14 @@
         "rate": 0.0,
         "pval": 1.0,
         "brierSkill": -0.018,
-        "brierSkillBase": -0.0167,
-        "baseBrier": 0.250382,
+        "brierSkillBase": -0.0147,
+        "baseBrier": 0.250909,
         "halves": [
           0.0,
           0.0
         ],
         "recent": 0.0,
-        "tested": 83
+        "tested": 84
       }
     }
   ],
