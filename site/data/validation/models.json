@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asof": "2026-12-27T22:46:16.633490+00:00",
+  "asof": "2026-12-28T01:45:37.171613+00:00",
   "plan_hash": "883ea066e20c4960c2c8f5afcace0852441d07e6c1a18d1e0b1c45eba76618cc",
   "markets": {
     "nq": {
@@ -21,7 +21,7 @@
       "direction_rolling_skill": -0.0026977556240690426,
       "high_bin_skill": 0.2589331383034882,
       "low_bin_skill": 0.21724950780482277,
-      "dataset_hash": "581b4f1498084dddc6dfdedcc9d277b3330c46eb56e431527cf6423d89d3ea46",
+      "dataset_hash": "c17a6aec04b7248ffbb3e4d83055fca7276e7853a0699e70446cbd34114082ea",
       "raw_n": 5737,
       "invalid_ohlc": 0,
       "original_range_stats": {
@@ -53,7 +53,7 @@
       "direction_rolling_skill": -0.0037593230753127926,
       "high_bin_skill": 0.2236731695541091,
       "low_bin_skill": 0.21734684406619575,
-      "dataset_hash": "dd5996cb0f0b0ab18627166964dfef14b5126daab9a4b5b7e5c9382289701b90",
+      "dataset_hash": "c9f56940b6bfff865d85c4bca4b48411515d21ce3b1b0b6bc360a954097eb3be",
       "raw_n": 5737,
       "invalid_ohlc": 0,
       "original_range_stats": {
@@ -85,7 +85,7 @@
       "direction_rolling_skill": -0.00365301182858202,
       "high_bin_skill": 0.249360494798466,
       "low_bin_skill": 0.22330018930261464,
-      "dataset_hash": "a6819f74021a91ceb82106eee4d57c776b3ffb66dc17fcfb1179afcf7a71d681",
+      "dataset_hash": "83815050fbaab06db42e7aa3522d8ac3281019787812650c6652e877238e691b",
       "raw_n": 5383,
       "invalid_ohlc": 0,
       "original_range_stats": {
@@ -117,7 +117,7 @@
       "direction_rolling_skill": -0.00040926428247023416,
       "high_bin_skill": 0.23050921577010441,
       "low_bin_skill": 0.21501395304027238,
-      "dataset_hash": "0aa2470b3606e225c0033814ea1bf72e4e1c76870bdc5853a74ceb5fa516204a",
+      "dataset_hash": "6b960183d7f6d1244cdd04aa6423b523fea48cbff39b970fb353d27ff49df158",
       "raw_n": 2053,
       "invalid_ohlc": 0,
       "original_range_stats": {
@@ -149,7 +149,7 @@
       "direction_rolling_skill": -0.0015015948052341521,
       "high_bin_skill": 0.13776027897453424,
       "low_bin_skill": 0.09961641118070819,
-      "dataset_hash": "c0ffc0a2b9d5c0a6e8b564e6fa47ef327bfecc612c426b7925b5e1da6295791b",
+      "dataset_hash": "2a38eaccd3088e7e583396713adc4059805fae264360e993e80ef35d55dc6e05",
       "raw_n": 2944,
       "invalid_ohlc": 0,
       "original_range_stats": {
@@ -181,7 +181,7 @@
       "direction_rolling_skill": -0.0032129381441692306,
       "high_bin_skill": 0.19849402959789464,
       "low_bin_skill": 0.1529855916977223,
-      "dataset_hash": "2d9d48d0db32af9f3121b632f388d39456674f22ef1e46cfbddc16a610076498",
+      "dataset_hash": "be3e842f19d19c08e48468130bb15682f19b800b492d74fdaa08fdc4e59ad44a",
       "raw_n": 5736,
       "invalid_ohlc": 0,
       "original_range_stats": {
@@ -200,12 +200,12 @@
       "n": 2001,
       "sample_n": 3592,
       "since": 2012,
-      "log_mse": 0.16888916929592038,
-      "log_mse_baseline": 0.17482345770150512,
-      "log_mse_skill": 0.033944463080675336,
-      "point_mae": 0.0026411310800720776,
-      "point_mae_baseline": 0.002690277271797283,
-      "point_mae_skill": 0.01826807676681319,
+      "log_mse": 0.16889831111383835,
+      "log_mse_baseline": 0.17483286730948214,
+      "log_mse_skill": 0.03394416786140486,
+      "point_mae": 0.0026412060425908177,
+      "point_mae_baseline": 0.0026903522343160236,
+      "point_mae_skill": 0.018267567755008263,
       "coverage": 0.7701149425287356,
       "coverage_baseline": 0.7776111944027986,
       "interval_score": 1.4571346121275734,
@@ -213,7 +213,7 @@
       "direction_rolling_skill": -0.0027628232647209927,
       "high_bin_skill": 0.19596543083421136,
       "low_bin_skill": 0.17683233352188998,
-      "dataset_hash": "2c9d452f023142c870660d3cfe321ec27f8d0a8b9cd4eb4c03e9fea998264eb4",
+      "dataset_hash": "88ae2745c9bff7a37e1edf16ca270fd114276f5eb74e4ee5964197ad72855b08",
       "raw_n": 5732,
       "invalid_ohlc": 0,
       "original_range_stats": {

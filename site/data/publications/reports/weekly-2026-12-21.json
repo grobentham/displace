@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "id": "weekly-2026-12-21",
+  "kind": "weekly",
+  "title": "Weekly accountability review — 2026-12-21",
+  "generated_at": "2026-12-28T01:45:36+00:00",
+  "sources": [
+    {
+      "path": "open/current.json",
+      "asof": "2026-12-28T01:45:35.930323+00:00",
+      "sha256": "dcf32da2d6719f646d2d7b7713f905d0e02d8f3c60888a6fc66f2e47c064b107"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Review period",
+      "lines": [
+        "2026-12-21 to 2026-12-28 (exclusive), by target date.",
+        "Frozen as-of snapshot; later settlements appear in Displace Open, not rewritten here."
+      ]
+    },
+    {
+      "title": "Forecast accountability",
+      "lines": [
+        "32 recorded daily forecasts in scope; 32 verified resolved. Counts are not a measure of all possible scheduled forecasts.",
+        "verified resolved: 32",
+        "6E: verified N=4; Brier 0.2500; baseline 0.2500; Brier skill 0.0000.",
+        "BTC: verified N=4; Brier 0.2501; baseline 0.2501; Brier skill 0.0000.",
+        "CL: verified N=4; Brier 0.2507; baseline 0.2507; Brier skill 0.0000.",
+        "ES: verified N=4; Brier 0.2295; baseline 0.2295; Brier skill 0.0000.",
+        "GOLD: verified N=4; Brier 0.2504; baseline 0.2504; Brier skill 0.0000.",
+        "NQ: verified N=4; Brier 0.2299; baseline 0.2299; Brier skill 0.0000.",
+        "RTY: verified N=4; Brier 0.2415; baseline 0.2415; Brier skill 0.0000.",
+        "YM: verified N=4; Brier 0.2287; baseline 0.2287; Brier skill 0.0000."
+      ]
+    }
+  ],
+  "limitations": "Deterministic snapshot reports, not trading recommendations. Observation dates differ by source. Historical results and descriptive monitoring are not validated forecasts. Source hashes identify inputs at generation time; linked live data may later change."
+}
