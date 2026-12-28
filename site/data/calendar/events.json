@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27",
- "through": "2027-05-19",
+ "updated": "2026-12-28",
+ "through": "2027-05-27",
  "events": [
   {
    "id": "20261104-adp-private-payrolls-oct",
@@ -2058,6 +2058,30 @@
    "src": "Federal Reserve",
    "note": "Released three weeks after each decision.",
    "auto": "rule"
+  },
+  {
+   "id": "20270527-gdp-second-estimate-q1",
+   "date": "2027-05-27",
+   "time": "08:30",
+   "title": "GDP, second estimate (Q1)",
+   "cur": "USD",
+   "impact": "high",
+   "src": "BEA",
+   "note": "Scheduled one hour before the U.S. stock market opens.",
+   "auto": "public",
+   "metric": "Real GDP, annualized"
+  },
+  {
+   "id": "20270527-pce-inflation-personal-income-and-outlay",
+   "date": "2027-05-27",
+   "time": "08:30",
+   "title": "PCE inflation · Personal income and outlays (Apr)",
+   "cur": "USD",
+   "impact": "high",
+   "src": "BEA",
+   "note": "Scheduled one hour before the U.S. stock market opens.",
+   "auto": "public",
+   "metric": "Core PCE m/m"
   }
  ]
 }
