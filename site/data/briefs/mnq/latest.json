@@ -1,27 +1,34 @@
 {
-  "date": "2026-12-28",
-  "asof": "2026-12-24T19:19+00:00",
+  "date": "2026-12-29",
+  "asof": "2026-12-28T22:26+00:00",
   "session": {
-    "open": "2026-12-27T18:00:00-05:00",
-    "close": "2026-12-28T17:00:00-05:00",
+    "open": "2026-12-28T18:00:00-05:00",
+    "close": "2026-12-29T17:00:00-05:00",
     "halts": []
   },
   "range": {
-    "points": 413.979939,
-    "lo": 244.022783,
-    "hi": 703.917006
+    "points": 426.848988,
+    "lo": 251.581199,
+    "hi": 725.839438
   },
   "levels": {
     "high": {
-      "price": 28389.5,
-      "probability": 0.764
+      "price": 28283.0,
+      "probability": 0.79
     },
     "low": {
-      "price": 28057.75,
-      "probability": 0.606
+      "price": 27861.0,
+      "probability": 0.448
     }
   },
-  "news": [],
-  "live_count": 15,
-  "forecast_id": "32a2688ab31272280745b93e27d07fbc96123b0c7fe1ea1828f463da9f8aabde"
+  "news": [
+    {
+      "title": "Consumer confidence (Dec)",
+      "instant": "2026-12-29T10:00:00-05:00",
+      "time_ny": "10:00",
+      "impact": "medium"
+    }
+  ],
+  "live_count": 16,
+  "forecast_id": "cc738f627ce938bce10d7d0b53924a9bfab22a73e42d306a7a07baa361d52fd3"
 }
