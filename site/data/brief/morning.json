@@ -2,6 +2,54 @@
  "version": 2,
  "editions": [
   {
+   "date": "2026-12-29",
+   "opensAt": "2026-12-29T07:00+08:00",
+   "generatedAt": "2026-12-29T06:45:53+08:00",
+   "updates": [],
+   "upcoming": [
+    {
+     "at": "2026-12-29T23:00+08:00",
+     "title": "Consumer confidence (Dec)",
+     "source": "Conference Board"
+    }
+   ],
+   "moreReleases": [],
+   "focus": {
+    "title": "Consumer confidence",
+    "at": "2026-12-29T23:00+08:00"
+   },
+   "nextFed": "Jan 26–27",
+   "otherCloses": [
+    "At the Thu Dec 24 close, the Fed's broad dollar index 125.4 (down 0.3%)."
+   ],
+   "treasury": {
+    "date": "2026-12-28",
+    "yield": 4.85,
+    "changeBp": 0
+   },
+   "outlook": {
+    "label": "Neutral",
+    "reason": "Neither yield moved by the 3 bp needed for a rates tilt.",
+    "rates": {
+     "date": "2026-12-28",
+     "twoYearBp": 0,
+     "tenYearBp": 0,
+     "twoYearYield": 4.85,
+     "tenYearYield": 5.04
+    },
+    "thresholdBp": 3
+   },
+   "earnings": {
+    "reports": [],
+    "upcoming": [],
+    "sourcesRead": 6,
+    "sourcesTotal": 6
+   },
+   "calendarCovered": true,
+   "feedsChecked": true,
+   "feedIssues": false
+  },
+  {
    "date": "2026-12-28",
    "opensAt": "2026-12-28T07:00+08:00",
    "generatedAt": "2026-12-28T06:46:01+08:00",
@@ -26,39 +74,6 @@
      "twoYearYield": 4.85,
      "tenYearYield": 5.04
     },
-    "thresholdBp": 3
-   },
-   "earnings": {
-    "reports": [],
-    "upcoming": [],
-    "sourcesRead": 6,
-    "sourcesTotal": 6
-   },
-   "calendarCovered": true,
-   "feedsChecked": true,
-   "feedIssues": false
-  },
-  {
-   "date": "2026-12-27",
-   "opensAt": "2026-12-27T07:00+08:00",
-   "generatedAt": "2026-12-27T06:45:36+08:00",
-   "updates": [],
-   "upcoming": [],
-   "moreReleases": [],
-   "focus": null,
-   "nextFed": "Jan 26–27",
-   "otherCloses": [
-    "At the Tue Dec 22 close, WTI crude $86.64 (up 2.6%)."
-   ],
-   "treasury": {
-    "date": "2026-12-24",
-    "yield": 4.85,
-    "changeBp": -1
-   },
-   "outlook": {
-    "label": "No U.S. session",
-    "reason": "U.S. cash equities are closed during this edition’s window.",
-    "rates": null,
     "thresholdBp": 3
    },
    "earnings": {

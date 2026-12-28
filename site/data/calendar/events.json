@@ -1119,7 +1119,7 @@
    "note": "Weekly initial claims for unemployment insurance.",
    "id": "20261231-initial-jobless-claims",
    "metric": "initial claims",
-   "forecast": "189K",
+   "forecast": "188K",
    "fsrc": "ForexFactory consensus",
    "previous": "181K",
    "components": [
