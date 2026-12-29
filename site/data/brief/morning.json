@@ -14,10 +14,7 @@
     }
    ],
    "moreReleases": [],
-   "focus": {
-    "title": "Consumer confidence",
-    "at": "2026-12-29T23:00+08:00"
-   },
+   "focus": null,
    "nextFed": "Jan 26–27",
    "otherCloses": [
     "At the Thu Dec 24 close, the Fed's broad dollar index 125.4 (down 0.3%)."
@@ -47,7 +44,8 @@
    },
    "calendarCovered": true,
    "feedsChecked": true,
-   "feedIssues": false
+   "feedIssues": false,
+   "refreshedAt": "2026-12-29T23:26:21+08:00"
   },
   {
    "date": "2026-12-28",
