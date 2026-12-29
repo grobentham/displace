@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "through": "2027-05-27",
  "events": [
   {
@@ -1238,7 +1238,11 @@
     }
    ],
    "forecast": "75K",
-   "fsrc": "TradingView consensus"
+   "fsrc": "TradingView consensus",
+   "brief": {
+    "asof": "2026-12-29",
+    "context": "The previous reading was -6K. Jobs and wages are half of the Fed's mandate, and payrolls are often the most volatile release of the month. The next Fed decision is Jan 26–27."
+   }
   },
   {
    "date": "2027-01-08",
