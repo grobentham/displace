@@ -1,5 +1,5 @@
 {
- "last_seen": "2026-12-29T20:32:09+00:00",
+ "last_seen": "2026-12-29T23:27:52+00:00",
  "records": {
   "2026-11-25|nq|drive-v2": {
    "date": "2026-11-25",
@@ -1429,6 +1429,13 @@
    "market": "nq",
    "name": "ORB 09:30 (15-min range)",
    "open_seen": "2026-12-29T20:32:09+00:00",
+   "result": {
+    "exit": 28007.75,
+    "resolvedAt": "2026-12-29 16:05",
+    "resultPts": 79.75,
+    "stage": "closed"
+   },
+   "result_seen": "2026-12-29T23:27:52+00:00",
    "state": "signal"
   },
   "2026-12-29|nq|orb-prop": {
@@ -1448,6 +1455,13 @@
    "market": "nq",
    "name": "orb-prop",
    "open_seen": "2026-12-29T20:32:09+00:00",
+   "result": {
+    "exit": 28020.5,
+    "resolvedAt": "2026-12-29 16:17",
+    "resultPts": 65.0,
+    "stage": "closed"
+   },
+   "result_seen": "2026-12-29T23:27:52+00:00",
    "state": "signal"
   }
  },
